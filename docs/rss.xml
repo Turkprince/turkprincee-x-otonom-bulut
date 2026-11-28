@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sat, 28 Nov 2026 22:58:15 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:16:53 +0300</lastBuildDate>
+    <item>
+      <title>Intel Moon Lake ve Wildcat Lake compute tile kalıp boyutları sızdı.
+
+Mimari alandaki daralma transistör yoğunluğunu artırırken L3 önbellek yerleşimini baskılıyor. Ring bus gecikmesi 65ns üzerine çıkarsa özellikle rekabetçi oyunlarda %1 Low FPS dalgalanması kaçınılmaz.</title>
+      <description>Intel Moon Lake ve Wildcat Lake compute tile kalıp boyutları sızdı.
+
+Mimari alandaki daralma transistör yoğunluğunu artırırken L3 önbellek yerleşimini baskılıyor. Ring bus gecikmesi 65ns üzerine çıkarsa özellikle rekabetçi oyunlarda %1 Low FPS dalgalanması kaçınılmaz.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1795900613</guid>
+      <pubDate>Sun, 29 Nov 2026 00:16:53 +0300</pubDate>
+    </item>
     <item>
       <title>Arka planda Discord veya video açıkken oluşan frametime sıçramalarının nedeni MPO çakışmasıdır.
 
@@ -158,16 +168,6 @@ Eski hotfix sürümlerindeki rastgele 4K IOPS çökmeleri ve boştaki TBW tüket
       <description>Gece oyuncuları için gizli ayar: Windows Grafik Ayarları altından Donanım Hızlandırmalı GPU Zamanlamasını kapatmak, anlık %1 Low FPS çöküşlerini engeller. Yarın sabah 09:30&#x27;da paylaşılacak yeni nesil PCIe Gen 5 SSD veri yolu hız dar boğazı analizi için takipte kalın.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1795552801</guid>
       <pubDate>Tue, 24 Nov 2026 23:40:01 +0300</pubDate>
-    </item>
-    <item>
-      <title>F/P diye DRAM barındırmayan NVMe SSD almak, yük altında rastgele 4K IOPS değerini %80 çökertir.
-
-HMB teknolojisi sistemden yalnızca 64 MB RAM ödünç alabilir. SLC önbellek tükendiği anda 5000 MB/s vadeden sürücü, 180 MB/s seviyesine çakılır. Alırken dahili DRAM arayın.</title>
-      <description>F/P diye DRAM barındırmayan NVMe SSD almak, yük altında rastgele 4K IOPS değerini %80 çökertir.
-
-HMB teknolojisi sistemden yalnızca 64 MB RAM ödünç alabilir. SLC önbellek tükendiği anda 5000 MB/s vadeden sürücü, 180 MB/s seviyesine çakılır. Alırken dahili DRAM arayın.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1795488090</guid>
-      <pubDate>Tue, 24 Nov 2026 05:41:30 +0300</pubDate>
     </item>
   </channel>
 </rss>

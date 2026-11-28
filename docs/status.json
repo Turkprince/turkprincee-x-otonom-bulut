@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-11-28T22:58:15+03:00",
-  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-11-29T00:16:53+03:00",
+  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 22,
@@ -58,6 +58,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-11-29T00:16:53+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1795900613"
+      ],
+      "ana_tweetler": [
+        "Intel Moon Lake ve Wildcat Lake compute tile kalıp boyutları sızdı.\n\nMimari alandaki daralma transistör yoğunluğunu artırırken L3 önbellek yerleşimini baskılıyor. Ring bus gecikmesi 65ns üzerine çıkarsa özellikle rekabetçi oyunlarda %1 Low FPS dalgalanması kaçınılmaz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Intel Moon Lake ve Wildcat Lake Refresh compute tile die boyutu sızıntısı, silikon alanı daralması, L3 önbellek yerleşimi ve 65ns ring bus gecikmesinin %1 Low FPS üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-11-28T22:58:15+03:00",
       "dilim": "23:15",
@@ -192,21 +206,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "GTA 6 konsol modları ile frametime ve %1 Low FPS dalgalanmalarının OLED VRR ve micro-stutter üzerindeki teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-11-27T00:44:45+03:00",
-      "dilim": "01:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1795729485"
-      ],
-      "ana_tweetler": [
-        "Konsollarda 30 FPS kilitli gelen GTA 6 için jailbreak ile framerate kilidinin açılması %1 Low FPS ve frametime dalgalanmalarını tetikliyor.",
-        "Sabit 60 FPS hedefleyen OLED panellerde G-SYNC VRR titreşimi ve micro-stutter yaşamamak için harici profil araçları kritik önem taşıyor."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Jailbroken PS5 konsollarda GTA 6 frame rate kilidinin açılması ve OLED VRR flicker / micro-stutter sorunlarının NVIDIA G-SYNC tweaks ile çözülmesi analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
