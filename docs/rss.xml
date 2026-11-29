@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sun, 29 Nov 2026 00:16:53 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:19:12 +0300</lastBuildDate>
+    <item>
+      <title>Donanım üreticilerinin RGB yazılımları (GCC, Armoury Crate vb.), her 50ms&#x27;de bir SMBus ve WMI üzerinden polling yaparak CPU çekirdeğini böler.
+
+Sonuç: Ortalama FPS aynı kalsa bile frametime fırlar, %1 Low FPS %30&#x27;a kadar çökerek micro-stutter üretir. Arka plandan silin.</title>
+      <description>Donanım üreticilerinin RGB yazılımları (GCC, Armoury Crate vb.), her 50ms&#x27;de bir SMBus ve WMI üzerinden polling yaparak CPU çekirdeğini böler.
+
+Sonuç: Ortalama FPS aynı kalsa bile frametime fırlar, %1 Low FPS %30&#x27;a kadar çökerek micro-stutter üretir. Arka plandan silin.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1795922352</guid>
+      <pubDate>Sun, 29 Nov 2026 06:19:12 +0300</pubDate>
+    </item>
     <item>
       <title>Intel Moon Lake ve Wildcat Lake compute tile kalıp boyutları sızdı.
 
@@ -162,12 +172,6 @@ Eski hotfix sürümlerindeki rastgele 4K IOPS çökmeleri ve boştaki TBW tüket
 Eski hotfix sürümlerindeki rastgele 4K IOPS çökmeleri ve boştaki TBW tüketim sızıntısı bitti.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1795558971</guid>
       <pubDate>Wed, 25 Nov 2026 01:22:51 +0300</pubDate>
-    </item>
-    <item>
-      <title>Gece oyuncuları için gizli ayar: Windows Grafik Ayarları altından Donanım Hızlandırmalı GPU Zamanlamasını kapatmak, anlık %1 Low FPS çöküşlerini engeller. Yarın sabah 09:30&#x27;da paylaşılacak yeni nesil PCIe Gen 5 SSD veri yolu hız dar boğazı analizi için takipte kalın.</title>
-      <description>Gece oyuncuları için gizli ayar: Windows Grafik Ayarları altından Donanım Hızlandırmalı GPU Zamanlamasını kapatmak, anlık %1 Low FPS çöküşlerini engeller. Yarın sabah 09:30&#x27;da paylaşılacak yeni nesil PCIe Gen 5 SSD veri yolu hız dar boğazı analizi için takipte kalın.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1795552801</guid>
-      <pubDate>Tue, 24 Nov 2026 23:40:01 +0300</pubDate>
     </item>
   </channel>
 </rss>
