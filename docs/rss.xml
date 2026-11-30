@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Mon, 30 Nov 2026 20:07:15 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:43:34 +0300</lastBuildDate>
+    <item>
+      <title>Kasım ayında ekran kartı fiyatları ortalama %6 tırmanırken, Qualcomm&#x27;un yeni amiral gemisinde LPDDR6&#x27;dan vazgeçip LPDDR5X kullanması bellek bant genişliğini doğrudan %25 daraltıyor.</title>
+      <description>Kasım ayında ekran kartı fiyatları ortalama %6 tırmanırken, Qualcomm&#x27;un yeni amiral gemisinde LPDDR6&#x27;dan vazgeçip LPDDR5X kullanması bellek bant genişliğini doğrudan %25 daraltıyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796075014</guid>
+      <pubDate>Tue, 01 Dec 2026 00:43:34 +0300</pubDate>
+    </item>
     <item>
       <title>1/ Arka planda çalışan masum görünümlü bazı OEM ve çevre birimi yazılımları, NVMe SSD&#x27;nize günde 80 GB&#x27;tan fazla gereksiz veri yazarak NAND flash ömrünü hızla tüketiyor.</title>
       <description>1/ Arka planda çalışan masum görünümlü bazı OEM ve çevre birimi yazılımları, NVMe SSD&#x27;nize günde 80 GB&#x27;tan fazla gereksiz veri yazarak NAND flash ömrünü hızla tüketiyor.</description>
@@ -170,12 +176,6 @@ Yarın 09:30&#x27;da NAND flash hücre aşınması ve SSD TBW ömrü analizi ile
       <description>NVIDIA 621.40 sürücüsü SSD aşınmasını düzeltirken RTX 50 serisinde DisplayPort sinyal kaybı ve siyah ekran tetikliyor. %1 Low FPS düşüşü yaşamamak için acele etmeyin.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1795706230</guid>
       <pubDate>Thu, 26 Nov 2026 18:17:10 +0300</pubDate>
-    </item>
-    <item>
-      <title>750 dolarlık hazır RTX 5060 sistemler piyasada cazip görünse de, 8GB VRAM sınırının modern AAA oyunlarda %1 Low FPS çöküşlerine yol açtığını unutmayın.</title>
-      <description>750 dolarlık hazır RTX 5060 sistemler piyasada cazip görünse de, 8GB VRAM sınırının modern AAA oyunlarda %1 Low FPS çöküşlerine yol açtığını unutmayın.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1795662131</guid>
-      <pubDate>Thu, 26 Nov 2026 06:02:11 +0300</pubDate>
     </item>
   </channel>
 </rss>

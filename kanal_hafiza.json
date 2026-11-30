@@ -850,6 +850,21 @@
       "anket_secenekleri": [],
       "konu_ozeti": "Arka planda çalışan yazılımların SSD üzerinde yarattığı aşırı TBW tüketimi, NAND flash hücre aşınması ve frametime üzerindeki etkileri.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-01T00:43:34+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796075014"
+      ],
+      "ana_tweetler": [
+        "Kasım ayında ekran kartı fiyatları ortalama %6 tırmanırken, Qualcomm'un yeni amiral gemisinde LPDDR6'dan vazgeçip LPDDR5X kullanması bellek bant genişliğini doğrudan %25 daraltıyor.",
+        "Mobil mimarilerdeki bu tasarruf hamleleri, yoğun yapay zeka çıkarımlarında ve yüksek çözünürlüklü oyun yüklerinde %1 Low FPS değerlerini ve frametime kararlılığını 12ms bandına kilitliyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Kasim ayi GPU fiyat artis trendi ve Qualcomm yeni islemcilerinde LPDDR6 yerine LPDDR5X kullanilmasinin bellek bant genisligini %25 dusurmesi ve frametime uzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
