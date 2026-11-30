@@ -831,6 +831,25 @@
       "anket_secenekleri": [],
       "konu_ozeti": "Gigabyte Radeon RX 9060 8GB lansmanı, 28 CU silikon yapısı, 128-bit bellek veri yolu bant genişliği sınırı ve 1080p oyunlarda VRAM taşmasının %1 Low FPS üzerindeki teknik analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-11-30T20:07:15+03:00",
+      "dilim": "20:30",
+      "aksiyon_tipi": "flood",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796058435"
+      ],
+      "ana_tweetler": [
+        "1/ Arka planda çalışan masum görünümlü bazı OEM ve çevre birimi yazılımları, NVMe SSD'nize günde 80 GB'tan fazla gereksiz veri yazarak NAND flash ömrünü hızla tüketiyor.",
+        "2/ SSD'lerin üzerindeki TBW (Total Bytes Written) sınırları bu tip agresif loglama ve telemetri dövenceleri yüzünden öngörülenden çok daha erken dolabiliyor.",
+        "3/ Özellikle WMI polling döngüleri ve sürekli dosya sistemi loglaması yapan donanım kontrolcâu yazılımları, SLC cache alanını gereksiz yere meşgul ediyor.",
+        "4/ Bu durum sadece disk ömrünü yemekle kalmıyor, aynı zamanda dosya yazma kuyruğunda tıkanma yaratarak oyunlarda anlık frametime sıçramalarına yol açıyor.",
+        "5/ Görev Yöneticisi ve Kaynak İzleyicisi üzerinden disk yazma etkinliklerini inceleyin, arka planda gereksiz veri yazan servisleri hemen devre dışı bırakın.",
+        "6/ Yarın sabahki analize açık döngü: Windows PCIe Bağlantı Durumu Güç Yönetimi (ASPM) kapatılarak DPC latency ve anlık stutter optimizasyonu."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Arka planda çalışan yazılımların SSD üzerinde yarattığı aşırı TBW tüketimi, NAND flash hücre aşınması ve frametime üzerindeki etkileri.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
