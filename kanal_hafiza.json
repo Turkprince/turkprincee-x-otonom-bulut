@@ -865,6 +865,21 @@
       "anket_secenekleri": [],
       "konu_ozeti": "Kasim ayi GPU fiyat artis trendi ve Qualcomm yeni islemcilerinde LPDDR6 yerine LPDDR5X kullanilmasinin bellek bant genisligini %25 dusurmesi ve frametime uzerindeki teknik analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-01T07:14:11+03:00",
+      "dilim": "08:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796098451"
+      ],
+      "ana_tweetler": [
+        "Konsollarda GTA 6 yoğunluğu sıvı metal termal macun kurumasını tetikleyip servislerde anakart onarımlarını patlattı.",
+        "3 haneli sıcaklıklar ve %1 Low FPS çöküşleri yaşamamak için konsolunuzu dikey değil yatay konumda kullanın."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "GTA 6 konsol sıvı metal kuruması ve dikey kullanımın termal etkisi",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
