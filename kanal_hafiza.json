@@ -908,6 +908,25 @@
       "anket_secenekleri": [],
       "konu_ozeti": "OLED panel ABL parlaklık sınırlaması, tam ekran beyaz sahnelerde nit düşüşü ve göz yorgunluğu teknik analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-01T12:37:16+03:00",
+      "dilim": "13:00",
+      "aksiyon_tipi": "anket",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796117836"
+      ],
+      "ana_tweetler": [
+        "Konsol soğutma ezberleri bozuluyor. Aylar süren yoğun yük altında konsol APU sıvı metal uygulaması kuruyor, sıcaklıklar uçuyor ve %1 Low FPS çöküşleri tetikleniyor.\n\nSizce bu kronik termal dar boğazın en kalıcı ve risksiz ev tipi müdahale çözümü hangisi olmalı?"
+      ],
+      "anket_secenekleri": [
+        "Termal Macun Değişimi",
+        "Bakır Levha Modifikasyonu",
+        "Harici Vakumlu Soğutucu",
+        "Garantili Servis Bakımı"
+      ],
+      "konu_ozeti": "Konsol sıvı metal kuruması ve termal dar boğaz karşısında uygulanan soğutma yöntemlerini karşılaştıran anket.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
