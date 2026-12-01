@@ -894,6 +894,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "DisplayPort DSC sıkıştırma mekanizması, bant genişliği darboğazı, 8-bit+FRC renk geçişi ve banding artefaktları teknik analizi",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-01T11:11:32+03:00",
+      "dilim": "11:20",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796112692"
+      ],
+      "ana_tweetler": [
+        "OLED ekranlarda pikselleri koruyan ABL parlaklık sınırlaması, statik UI elemanlarında %40'a varan nit düşüşüne yol açar.\n\nTam ekran beyaz sahnelerde 250 nit eşiğini aşamayan paneller, yüksek kontrast yanılsamasıyla göz yorgunluğunu tetikler."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "OLED panel ABL parlaklık sınırlaması, tam ekran beyaz sahnelerde nit düşüşü ve göz yorgunluğu teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
