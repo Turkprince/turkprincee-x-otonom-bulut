@@ -29,56 +29,56 @@
       "hedef_dilim": "09:30",
       "soz_verilen_konu": "Ev Wi-Fi 5GHz kanal çakışması (DFS / 80MHz vs 160MHz) ve oyunlarda ani ping sıçraması çözümü",
       "kaynak_tweet_id": "X_NATIVE_SCHEDULED_2324",
-      "tamamlandi": false
+      "tamamlandi": true
     },
     {
       "hedef_tarih": "2026-11-23",
       "hedef_dilim": "09:30",
       "soz_verilen_konu": "Gece mikro ipucu ve Gen 4 NVMe SSD TBW tüketimi ile yarın sabahki analize açık döngü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1795375906",
-      "tamamlandi": false
+      "tamamlandi": true
     },
     {
       "hedef_tarih": "2026-11-24",
       "hedef_dilim": "09:30",
       "soz_verilen_konu": "Windows Donanım Hızlandırmalı GPU Zamanlaması (HAGS) kapatılarak FPS droplarının önlenmesi ve PCIe Gen 5 SSD veri yolu analizi için açık döngü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1795465891",
-      "tamamlandi": false
+      "tamamlandi": true
     },
     {
       "hedef_tarih": "2026-11-25",
       "hedef_dilim": "09:30",
       "soz_verilen_konu": "Gece mikro ipucu olarak Windows HAGS kapatılması ve %1 Low FPS optimizasyonu verildi, yarın sabahki PCIe Gen 5 SSD veri yolu analizi için açık döngü kuruldu.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1795552801",
-      "tamamlandi": false
+      "tamamlandi": true
     },
     {
       "hedef_tarih": "2026-11-27",
       "hedef_dilim": "09:30",
       "soz_verilen_konu": "Gece mikro ipucu olarak 1ms MPRT vs GtG piksel tepki süresi ve ghosting çözümü verildi, yarın sabahki NAND flash hücre aşınması ve SSD TBW analizi için açık döngü kuruldu.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1795721211",
-      "tamamlandi": false
+      "tamamlandi": true
     },
     {
       "hedef_tarih": "2026-11-28",
       "hedef_dilim": "09:30",
       "soz_verilen_konu": "Ağ kartlarındaki Energy Efficient Ethernet (EEE) özelliğinin kapatılmasıyla 10-15ms jitter ve ani ping sıçramasının önlenmesi mikro ipucu ve sabah 09:30 OEM yazılımları SSD TBW aşınması analizi açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1795807122",
-      "tamamlandi": false
+      "tamamlandi": true
     },
     {
       "hedef_tarih": "2026-11-29",
       "hedef_dilim": "09:30",
       "soz_verilen_konu": "MPO kaynaklı frametime dalgalanması ve Discord donanım ivmesi mikro ipucu; sabah 09:30 Fast VA panellerde 35ms siyah piksel geçiş gecikmesi analizi açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1795895895",
-      "tamamlandi": false
+      "tamamlandi": true
     },
     {
       "hedef_tarih": "2026-11-30",
       "hedef_dilim": "09:30",
       "soz_verilen_konu": "Windows PCIe Bağlantı Durumu Güç Yönetimi (ASPM) kapatılmasıyla DPC latency ve anlık stutter optimizasyonu mikro ipucu; sabah 09:30 DisplayPort DSC sıkıştırması ve renk derinliği kaybı analizi açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1795984214",
-      "tamamlandi": false
+      "tamamlandi": true
     }
   ],
   "son_14_gun_konu_hafizasi": [
@@ -879,6 +879,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "GTA 6 konsol sıvı metal kuruması ve dikey kullanımın termal etkisi",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-01T09:05:32+03:00",
+      "dilim": "09:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796105132"
+      ],
+      "ana_tweetler": [
+        "DisplayPort DSC sıkıştırması kullanırken 4K 240Hz görüntüde 10-bit renk derinliği yerine 8-bit+FRC geçişi yaşanabilir.\n\nBandwidth sınırı aşıldığında pikseller arası sıkıştırma algoritması renk geçişlerinde banding artefaktlarına yol açar."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "DisplayPort DSC sıkıştırma mekanizması, bant genişliği darboğazı, 8-bit+FRC renk geçişi ve banding artefaktları teknik analizi",
       "gelir_aksiyonu_var_mi": false
     }
   ]
