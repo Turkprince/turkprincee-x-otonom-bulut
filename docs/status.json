@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-01T12:37:16+03:00",
-  "durum": "Aktif — Son yayın: 13:00 (anket)",
+  "guncellenme_tsi": "2026-12-02T03:04:54+03:00",
+  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 22,
@@ -8,6 +8,20 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-02T03:04:54+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796169894"
+      ],
+      "ana_tweetler": [
+        "Micron, 1γ düğümünde 9200 MT/s DDR5 CUDIMM modüllerini sahaya sürdü.\n\nDahili CKD (saat sürücüsü) çipi, yüksek frekansta bellek kontrolcüsü üzerindeki jitter ve sinyal gürültüsünü kesiyor. %20 daha az güçle 64 GB bloklarda frametime kararlılığı seviye atlayacak."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Micron 1γ EUV tabanlı 9200 MT/s DDR5 CUDIMM örneklemesi, entegre CKD saat sürücüsü ile bellek kontrolcüsü jitter optimizasyonu ve frametime kararlılığı analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-01T12:37:16+03:00",
       "dilim": "13:00",
@@ -149,20 +163,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "12VHPWR / 12V-2x6 güç kablolarının erimesi, terminal direnci, Joule ısıtması, bükülme yarıçapı ve 12V ripple dalgalanması teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-11-29T06:19:12+03:00",
-      "dilim": "08:15",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1795922352"
-      ],
-      "ana_tweetler": [
-        "Donanım üreticilerinin RGB yazılımları (GCC, Armoury Crate vb.), her 50ms'de bir SMBus ve WMI üzerinden polling yaparak CPU çekirdeğini böler.\n\nSonuç: Ortalama FPS aynı kalsa bile frametime fırlar, %1 Low FPS %30'a kadar çökerek micro-stutter üretir. Arka plandan silin."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "RGB kontrol yazılımlarının (GCC, Armoury Crate) SMBus ve WMI polling ile arka planda yarattığı frametime dalgalanması ve %1 Low FPS düşüşü teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
