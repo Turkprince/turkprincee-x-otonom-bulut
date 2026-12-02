@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-02T03:04:54+03:00",
-  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-02T06:34:27+03:00",
+  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 22,
@@ -8,6 +8,20 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-02T06:34:27+03:00",
+      "dilim": "08:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796182467"
+      ],
+      "ana_tweetler": [
+        "DDR5 belleklerde 9200 MT/s hız sınırı sadece hız değil, CUDIMM entegre CKD saat sürücüsü ile jitter değerini düşürerek frametime kararlılığı sağlıyor.\n\nEski nesil modüllerdeki %1 Low FPS dalgalanmalarının temel sebebi bellek kontrolcüsünün yaşadığı sinyal bozulması."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Micron 1γ EUV tabanlı 9200 MT/s DDR5 CUDIMM modüllerinin entegre CKD saat sürücüsü ve jitter optimizasyonu ile %1 Low FPS frametime kararlılığı analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-02T03:04:54+03:00",
       "dilim": "01:30",
@@ -144,25 +158,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Windows PCIe Bağlantı Durumu Güç Yönetimi (ASPM) kapatılmasıyla DPC latency ve anlık stutter optimizasyonu mikro ipucu; sabah 09:30 DisplayPort DSC sıkıştırması ve renk derinliği kaybı analizi açık döngüsü.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-11-29T20:10:30+03:00",
-      "dilim": "20:30",
-      "aksiyon_tipi": "flood",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1795972230"
-      ],
-      "ana_tweetler": [
-        "1/ 600W+ güç tüketen kartlarda eriyen 12VHPWR / 12V-2x6 bağlantı kabloları sadece kötü takmadan ibaret değil. Havacılık sınıfı terminallerin termal genleşme sınırları ve %100 yük altındaki direnç artışını inceliyoruz.",
-        "2/ 16 pinli güç konnektörlerinde pin başına düşen akım 9.2 Amperi buluyor. Konnektör yuvaya milimetrik olarak tam oturmadığında temas direnci artar ve Joule ısıtması formülüne göre lokal sıcaklık saniyeler içinde 100°C sınırını aşar.",
-        "3/ Piyasadaki bazı 12V-2x6 kabloların içindeki bakır kesit alanı standartların altında kalıyor. Yüksek akım yoğunluğu, terminal plastiklerinin yumuşamasına ve hatta hava kalitesi sensörlerinin algılayacağı düzeyde mikro partikül salınımına yol açıyor.",
-        "4/ Özellikle Lian Li Strimer benzeri kalın RGB uzatma kabloları kullanıldığında, kablo bükülme yarıçapı üreticilerin önerdiği 35mm sınırının altına düşüyor. Bu da lehim noktalarında mekanik gerilim ve micro-fracture oluşturuyor.",
-        "5/ PSU tarafındaki çıkış dalgalanması (12V ripple) 50mV sınırını aştığında, anahtarlama gürültüsü kablo üzerindeki bakır yolları rezonansa sokarak dielektrik bozulmayı hızlandırıyor ve erime sürecini tetikliyor.",
-        "6/ Çözüm? Kabloyu kasaya monte ederken konnektörün sarı çizgisinin tamamen kaybolduğundan emin olun. 180 derece bükmeyin, PSU tarafındaki pinleri termal kamera veya yazılımla 12V hat düşüşü açısından düzenli olarak takip edin."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "12VHPWR / 12V-2x6 güç kablolarının erimesi, terminal direnci, Joule ısıtması, bükülme yarıçapı ve 12V ripple dalgalanması teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

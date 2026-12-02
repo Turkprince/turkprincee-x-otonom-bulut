@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 02 Dec 2026 03:04:54 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:34:27 +0300</lastBuildDate>
+    <item>
+      <title>DDR5 belleklerde 9200 MT/s hız sınırı sadece hız değil, CUDIMM entegre CKD saat sürücüsü ile jitter değerini düşürerek frametime kararlılığı sağlıyor.
+
+Eski nesil modüllerdeki %1 Low FPS dalgalanmalarının temel sebebi bellek kontrolcüsünün yaşadığı sinyal bozulması.</title>
+      <description>DDR5 belleklerde 9200 MT/s hız sınırı sadece hız değil, CUDIMM entegre CKD saat sürücüsü ile jitter değerini düşürerek frametime kararlılığı sağlıyor.
+
+Eski nesil modüllerdeki %1 Low FPS dalgalanmalarının temel sebebi bellek kontrolcüsünün yaşadığı sinyal bozulması.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796182467</guid>
+      <pubDate>Wed, 02 Dec 2026 06:34:27 +0300</pubDate>
+    </item>
     <item>
       <title>Micron, 1γ düğümünde 9200 MT/s DDR5 CUDIMM modüllerini sahaya sürdü.
 
@@ -182,12 +192,6 @@ Kart boştayken uykuya geçip her pakette 12ms gecikme ekler. Aygıt Yöneticisi
 Yarın 09:30&#x27;da SSD&#x27;nizi arka planda eriten OEM ses yazılımlarını inceliyoruz.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1795807122</guid>
       <pubDate>Fri, 27 Nov 2026 22:18:42 +0300</pubDate>
-    </item>
-    <item>
-      <title>1/ Sadece 619 dolara satılan RX 9070 GRE ve Black Friday indirimleri göründüğü kadar masum mu? Donanım pazarındaki bu fiyat hamlesinin arkasında yatan teknik maliyetleri ve gizli darboğazları masaya yatırıyoruz.</title>
-      <description>1/ Sadece 619 dolara satılan RX 9070 GRE ve Black Friday indirimleri göründüğü kadar masum mu? Donanım pazarındaki bu fiyat hamlesinin arkasında yatan teknik maliyetleri ve gizli darboğazları masaya yatırıyoruz.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1795799460</guid>
-      <pubDate>Fri, 27 Nov 2026 20:11:00 +0300</pubDate>
     </item>
   </channel>
 </rss>
