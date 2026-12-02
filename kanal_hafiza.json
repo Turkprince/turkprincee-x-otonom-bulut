@@ -969,6 +969,25 @@
       "anket_secenekleri": [],
       "konu_ozeti": "Micron 1y EUV tabanli 9200 MT/s DDR5 CUDIMM modul orneklemesi, entegre CKD saat surucusu, bellek kontrolcusu jitter optimizasyonu ve frametime kararliligi analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-02T13:50:50+03:00",
+      "dilim": "13:00",
+      "aksiyon_tipi": "anket",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796208650"
+      ],
+      "ana_tweetler": [
+        "Intel Core Ultra 400 serisi Nova Lake işlemciler ve LGA 1954 soket yapısına geçişte sizce en kritik eşik hangisi olacak? Anakart maliyetleri mi yoksa bellek kontrolcüsü kararlılığı mı?"
+      ],
+      "anket_secenekleri": [
+        "Anakart maliyeti",
+        "Bellek kararlılığı",
+        "Termal limitler",
+        "Performans artışı"
+      ],
+      "konu_ozeti": "Intel Nova Lake ve LGA 1954 soket geçişi ile anakart maliyeti ve bellek kararlılığı odaklı anket çalışması.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }

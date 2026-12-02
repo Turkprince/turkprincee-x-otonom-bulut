@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 02 Dec 2026 10:28:19 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:50:50 +0300</lastBuildDate>
+    <item>
+      <title>Intel Core Ultra 400 serisi Nova Lake işlemciler ve LGA 1954 soket yapısına geçişte sizce en kritik eşik hangisi olacak? Anakart maliyetleri mi yoksa bellek kontrolcüsü kararlılığı mı?</title>
+      <description>Intel Core Ultra 400 serisi Nova Lake işlemciler ve LGA 1954 soket yapısına geçişte sizce en kritik eşik hangisi olacak? Anakart maliyetleri mi yoksa bellek kontrolcüsü kararlılığı mı?</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796208650</guid>
+      <pubDate>Wed, 02 Dec 2026 13:50:50 +0300</pubDate>
+    </item>
     <item>
       <title>Micron 1γ DDR5 modülleri 9200 MT/s hız ve entegre CKD saat sürücüsü ile örnekleniyor. 64 GB kapasite sunan bu bellekler, bellek kontrolcüsü jitter değerini düşürerek frametime kararlılığını doğrudan artırıyor.</title>
       <description>Micron 1γ DDR5 modülleri 9200 MT/s hız ve entegre CKD saat sürücüsü ile örnekleniyor. 64 GB kapasite sunan bu bellekler, bellek kontrolcüsü jitter değerini düşürerek frametime kararlılığını doğrudan artırıyor.</description>
@@ -174,16 +180,6 @@ Devasa L3/L4 önbellek, AMD X3D gibi RAM&#x27;e çıkış ihtiyacını keserek f
       <description>PCIe 5.0 SSD alırken $0.18/GB etiketine aldanmayın. 14 GB/s hız sunan bu sürücüler, DRAM önbellekleri tükendiğinde SLC cache bypass modunda 800 MB/s seviyesine çakılır.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1795834512</guid>
       <pubDate>Sat, 28 Nov 2026 05:55:12 +0300</pubDate>
-    </item>
-    <item>
-      <title>Asya tedarik zincirinden gece sızıntısı: RTX 50 serisinde TSMC 4NP döküm kotalarının kurumsal çiplere kaymasıyla MSI tarafında masaüstü Blackwell arzı sert daralıyor.
-
-28 Gbps GDDR7 modül tedariği ve daralan silikon payı, lansmanda ciddi stok krizine işaret ediyor.</title>
-      <description>Asya tedarik zincirinden gece sızıntısı: RTX 50 serisinde TSMC 4NP döküm kotalarının kurumsal çiplere kaymasıyla MSI tarafında masaüstü Blackwell arzı sert daralıyor.
-
-28 Gbps GDDR7 modül tedariği ve daralan silikon payı, lansmanda ciddi stok krizine işaret ediyor.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1795813833</guid>
-      <pubDate>Sat, 28 Nov 2026 00:10:33 +0300</pubDate>
     </item>
   </channel>
 </rss>
