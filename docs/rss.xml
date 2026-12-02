@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 02 Dec 2026 15:09:40 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:25:39 +0300</lastBuildDate>
+    <item>
+      <title>AAA oyun boyutlarının şişmesine karşı çıkan Microsoft, DirectStorage 1.4 ile sıkıştırılmış dokularda %50 küçülme vadediyor.
+
+NVMe veri yolunda CPU yükünü sıfırlayan bu hamle, VRAM taşmalarını ve %1 Low FPS çöküşlerini engellemek için kritik bir dönüm noktası.</title>
+      <description>AAA oyun boyutlarının şişmesine karşı çıkan Microsoft, DirectStorage 1.4 ile sıkıştırılmış dokularda %50 küçülme vadediyor.
+
+NVMe veri yolunda CPU yükünü sıfırlayan bu hamle, VRAM taşmalarını ve %1 Low FPS çöküşlerini engellemek için kritik bir dönüm noktası.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796217939</guid>
+      <pubDate>Wed, 02 Dec 2026 16:25:39 +0300</pubDate>
+    </item>
     <item>
       <title>1ms GtG ile 0.5ms MPRT pazarlama yalanıyla monitör satıyorlar. MPRT arka ışık yanıp sönmesiyle (strobe) gözü kandırırken, gerçek GtG piksel tepki süresi yüksekse gölgelenme (ghosting) ve frametime dalgalanması kaçınılmazdır.</title>
       <description>1ms GtG ile 0.5ms MPRT pazarlama yalanıyla monitör satıyorlar. MPRT arka ışık yanıp sönmesiyle (strobe) gözü kandırırken, gerçek GtG piksel tepki süresi yüksekse gölgelenme (ghosting) ve frametime dalgalanması kaçınılmazdır.</description>
@@ -166,20 +176,6 @@ Yarın 09:30&#x27;da 300Hz VA panellerdeki 35ms siyah piksel geçiş tuzağını
       <description>GTA 6 ilk yamasından sonra konsol grafiklerinde düşüş iddiaları artarken nesne detay kaybı ve aydınlatma bozulmaları frametime dalgalanmalarına yol açıyor. %1 Low FPS düşüşlerini engellemek için konsol VRR ve dinamik çözünürlük ayarlarını güncel tutun.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1795882196</guid>
       <pubDate>Sat, 28 Nov 2026 19:09:56 +0300</pubDate>
-    </item>
-    <item>
-      <title>Intel Razor Lake ile doğru yöne dönüyor: 0 E-Core, 12 P-Core ve 120 MB bLLC önbellek.
-
-Hibrit mimarinin thread yönetimi ve ring bus gecikmesi %1 Low FPS katiliydi.
-
-Devasa L3/L4 önbellek, AMD X3D gibi RAM&#x27;e çıkış ihtiyacını keserek frametime dalgalanmasını bitirir.</title>
-      <description>Intel Razor Lake ile doğru yöne dönüyor: 0 E-Core, 12 P-Core ve 120 MB bLLC önbellek.
-
-Hibrit mimarinin thread yönetimi ve ring bus gecikmesi %1 Low FPS katiliydi.
-
-Devasa L3/L4 önbellek, AMD X3D gibi RAM&#x27;e çıkış ihtiyacını keserek frametime dalgalanmasını bitirir.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1795876033</guid>
-      <pubDate>Sat, 28 Nov 2026 17:27:13 +0300</pubDate>
     </item>
   </channel>
 </rss>
