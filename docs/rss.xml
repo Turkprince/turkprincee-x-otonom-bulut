@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 02 Dec 2026 06:34:27 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:28:19 +0300</lastBuildDate>
+    <item>
+      <title>Micron 1γ DDR5 modülleri 9200 MT/s hız ve entegre CKD saat sürücüsü ile örnekleniyor. 64 GB kapasite sunan bu bellekler, bellek kontrolcüsü jitter değerini düşürerek frametime kararlılığını doğrudan artırıyor.</title>
+      <description>Micron 1γ DDR5 modülleri 9200 MT/s hız ve entegre CKD saat sürücüsü ile örnekleniyor. 64 GB kapasite sunan bu bellekler, bellek kontrolcüsü jitter değerini düşürerek frametime kararlılığını doğrudan artırıyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796196499</guid>
+      <pubDate>Wed, 02 Dec 2026 10:28:19 +0300</pubDate>
+    </item>
     <item>
       <title>DDR5 belleklerde 9200 MT/s hız sınırı sadece hız değil, CUDIMM entegre CKD saat sürücüsü ile jitter değerini düşürerek frametime kararlılığı sağlıyor.
 
@@ -178,20 +184,6 @@ Devasa L3/L4 önbellek, AMD X3D gibi RAM&#x27;e çıkış ihtiyacını keserek f
 28 Gbps GDDR7 modül tedariği ve daralan silikon payı, lansmanda ciddi stok krizine işaret ediyor.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1795813833</guid>
       <pubDate>Sat, 28 Nov 2026 00:10:33 +0300</pubDate>
-    </item>
-    <item>
-      <title>Oyunlarda ani ping sıçramasının gizli sebebi: Ağ kartındaki &#x27;Energy Efficient Ethernet&#x27;.
-
-Kart boştayken uykuya geçip her pakette 12ms gecikme ekler. Aygıt Yöneticisi&#x27;nden kapatın.
-
-Yarın 09:30&#x27;da SSD&#x27;nizi arka planda eriten OEM ses yazılımlarını inceliyoruz.</title>
-      <description>Oyunlarda ani ping sıçramasının gizli sebebi: Ağ kartındaki &#x27;Energy Efficient Ethernet&#x27;.
-
-Kart boştayken uykuya geçip her pakette 12ms gecikme ekler. Aygıt Yöneticisi&#x27;nden kapatın.
-
-Yarın 09:30&#x27;da SSD&#x27;nizi arka planda eriten OEM ses yazılımlarını inceliyoruz.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1795807122</guid>
-      <pubDate>Fri, 27 Nov 2026 22:18:42 +0300</pubDate>
     </item>
   </channel>
 </rss>
