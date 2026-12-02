@@ -1017,6 +1017,21 @@
       "anket_secenekleri": [],
       "konu_ozeti": "Microsoft DirectStorage 1.4 güncellemesinin sıkıştırılmış doku varlıklarında %50 küçülme sağlaması ve VRAM taşması ile %1 Low FPS üzerindeki teknik optimizasyon etkisi analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-02T17:43:47+03:00",
+      "dilim": "18:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796222627"
+      ],
+      "ana_tweetler": [
+        "TSMC N2X mimarisiyle 6.0 GHz sınırını zorlayacak Zen 6 işlemciler, ring bus gecikmesini düşürerek %1 Low FPS değerlerinde devrim yaratmaya hazırlanıyor.",
+        "Yüksek frekans tek başına yetmez; bellek kontrolcüsü jitter kararlılığı ve frametime sürekliliği sağlanmazsa anlık takılmalar kaçınılmaz olur."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "AMD Zen 6 masaüstü işlemcilerin 6.0 GHz frekans potansiyeli, TSMC N2X süreci ve frametime kararlılığı ile %1 Low FPS üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
