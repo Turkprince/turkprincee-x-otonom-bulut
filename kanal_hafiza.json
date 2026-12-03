@@ -1065,6 +1065,20 @@
       ],
       "konu_ozeti": "Xbox Series X ve S konsollar için Mesa tabanlı yeni AMD derleyicinin shader performans kazançları ve frametime optimizasyonu odaklı anket çalışması.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-03T15:15:14+03:00",
+      "dilim": "15:00",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796300114"
+      ],
+      "ana_tweetler": [
+        "\"Dinamik kontrast\" veya \"Mega yenileme hızı\" etiketleriyle satılan panellerin %80'i gerçeği yansıtmaz.\n\n3000:1 statik kontrast sunmayan VA veya IPS ekranlar, gerçek karanlık sahnelerde detayları yok eder ve ghosting yaratır. Sadece pazarlama terimlerine aldanmayın."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Pazarlama terimlerinin ve sahte kontrast oranlarının tüketiciler üzerindeki teknik yanılgısı ve panel performansı analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }

@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Thu, 03 Dec 2026 13:29:52 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:15:14 +0300</lastBuildDate>
+    <item>
+      <title>&quot;Dinamik kontrast&quot; veya &quot;Mega yenileme hızı&quot; etiketleriyle satılan panellerin %80&#x27;i gerçeği yansıtmaz.
+
+3000:1 statik kontrast sunmayan VA veya IPS ekranlar, gerçek karanlık sahnelerde detayları yok eder ve ghosting yaratır. Sadece pazarlama terimlerine aldanmayın.</title>
+      <description>&quot;Dinamik kontrast&quot; veya &quot;Mega yenileme hızı&quot; etiketleriyle satılan panellerin %80&#x27;i gerçeği yansıtmaz.
+
+3000:1 statik kontrast sunmayan VA veya IPS ekranlar, gerçek karanlık sahnelerde detayları yok eder ve ghosting yaratır. Sadece pazarlama terimlerine aldanmayın.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796300114</guid>
+      <pubDate>Thu, 03 Dec 2026 15:15:14 +0300</pubDate>
+    </item>
     <item>
       <title>Xbox Series X ve S konsollarda Mesa tabanlı yeni AMD derleyici ile %2 ila %16 arasında değişen shader performans kazançları gündeme geldi.
 
@@ -166,16 +176,6 @@ Sonuç: Ortalama FPS aynı kalsa bile frametime fırlar, %1 Low FPS %30&#x27;a k
 Sonuç: Ortalama FPS aynı kalsa bile frametime fırlar, %1 Low FPS %30&#x27;a kadar çökerek micro-stutter üretir. Arka plandan silin.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1795922352</guid>
       <pubDate>Sun, 29 Nov 2026 06:19:12 +0300</pubDate>
-    </item>
-    <item>
-      <title>Intel Moon Lake ve Wildcat Lake compute tile kalıp boyutları sızdı.
-
-Mimari alandaki daralma transistör yoğunluğunu artırırken L3 önbellek yerleşimini baskılıyor. Ring bus gecikmesi 65ns üzerine çıkarsa özellikle rekabetçi oyunlarda %1 Low FPS dalgalanması kaçınılmaz.</title>
-      <description>Intel Moon Lake ve Wildcat Lake compute tile kalıp boyutları sızdı.
-
-Mimari alandaki daralma transistör yoğunluğunu artırırken L3 önbellek yerleşimini baskılıyor. Ring bus gecikmesi 65ns üzerine çıkarsa özellikle rekabetçi oyunlarda %1 Low FPS dalgalanması kaçınılmaz.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1795900613</guid>
-      <pubDate>Sun, 29 Nov 2026 00:16:53 +0300</pubDate>
     </item>
   </channel>
 </rss>
