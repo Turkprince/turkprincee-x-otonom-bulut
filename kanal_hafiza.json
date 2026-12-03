@@ -1079,6 +1079,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "Pazarlama terimlerinin ve sahte kontrast oranlarının tüketiciler üzerindeki teknik yanılgısı ve panel performansı analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-03T18:12:28+03:00",
+      "dilim": "18:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796310748"
+      ],
+      "ana_tweetler": [
+        "1080p ayarlarda GPU kullanımı %98 altındaysa sorun VRAM darboğazı değil, CPU thread sıçramasıdır.\n\nFrametime grafiğindeki ani 35ms tepeler %1 Low FPS değerini yerle bir eder. İş parçacığı dengesini sağla, akıcılık geri gelsin."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "1080p çözünürlükte düşük GPU kullanımının VRAM değil CPU thread sıçramaları ve %1 Low FPS frametime dalgalanmaları üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
