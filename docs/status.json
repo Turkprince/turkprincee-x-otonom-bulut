@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-03T11:28:34+03:00",
-  "durum": "Aktif — Son yayın: 11:20 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-03T13:29:52+03:00",
+  "durum": "Aktif — Son yayın: 13:00 (anket)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 22,
@@ -8,6 +8,25 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-03T13:29:52+03:00",
+      "dilim": "13:00",
+      "aksiyon_tipi": "anket",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796293792"
+      ],
+      "ana_tweetler": [
+        "Xbox Series X ve S konsollarda Mesa tabanlı yeni AMD derleyici ile %2 ila %16 arasında değişen shader performans kazançları gündeme geldi.\n\nSizce bu yazılımsal optimizasyonlar konsol oyunlarında %1 Low FPS ve frametime kararlılığını kalıcı olarak çözer mi?"
+      ],
+      "anket_secenekleri": [
+        "Kesinlikle çözer",
+        "Kısmen rahatlatır",
+        "Fark yaratmaz",
+        "Donanım sınırı aşılmaz"
+      ],
+      "konu_ozeti": "Xbox Series X ve S konsollar için Mesa tabanlı yeni AMD derleyicinin shader performans kazançları ve frametime optimizasyonu odaklı anket çalışması.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-03T11:28:34+03:00",
       "dilim": "11:20",
@@ -144,20 +163,6 @@
         "Garantili Servis Bakımı"
       ],
       "konu_ozeti": "Konsol sıvı metal kuruması ve termal dar boğaz karşısında uygulanan soğutma yöntemlerini karşılaştıran anket.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-01T11:11:32+03:00",
-      "dilim": "11:20",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796112692"
-      ],
-      "ana_tweetler": [
-        "OLED ekranlarda pikselleri koruyan ABL parlaklık sınırlaması, statik UI elemanlarında %40'a varan nit düşüşüne yol açar.\n\nTam ekran beyaz sahnelerde 250 nit eşiğini aşamayan paneller, yüksek kontrast yanılsamasıyla göz yorgunluğunu tetikler."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "OLED panel ABL parlaklık sınırlaması, tam ekran beyaz sahnelerde nit düşüşü ve göz yorgunluğu teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
