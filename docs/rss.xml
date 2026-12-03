@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Thu, 03 Dec 2026 18:12:28 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:07:43 +0300</lastBuildDate>
+    <item>
+      <title>Eski optik sürücü PxHlpa64.sys sürücüsü Windows 11 açılışını kilitliyor. C:\Windows\System32\drivers yolundan silip BSOD ve boot döngüsünü bitirin.
+
+Yarın 09:30&#x27;da RTX 5070 VRAM sınırının %1 Low FPS üzerindeki etkisini masaya yatıracağız.</title>
+      <description>Eski optik sürücü PxHlpa64.sys sürücüsü Windows 11 açılışını kilitliyor. C:\Windows\System32\drivers yolundan silip BSOD ve boot döngüsünü bitirin.
+
+Yarın 09:30&#x27;da RTX 5070 VRAM sınırının %1 Low FPS üzerindeki etkisini masaya yatıracağız.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796324863</guid>
+      <pubDate>Thu, 03 Dec 2026 22:07:43 +0300</pubDate>
+    </item>
     <item>
       <title>1080p ayarlarda GPU kullanımı %98 altındaysa sorun VRAM darboğazı değil, CPU thread sıçramasıdır.
 
@@ -170,12 +180,6 @@ Yarın 09:30&#x27;da DisplayPort DSC sıkıştırmasının 10-bit renk kaybı an
 Yarın 09:30&#x27;da DisplayPort DSC sıkıştırmasının 10-bit renk kaybı analizindeyiz.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1795984214</guid>
       <pubDate>Sun, 29 Nov 2026 23:30:14 +0300</pubDate>
-    </item>
-    <item>
-      <title>1/ 600W+ güç tüketen kartlarda eriyen 12VHPWR / 12V-2x6 bağlantı kabloları sadece kötü takmadan ibaret değil. Havacılık sınıfı terminallerin termal genleşme sınırları ve %100 yük altındaki direnç artışını inceliyoruz.</title>
-      <description>1/ 600W+ güç tüketen kartlarda eriyen 12VHPWR / 12V-2x6 bağlantı kabloları sadece kötü takmadan ibaret değil. Havacılık sınıfı terminallerin termal genleşme sınırları ve %100 yük altındaki direnç artışını inceliyoruz.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1795972230</guid>
-      <pubDate>Sun, 29 Nov 2026 20:10:30 +0300</pubDate>
     </item>
   </channel>
 </rss>

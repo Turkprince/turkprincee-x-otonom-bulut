@@ -79,6 +79,13 @@
       "soz_verilen_konu": "Windows PCIe Bağlantı Durumu Güç Yönetimi (ASPM) kapatılmasıyla DPC latency ve anlık stutter optimizasyonu mikro ipucu; sabah 09:30 DisplayPort DSC sıkıştırması ve renk derinliği kaybı analizi açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1795984214",
       "tamamlandi": true
+    },
+    {
+      "hedef_tarih": "2026-12-04",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "Windows 11 PxHlpa64.sys optik sürücü çakışması ve boot döngüsü mikro ipucu; yarın 09:30 RTX 5070 VRAM sınırı analizi açık döngüsü.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1796324863",
+      "tamamlandi": false
     }
   ],
   "son_14_gun_konu_hafizasi": [
@@ -1092,6 +1099,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "1080p çözünürlükte düşük GPU kullanımının VRAM değil CPU thread sıçramaları ve %1 Low FPS frametime dalgalanmaları üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-03T22:07:43+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796324863"
+      ],
+      "ana_tweetler": [
+        "Eski optik sürücü PxHlpa64.sys sürücüsü Windows 11 açılışını kilitliyor. C:\\Windows\\System32\\drivers yolundan silip BSOD ve boot döngüsünü bitirin.\n\nYarın 09:30'da RTX 5070 VRAM sınırının %1 Low FPS üzerindeki etkisini masaya yatıracağız."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Windows 11 PxHlpa64.sys optik sürücü çakışması ve boot döngüsü mikro ipucu; yarın 09:30 RTX 5070 VRAM sınırı analizi açık döngüsü.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
