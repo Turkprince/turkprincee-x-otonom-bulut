@@ -1032,6 +1032,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "AMD Zen 6 masaüstü işlemcilerin 6.0 GHz frekans potansiyeli, TSMC N2X süreci ve frametime kararlılığı ile %1 Low FPS üzerindeki teknik analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-03T11:28:34+03:00",
+      "dilim": "11:20",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796286514"
+      ],
+      "ana_tweetler": [
+        "OLED ekranlarda piksellerin ömrünü uzatan ABL algoritması, tam beyaz sahnelerde parlaklığı aniden 250 nit seviyesine kelepçeler.\n\nStatik arayüzlerde %100 beyaz doluluk oranı yerine koyu tema kullanmak, organik bileşiklerin termal stresini %40 azaltarak ömrü uzatır."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "OLED panel ABL mekanizmasinin tam beyaz sahnelerdeki parlaklik kisitlamasi, termal stres ve piksel omru uzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }

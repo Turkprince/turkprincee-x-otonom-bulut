@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 02 Dec 2026 17:43:47 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:28:34 +0300</lastBuildDate>
+    <item>
+      <title>OLED ekranlarda piksellerin ömrünü uzatan ABL algoritması, tam beyaz sahnelerde parlaklığı aniden 250 nit seviyesine kelepçeler.
+
+Statik arayüzlerde %100 beyaz doluluk oranı yerine koyu tema kullanmak, organik bileşiklerin termal stresini %40 azaltarak ömrü uzatır.</title>
+      <description>OLED ekranlarda piksellerin ömrünü uzatan ABL algoritması, tam beyaz sahnelerde parlaklığı aniden 250 nit seviyesine kelepçeler.
+
+Statik arayüzlerde %100 beyaz doluluk oranı yerine koyu tema kullanmak, organik bileşiklerin termal stresini %40 azaltarak ömrü uzatır.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796286514</guid>
+      <pubDate>Thu, 03 Dec 2026 11:28:34 +0300</pubDate>
+    </item>
     <item>
       <title>TSMC N2X mimarisiyle 6.0 GHz sınırını zorlayacak Zen 6 işlemciler, ring bus gecikmesini düşürerek %1 Low FPS değerlerinde devrim yaratmaya hazırlanıyor.</title>
       <description>TSMC N2X mimarisiyle 6.0 GHz sınırını zorlayacak Zen 6 işlemciler, ring bus gecikmesini düşürerek %1 Low FPS değerlerinde devrim yaratmaya hazırlanıyor.</description>
@@ -170,12 +180,6 @@ Discord &gt; Gelişmiş &gt; Donanım İvmesi&#x27;ni kapatın; %1 Low FPS anın
 Yarın 09:30&#x27;da 300Hz VA panellerdeki 35ms siyah piksel geçiş tuzağını inceliyoruz.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1795895895</guid>
       <pubDate>Sat, 28 Nov 2026 22:58:15 +0300</pubDate>
-    </item>
-    <item>
-      <title>1/ 72GB VRAM havuzunu PCIe x1 yuvası üzerinden birleştirip yerel yapay zekâ çalıştırmak ilk bakışta mantıksız gelebilir. Ancak PCIe veri yolu %10 doluluk oranında bile darboğaz yaratmıyor.</title>
-      <description>1/ 72GB VRAM havuzunu PCIe x1 yuvası üzerinden birleştirip yerel yapay zekâ çalıştırmak ilk bakışta mantıksız gelebilir. Ancak PCIe veri yolu %10 doluluk oranında bile darboğaz yaratmıyor.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1795885848</guid>
-      <pubDate>Sat, 28 Nov 2026 20:10:48 +0300</pubDate>
     </item>
   </channel>
 </rss>
