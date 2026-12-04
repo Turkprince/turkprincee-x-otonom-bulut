@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-04T18:29:19+03:00",
-  "durum": "Aktif — Son yayın: 18:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-04T20:11:53+03:00",
+  "durum": "Aktif — Son yayın: 20:30 (flood)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 22,
@@ -8,6 +8,25 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-04T20:11:53+03:00",
+      "dilim": "20:30",
+      "aksiyon_tipi": "flood",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796404313"
+      ],
+      "ana_tweetler": [
+        "1/ FSR'ın shader çekirdeklerine bindirdiği %12'lik raster yükü bitti.\n\nAMD'nin sinirsel işleme (neural rendering) mimarisine geçişi, geleneksel el yapımı filtreleme algoritmalarının sınırına dayandığının itirafıdır. Peki donanımsal tensör olmadan bu nasıl çalışacak?",
+        "2/ Standart FSR 3.1, hareket vektörlerini ve piksel geçmişini Compute Unit (CU) üzerindeki genel ALU'larda işler.\n\nBu durum GPU'nun saf render gücünden çalar ve 1440p'de frametime bütçesine doğrudan 1.8 ile 2.4 ms ek gecikme bindirir. Ağır sahnede %1 Low FPS çöker.",
+        "3/ Sinirsel modelleme, sabit formüller yerine eğitilmiş bir ağırlık ağı çalıştırır.\n\nDLSS bunu Tensor çekirdeklerindeki FP16/INT8 matris birimleriyle çözerken; AMD, RDNA mimarisindeki WMMA (Wave Matrix) talimat setini agresif şekilde optimize etmek zorunda.",
+        "4/ Asıl darboğaz bellek bant genişliği ve model ağırlıklarının VRAM ayak izi.\n\nSinir ağı her karede 15-25 MB ağırlık verisini önbelleğe çekmek zorunda. Infinity Cache yetersiz kalırsa bellek veri yolu tıkanır ve ani kamera dönüşlerinde 30ms mikro takılmalar görülür.",
+        "5/ Kazanç ne? Zamansal kararlılık (temporal stability).\n\nMevcut yazılımsal algoritmalar tel örgü, elektrik telleri ve yaprak gibi ince geometrilerde piksel kaynaması (flicker) üretir. Nöral çıkarım ise kayıp yüksek frekanslı detayları doğru tahmin ederek bunu çözer.",
+        "6/ Özetle: AMD'nin sinirsel render adımı, saf donanım gücü yarışının bittiğini ve kare üretiminin matematiksel tahmine evrildiğini kanıtlıyor.\n\nDonanım matris birimleri olmayan eski kartlar ise bu dönüşümde ya devre dışı kalacak ya da ağır latency ödeyecek."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "AMD sinirsel işleme (neural rendering) mimarisine geçiş, WMMA matris talimatları, FSR shader ALU yükü ve frametime latency analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-04T18:29:19+03:00",
       "dilim": "18:30",
@@ -139,20 +158,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "AMD Zen 6 masaüstü işlemcilerin 6.0 GHz frekans potansiyeli, TSMC N2X süreci ve frametime kararlılığı ile %1 Low FPS üzerindeki teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-02T16:25:39+03:00",
-      "dilim": "16:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796217939"
-      ],
-      "ana_tweetler": [
-        "AAA oyun boyutlarının şişmesine karşı çıkan Microsoft, DirectStorage 1.4 ile sıkıştırılmış dokularda %50 küçülme vadediyor.\n\nNVMe veri yolunda CPU yükünü sıfırlayan bu hamle, VRAM taşmalarını ve %1 Low FPS çöküşlerini engellemek için kritik bir dönüm noktası."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Microsoft DirectStorage 1.4 güncellemesinin sıkıştırılmış doku varlıklarında %50 küçülme sağlaması ve VRAM taşması ile %1 Low FPS üzerindeki teknik optimizasyon etkisi analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
