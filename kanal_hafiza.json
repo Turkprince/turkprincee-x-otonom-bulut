@@ -85,7 +85,7 @@
       "hedef_dilim": "09:30",
       "soz_verilen_konu": "Windows 11 PxHlpa64.sys optik sürücü çakışması ve boot döngüsü mikro ipucu; yarın 09:30 RTX 5070 VRAM sınırı analizi açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1796324863",
-      "tamamlandi": false
+      "tamamlandi": true
     }
   ],
   "son_14_gun_konu_hafizasi": [
@@ -1113,6 +1113,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Windows 11 PxHlpa64.sys optik sürücü çakışması ve boot döngüsü mikro ipucu; yarın 09:30 RTX 5070 VRAM sınırı analizi açık döngüsü.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-04T09:12:53+03:00",
+      "dilim": "09:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796364773"
+      ],
+      "ana_tweetler": [
+        "Steam anketinde liderliğe oturan RTX 5070 için 12GB VRAM artık 1440p'de kritik eşik.\n\nDoku bütçesi aşıldığında PCIe veri yoluna düşen tahsisler, ortalama FPS yüksek kalsa bile %1 Low değerini 18 FPS bandına çekip frametime grafiğinde 45ms üstü mikrostutter üretiyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "RTX 5070 Steam anket liderliği ardından 12GB VRAM sınırının 1440p doku taşması, PCIe gecikmesi, 45ms frametime sıçraması ve %1 Low FPS çöküşü analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

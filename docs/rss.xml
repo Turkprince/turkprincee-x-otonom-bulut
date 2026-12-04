@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Thu, 03 Dec 2026 22:07:43 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:12:53 +0300</lastBuildDate>
+    <item>
+      <title>Steam anketinde liderliğe oturan RTX 5070 için 12GB VRAM artık 1440p&#x27;de kritik eşik.
+
+Doku bütçesi aşıldığında PCIe veri yoluna düşen tahsisler, ortalama FPS yüksek kalsa bile %1 Low değerini 18 FPS bandına çekip frametime grafiğinde 45ms üstü mikrostutter üretiyor.</title>
+      <description>Steam anketinde liderliğe oturan RTX 5070 için 12GB VRAM artık 1440p&#x27;de kritik eşik.
+
+Doku bütçesi aşıldığında PCIe veri yoluna düşen tahsisler, ortalama FPS yüksek kalsa bile %1 Low değerini 18 FPS bandına çekip frametime grafiğinde 45ms üstü mikrostutter üretiyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796364773</guid>
+      <pubDate>Fri, 04 Dec 2026 09:12:53 +0300</pubDate>
+    </item>
     <item>
       <title>Eski optik sürücü PxHlpa64.sys sürücüsü Windows 11 açılışını kilitliyor. C:\Windows\System32\drivers yolundan silip BSOD ve boot döngüsünü bitirin.
 
@@ -170,16 +180,6 @@ Bant genişliği kısıtı %1 Low FPS değerini doğrudan vurur.</title>
 Bant genişliği kısıtı %1 Low FPS değerini doğrudan vurur.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1795988671</guid>
       <pubDate>Mon, 30 Nov 2026 00:44:31 +0300</pubDate>
-    </item>
-    <item>
-      <title>Windows Güç Seçenekleri&#x27;nde PCIe Bağlantı Durumu Güç Yönetimi (ASPM) açıksa, SSD ve GPU L1 uyku moduna geçer. Bu durum oyun anında 15ms DPC latency ve mikro takılma üretir. Kapatın.
-
-Yarın 09:30&#x27;da DisplayPort DSC sıkıştırmasının 10-bit renk kaybı analizindeyiz.</title>
-      <description>Windows Güç Seçenekleri&#x27;nde PCIe Bağlantı Durumu Güç Yönetimi (ASPM) açıksa, SSD ve GPU L1 uyku moduna geçer. Bu durum oyun anında 15ms DPC latency ve mikro takılma üretir. Kapatın.
-
-Yarın 09:30&#x27;da DisplayPort DSC sıkıştırmasının 10-bit renk kaybı analizindeyiz.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1795984214</guid>
-      <pubDate>Sun, 29 Nov 2026 23:30:14 +0300</pubDate>
     </item>
   </channel>
 </rss>
