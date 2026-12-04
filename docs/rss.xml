@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Fri, 04 Dec 2026 14:18:24 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:29:19 +0300</lastBuildDate>
+    <item>
+      <title>Eski nesil APU mimarilerinin bütçe odaklı dizüstü bilgisayarlara uyarlanması, modern oyun motorlarında %1 Low FPS değerlerini doğrudan aşağı çekiyor.</title>
+      <description>Eski nesil APU mimarilerinin bütçe odaklı dizüstü bilgisayarlara uyarlanması, modern oyun motorlarında %1 Low FPS değerlerini doğrudan aşağı çekiyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796398159</guid>
+      <pubDate>Fri, 04 Dec 2026 18:29:19 +0300</pubDate>
+    </item>
     <item>
       <title>Oyuncu PC&#x27;si kampanyalarında yazan &quot;%50 indirim&quot; balonuna kanmayın. 16GB DDR5 ve RTX 5060 Ti sistemlerde kullanılan ucuz DRAM&#x27;ler 4800 MT/s CL40 gecikmeyle çalışıp %1 Low FPS değerlerini yerle bir ediyor.</title>
       <description>Oyuncu PC&#x27;si kampanyalarında yazan &quot;%50 indirim&quot; balonuna kanmayın. 16GB DDR5 ve RTX 5060 Ti sistemlerde kullanılan ucuz DRAM&#x27;ler 4800 MT/s CL40 gecikmeyle çalışıp %1 Low FPS değerlerini yerle bir ediyor.</description>
@@ -166,12 +172,6 @@ Bandwidth sınırı aşıldığında pikseller arası sıkıştırma algoritmas�
       <description>Kasım ayında ekran kartı fiyatları ortalama %6 tırmanırken, Qualcomm&#x27;un yeni amiral gemisinde LPDDR6&#x27;dan vazgeçip LPDDR5X kullanması bellek bant genişliğini doğrudan %25 daraltıyor.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796075014</guid>
       <pubDate>Tue, 01 Dec 2026 00:43:34 +0300</pubDate>
-    </item>
-    <item>
-      <title>1/ Arka planda çalışan masum görünümlü bazı OEM ve çevre birimi yazılımları, NVMe SSD&#x27;nize günde 80 GB&#x27;tan fazla gereksiz veri yazarak NAND flash ömrünü hızla tüketiyor.</title>
-      <description>1/ Arka planda çalışan masum görünümlü bazı OEM ve çevre birimi yazılımları, NVMe SSD&#x27;nize günde 80 GB&#x27;tan fazla gereksiz veri yazarak NAND flash ömrünü hızla tüketiyor.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796058435</guid>
-      <pubDate>Mon, 30 Nov 2026 20:07:15 +0300</pubDate>
     </item>
   </channel>
 </rss>

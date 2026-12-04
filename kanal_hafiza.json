@@ -1142,6 +1142,21 @@
       "anket_secenekleri": [],
       "konu_ozeti": "Hazir sistem indirimlerinde gizlenen dusuk hizli DDR5 belleklerin ve yuksek CL gecikmelerinin %1 Low FPS ve frametime uzerindeki olumsuz etkisi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-04T18:29:19+03:00",
+      "dilim": "18:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796398159"
+      ],
+      "ana_tweetler": [
+        "Eski nesil APU mimarilerinin bütçe odaklı dizüstü bilgisayarlara uyarlanması, modern oyun motorlarında %1 Low FPS değerlerini doğrudan aşağı çekiyor.",
+        "Düşük bellek bant genişliği ve yetersiz önbellek kapasitesi, yoğun sahnelerde frametime sürelerinin 35 ms üzerine çıkmasına neden oluyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Bütçe odaklı dizüstü bilgisayarlarda kullanılan eski nesil APU mimarilerinin bellek bant genişliği darboğazı ve frametime dalgalanmaları üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
