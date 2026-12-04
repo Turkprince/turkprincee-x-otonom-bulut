@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-04T09:12:53+03:00",
-  "durum": "Aktif — Son yayın: 09:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-04T14:18:24+03:00",
+  "durum": "Aktif — Son yayın: 15:00 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 22,
@@ -8,6 +8,20 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-04T14:18:24+03:00",
+      "dilim": "15:00",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796383104"
+      ],
+      "ana_tweetler": [
+        "Oyuncu PC'si kampanyalarında yazan \"%50 indirim\" balonuna kanmayın. 16GB DDR5 ve RTX 5060 Ti sistemlerde kullanılan ucuz DRAM'ler 4800 MT/s CL40 gecikmeyle çalışıp %1 Low FPS değerlerini yerle bir ediyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Hazir sistem indirimlerinde gizlenen dusuk hizli DDR5 belleklerin ve yuksek CL gecikmelerinin %1 Low FPS ve frametime uzerindeki olumsuz etkisi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-04T09:12:53+03:00",
       "dilim": "09:30",
@@ -139,25 +153,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "1ms MPRT vs GtG piksel tepki süresi pazarlama tuzakları ve ghosting optimizasyonu teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-02T13:50:50+03:00",
-      "dilim": "13:00",
-      "aksiyon_tipi": "anket",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796208650"
-      ],
-      "ana_tweetler": [
-        "Intel Core Ultra 400 serisi Nova Lake işlemciler ve LGA 1954 soket yapısına geçişte sizce en kritik eşik hangisi olacak? Anakart maliyetleri mi yoksa bellek kontrolcüsü kararlılığı mı?"
-      ],
-      "anket_secenekleri": [
-        "Anakart maliyeti",
-        "Bellek kararlılığı",
-        "Termal limitler",
-        "Performans artışı"
-      ],
-      "konu_ozeti": "Intel Nova Lake ve LGA 1954 soket geçişi ile anakart maliyeti ve bellek kararlılığı odaklı anket çalışması.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

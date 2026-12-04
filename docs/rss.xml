@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Fri, 04 Dec 2026 09:12:53 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:18:24 +0300</lastBuildDate>
+    <item>
+      <title>Oyuncu PC&#x27;si kampanyalarında yazan &quot;%50 indirim&quot; balonuna kanmayın. 16GB DDR5 ve RTX 5060 Ti sistemlerde kullanılan ucuz DRAM&#x27;ler 4800 MT/s CL40 gecikmeyle çalışıp %1 Low FPS değerlerini yerle bir ediyor.</title>
+      <description>Oyuncu PC&#x27;si kampanyalarında yazan &quot;%50 indirim&quot; balonuna kanmayın. 16GB DDR5 ve RTX 5060 Ti sistemlerde kullanılan ucuz DRAM&#x27;ler 4800 MT/s CL40 gecikmeyle çalışıp %1 Low FPS değerlerini yerle bir ediyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796383104</guid>
+      <pubDate>Fri, 04 Dec 2026 14:18:24 +0300</pubDate>
+    </item>
     <item>
       <title>Steam anketinde liderliğe oturan RTX 5070 için 12GB VRAM artık 1440p&#x27;de kritik eşik.
 
@@ -166,20 +172,6 @@ Bandwidth sınırı aşıldığında pikseller arası sıkıştırma algoritmas�
       <description>1/ Arka planda çalışan masum görünümlü bazı OEM ve çevre birimi yazılımları, NVMe SSD&#x27;nize günde 80 GB&#x27;tan fazla gereksiz veri yazarak NAND flash ömrünü hızla tüketiyor.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796058435</guid>
       <pubDate>Mon, 30 Nov 2026 20:07:15 +0300</pubDate>
-    </item>
-    <item>
-      <title>Gigabyte, 28 CU barındıran Radeon RX 9060 8GB modelini sessizce piyasaya sürdü.
-
-128-bit veri yolu ve 8GB VRAM sınırı, güncel oyunlarda 1080p Ultra doku paketlerinde doğrudan PCIe veri yoluna taşma yaratacak.
-
-Bant genişliği kısıtı %1 Low FPS değerini doğrudan vurur.</title>
-      <description>Gigabyte, 28 CU barındıran Radeon RX 9060 8GB modelini sessizce piyasaya sürdü.
-
-128-bit veri yolu ve 8GB VRAM sınırı, güncel oyunlarda 1080p Ultra doku paketlerinde doğrudan PCIe veri yoluna taşma yaratacak.
-
-Bant genişliği kısıtı %1 Low FPS değerini doğrudan vurur.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1795988671</guid>
-      <pubDate>Mon, 30 Nov 2026 00:44:31 +0300</pubDate>
     </item>
   </channel>
 </rss>

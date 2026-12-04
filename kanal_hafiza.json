@@ -1128,6 +1128,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "RTX 5070 Steam anket liderliği ardından 12GB VRAM sınırının 1440p doku taşması, PCIe gecikmesi, 45ms frametime sıçraması ve %1 Low FPS çöküşü analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-04T14:18:24+03:00",
+      "dilim": "15:00",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796383104"
+      ],
+      "ana_tweetler": [
+        "Oyuncu PC'si kampanyalarında yazan \"%50 indirim\" balonuna kanmayın. 16GB DDR5 ve RTX 5060 Ti sistemlerde kullanılan ucuz DRAM'ler 4800 MT/s CL40 gecikmeyle çalışıp %1 Low FPS değerlerini yerle bir ediyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Hazir sistem indirimlerinde gizlenen dusuk hizli DDR5 belleklerin ve yuksek CL gecikmelerinin %1 Low FPS ve frametime uzerindeki olumsuz etkisi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
