@@ -1176,6 +1176,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "AMD sinirsel işleme (neural rendering) mimarisine geçiş, WMMA matris talimatları, FSR shader ALU yükü ve frametime latency analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-05T01:49:38+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796424578"
+      ],
+      "ana_tweetler": [
+        "Gece sızıntısı: ASUS, 20 Xe2 çekirdekli Intel Arc Pro B65 Super modeline tam 32 GB VRAM yerleştirdi.\n\nOyun tarafında zayıf kalan bu çekirdek yapısı, yerel LLM çıkarımında 16 GB sınırına takılan tüketici kartlarına karşı devasa bellek havuzuyla ezber bozacak."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "ASUS Intel Arc Pro B65 Super 32 GB modelinin 20 Xe2 cekirdegi ve devasa VRAM havuzu ile yerel LLM cikarimindaki donanim etkisi analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
