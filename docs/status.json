@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-05T05:32:12+03:00",
-  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-05T17:32:19+03:00",
+  "durum": "Aktif — Son yayın: 16:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 22,
@@ -8,6 +8,20 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-05T17:32:19+03:00",
+      "dilim": "16:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796481139"
+      ],
+      "ana_tweetler": [
+        "Kapalı devre (AIO) sızıntıları şanssızlık değil, malzeme ve basınç hatasıdır.\n\nYalıtkan sanılan soğutma sıvıları 6 ayda çözünen iyonlarla iletken hale gelir. Döngüde 1.2 bar üstü basınç tahliye valfi yoksa, mikro çatlaklar GPU devre kartını doğrudan kısa devre yapar."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "AIO kapalı devre sıvı soğutucularda basınç tahliyesi eksikliği, termal genleşme ile 1.2 bar üzeri basınç ve soğutma sıvısının dielektrik özelliğini kaybederek GPU kısa devresine yol açması teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-05T05:32:12+03:00",
       "dilim": "08:15",
@@ -138,25 +152,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Pazarlama terimlerinin ve sahte kontrast oranlarının tüketiciler üzerindeki teknik yanılgısı ve panel performansı analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-03T13:29:52+03:00",
-      "dilim": "13:00",
-      "aksiyon_tipi": "anket",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796293792"
-      ],
-      "ana_tweetler": [
-        "Xbox Series X ve S konsollarda Mesa tabanlı yeni AMD derleyici ile %2 ila %16 arasında değişen shader performans kazançları gündeme geldi.\n\nSizce bu yazılımsal optimizasyonlar konsol oyunlarında %1 Low FPS ve frametime kararlılığını kalıcı olarak çözer mi?"
-      ],
-      "anket_secenekleri": [
-        "Kesinlikle çözer",
-        "Kısmen rahatlatır",
-        "Fark yaratmaz",
-        "Donanım sınırı aşılmaz"
-      ],
-      "konu_ozeti": "Xbox Series X ve S konsollar için Mesa tabanlı yeni AMD derleyicinin shader performans kazançları ve frametime optimizasyonu odaklı anket çalışması.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

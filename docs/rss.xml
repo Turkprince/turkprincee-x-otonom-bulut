@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sat, 05 Dec 2026 05:32:12 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:32:19 +0300</lastBuildDate>
+    <item>
+      <title>Kapalı devre (AIO) sızıntıları şanssızlık değil, malzeme ve basınç hatasıdır.
+
+Yalıtkan sanılan soğutma sıvıları 6 ayda çözünen iyonlarla iletken hale gelir. Döngüde 1.2 bar üstü basınç tahliye valfi yoksa, mikro çatlaklar GPU devre kartını doğrudan kısa devre yapar.</title>
+      <description>Kapalı devre (AIO) sızıntıları şanssızlık değil, malzeme ve basınç hatasıdır.
+
+Yalıtkan sanılan soğutma sıvıları 6 ayda çözünen iyonlarla iletken hale gelir. Döngüde 1.2 bar üstü basınç tahliye valfi yoksa, mikro çatlaklar GPU devre kartını doğrudan kısa devre yapar.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796481139</guid>
+      <pubDate>Sat, 05 Dec 2026 17:32:19 +0300</pubDate>
+    </item>
     <item>
       <title>Intel LGA 1954 soketine geçerken yeni soğutucu alma tuzağına düşmeyin.
 
@@ -170,16 +180,6 @@ Sizce bu kronik termal dar boğazın en kalıcı ve risksiz ev tipi müdahale ç
 Sizce bu kronik termal dar boğazın en kalıcı ve risksiz ev tipi müdahale çözümü hangisi olmalı?</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796117836</guid>
       <pubDate>Tue, 01 Dec 2026 12:37:16 +0300</pubDate>
-    </item>
-    <item>
-      <title>OLED ekranlarda pikselleri koruyan ABL parlaklık sınırlaması, statik UI elemanlarında %40&#x27;a varan nit düşüşüne yol açar.
-
-Tam ekran beyaz sahnelerde 250 nit eşiğini aşamayan paneller, yüksek kontrast yanılsamasıyla göz yorgunluğunu tetikler.</title>
-      <description>OLED ekranlarda pikselleri koruyan ABL parlaklık sınırlaması, statik UI elemanlarında %40&#x27;a varan nit düşüşüne yol açar.
-
-Tam ekran beyaz sahnelerde 250 nit eşiğini aşamayan paneller, yüksek kontrast yanılsamasıyla göz yorgunluğunu tetikler.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796112692</guid>
-      <pubDate>Tue, 01 Dec 2026 11:11:32 +0300</pubDate>
     </item>
   </channel>
 </rss>
