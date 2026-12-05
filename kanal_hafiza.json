@@ -1014,6 +1014,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "NVIDIA shader cache boyutunu 10 GB yapma mikro ipucu ile frametime sıçramasını önleme; sabah 09:30 Arrow Lake donanımsal thread gecikme krizi analizi açık döngüsü.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-06T00:35:09+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796506509"
+      ],
+      "ana_tweetler": [
+        "RTX 5090 fiyatı Amazon'da 1 ayda %14.9 gerilerken, RX 9060 XT 16 GB %22.7 fırladı.\n\nTepe segment doyuma ulaştı; yerel AI modelleri ve 1440p doku yükleri yüzünden 16 GB VRAM bütçe sınıfında karaborsaya dönüştü. 128-bit veri yoluna sıkışan talep fiyat dengesini kopardı."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "RTX 5090 fiyat düşüşü ve RX 9060 XT 16GB fiyat artışı zıtlığı üzerinden bütçe 16GB VRAM ve 128-bit bellek veri yolu talep baskısı analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }

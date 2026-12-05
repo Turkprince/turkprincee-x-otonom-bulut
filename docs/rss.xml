@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sat, 05 Dec 2026 23:25:34 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:35:09 +0300</lastBuildDate>
+    <item>
+      <title>RTX 5090 fiyatı Amazon&#x27;da 1 ayda %14.9 gerilerken, RX 9060 XT 16 GB %22.7 fırladı.
+
+Tepe segment doyuma ulaştı; yerel AI modelleri ve 1440p doku yükleri yüzünden 16 GB VRAM bütçe sınıfında karaborsaya dönüştü. 128-bit veri yoluna sıkışan talep fiyat dengesini kopardı.</title>
+      <description>RTX 5090 fiyatı Amazon&#x27;da 1 ayda %14.9 gerilerken, RX 9060 XT 16 GB %22.7 fırladı.
+
+Tepe segment doyuma ulaştı; yerel AI modelleri ve 1440p doku yükleri yüzünden 16 GB VRAM bütçe sınıfında karaborsaya dönüştü. 128-bit veri yoluna sıkışan talep fiyat dengesini kopardı.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796506509</guid>
+      <pubDate>Sun, 06 Dec 2026 00:35:09 +0300</pubDate>
+    </item>
     <item>
       <title>NVIDIA Denetim Masası&#x27;nda &#x27;Gölgelendirici Önbellek Boyutu&#x27;nu 10 GB yapın.
 
@@ -182,12 +192,6 @@ NVMe veri yolunda CPU yükünü sıfırlayan bu hamle, VRAM taşmalarını ve %1
       <description>Intel Core Ultra 400 serisi Nova Lake işlemciler ve LGA 1954 soket yapısına geçişte sizce en kritik eşik hangisi olacak? Anakart maliyetleri mi yoksa bellek kontrolcüsü kararlılığı mı?</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796208650</guid>
       <pubDate>Wed, 02 Dec 2026 13:50:50 +0300</pubDate>
-    </item>
-    <item>
-      <title>Micron 1γ DDR5 modülleri 9200 MT/s hız ve entegre CKD saat sürücüsü ile örnekleniyor. 64 GB kapasite sunan bu bellekler, bellek kontrolcüsü jitter değerini düşürerek frametime kararlılığını doğrudan artırıyor.</title>
-      <description>Micron 1γ DDR5 modülleri 9200 MT/s hız ve entegre CKD saat sürücüsü ile örnekleniyor. 64 GB kapasite sunan bu bellekler, bellek kontrolcüsü jitter değerini düşürerek frametime kararlılığını doğrudan artırıyor.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796196499</guid>
-      <pubDate>Wed, 02 Dec 2026 10:28:19 +0300</pubDate>
     </item>
   </channel>
 </rss>
