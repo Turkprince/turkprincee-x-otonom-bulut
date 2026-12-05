@@ -1,13 +1,35 @@
 {
-  "guncellenme_tsi": "2026-12-05T20:27:32+03:00",
-  "durum": "Aktif — Son yayın: 20:30 (flood)",
+  "guncellenme_tsi": "2026-12-05T23:25:34+03:00",
+  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 22,
   "aktif_faz": 1,
   "sabitlenmis_tweet_id": "2123930006766092611",
-  "bekleyen_acik_donguler": [],
+  "bekleyen_acik_donguler": [
+    {
+      "hedef_tarih": "2026-12-06",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "NVIDIA shader cache boyutunu 10 GB yapma mikro ipucu ile frametime sıçramasını önleme; sabah 09:30 Arrow Lake donanımsal thread gecikme krizi analizi açık döngüsü.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1796502334",
+      "tamamlandi": false
+    }
+  ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-05T23:25:34+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796502334"
+      ],
+      "ana_tweetler": [
+        "NVIDIA Denetim Masası'nda 'Gölgelendirici Önbellek Boyutu'nu 10 GB yapın.\n\nVarsayılan 4 GB dolunca silinen shader'lar anlık yeniden derlenip 25 ms frametime sıçraması üretir.\n\nYarın 09:30'da: Arrow Lake mimarisindeki donanımsal thread gecikme krizini masaya yatırıyoruz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "NVIDIA shader cache boyutunu 10 GB yapma mikro ipucu ile frametime sıçramasını önleme; sabah 09:30 Arrow Lake donanımsal thread gecikme krizi analizi açık döngüsü.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-05T20:27:32+03:00",
       "dilim": "20:30",
@@ -143,20 +165,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "RTX 5070 Steam anket liderliği ardından 12GB VRAM sınırının 1440p doku taşması, PCIe gecikmesi, 45ms frametime sıçraması ve %1 Low FPS çöküşü analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-03T22:07:43+03:00",
-      "dilim": "23:15",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796324863"
-      ],
-      "ana_tweetler": [
-        "Eski optik sürücü PxHlpa64.sys sürücüsü Windows 11 açılışını kilitliyor. C:\\Windows\\System32\\drivers yolundan silip BSOD ve boot döngüsünü bitirin.\n\nYarın 09:30'da RTX 5070 VRAM sınırının %1 Low FPS üzerindeki etkisini masaya yatıracağız."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Windows 11 PxHlpa64.sys optik sürücü çakışması ve boot döngüsü mikro ipucu; yarın 09:30 RTX 5070 VRAM sınırı analizi açık döngüsü.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
