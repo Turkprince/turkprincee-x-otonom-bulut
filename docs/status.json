@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-05T01:49:38+03:00",
-  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-05T05:32:12+03:00",
+  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 22,
@@ -8,6 +8,20 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-05T05:32:12+03:00",
+      "dilim": "08:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796437932"
+      ],
+      "ana_tweetler": [
+        "Intel LGA 1954 soketine geçerken yeni soğutucu alma tuzağına düşmeyin.\n\nÜreticiler doğruladı: LGA 1851 montaj vida aralığı ve Z-stack yüksekliği Nova Lake-S ile birebir aynı kalıyor. Anakart değişse de kaliteli hava veya sıvı soğutmanızı değiştirmek zorunda değilsiniz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Intel Nova Lake-S LGA 1954 soket geçişinde LGA 1851 soğutucu montaj deliği ve Z-stack uyumluluğunun korunması, gereksiz soğutucu maliyeti uyarısı.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-05T01:49:38+03:00",
       "dilim": "01:30",
@@ -143,20 +157,6 @@
         "Donanım sınırı aşılmaz"
       ],
       "konu_ozeti": "Xbox Series X ve S konsollar için Mesa tabanlı yeni AMD derleyicinin shader performans kazançları ve frametime optimizasyonu odaklı anket çalışması.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-03T11:28:34+03:00",
-      "dilim": "11:20",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796286514"
-      ],
-      "ana_tweetler": [
-        "OLED ekranlarda piksellerin ömrünü uzatan ABL algoritması, tam beyaz sahnelerde parlaklığı aniden 250 nit seviyesine kelepçeler.\n\nStatik arayüzlerde %100 beyaz doluluk oranı yerine koyu tema kullanmak, organik bileşiklerin termal stresini %40 azaltarak ömrü uzatır."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "OLED panel ABL mekanizmasinin tam beyaz sahnelerdeki parlaklik kisitlamasi, termal stres ve piksel omru uzerindeki teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
