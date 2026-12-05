@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sat, 05 Dec 2026 17:32:19 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:58:33 +0300</lastBuildDate>
+    <item>
+      <title>144 FPS almak akıcı oynadığınız anlamına gelmez.
+
+Hyper-Threading açıkken aynı fiziksel çekirdeği paylaşan mantıksal thread&#x27;ler, L3 önbellek çekişmesiyle frametime&#x27;ı 6.9 ms&#x27;den 22 ms&#x27;ye fırlatır.
+
+SMT&#x27;yi kapatmak ortalama FPS&#x27;i %3 düşürür ama %1 Low&#x27;u %18 toparlar.</title>
+      <description>144 FPS almak akıcı oynadığınız anlamına gelmez.
+
+Hyper-Threading açıkken aynı fiziksel çekirdeği paylaşan mantıksal thread&#x27;ler, L3 önbellek çekişmesiyle frametime&#x27;ı 6.9 ms&#x27;den 22 ms&#x27;ye fırlatır.
+
+SMT&#x27;yi kapatmak ortalama FPS&#x27;i %3 düşürür ama %1 Low&#x27;u %18 toparlar.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796486313</guid>
+      <pubDate>Sat, 05 Dec 2026 18:58:33 +0300</pubDate>
+    </item>
     <item>
       <title>Kapalı devre (AIO) sızıntıları şanssızlık değil, malzeme ve basınç hatasıdır.
 
@@ -170,16 +184,6 @@ Dahili CKD (saat sürücüsü) çipi, yüksek frekansta bellek kontrolcüsü üz
 Dahili CKD (saat sürücüsü) çipi, yüksek frekansta bellek kontrolcüsü üzerindeki jitter ve sinyal gürültüsünü kesiyor. %20 daha az güçle 64 GB bloklarda frametime kararlılığı seviye atlayacak.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796169894</guid>
       <pubDate>Wed, 02 Dec 2026 03:04:54 +0300</pubDate>
-    </item>
-    <item>
-      <title>Konsol soğutma ezberleri bozuluyor. Aylar süren yoğun yük altında konsol APU sıvı metal uygulaması kuruyor, sıcaklıklar uçuyor ve %1 Low FPS çöküşleri tetikleniyor.
-
-Sizce bu kronik termal dar boğazın en kalıcı ve risksiz ev tipi müdahale çözümü hangisi olmalı?</title>
-      <description>Konsol soğutma ezberleri bozuluyor. Aylar süren yoğun yük altında konsol APU sıvı metal uygulaması kuruyor, sıcaklıklar uçuyor ve %1 Low FPS çöküşleri tetikleniyor.
-
-Sizce bu kronik termal dar boğazın en kalıcı ve risksiz ev tipi müdahale çözümü hangisi olmalı?</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796117836</guid>
-      <pubDate>Tue, 01 Dec 2026 12:37:16 +0300</pubDate>
     </item>
   </channel>
 </rss>
