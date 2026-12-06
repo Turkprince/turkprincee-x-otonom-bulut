@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sun, 06 Dec 2026 17:32:02 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:12:18 +0300</lastBuildDate>
+    <item>
+      <title>VRR ve G-Sync açıkken FPS&#x27;i ekran yenileme hızının 3-4 FPS altına sabitlemezseniz, GPU V-Sync arka tamponuna çarpar.
+
+Bu durum frametime grafiğinde 16 ms&#x27;lik gecikme sıçramalarına yol açar. Reflex kapalıyken sınırsız FPS akıcılık değil, doğrudan giriş gecikmesi üretir.</title>
+      <description>VRR ve G-Sync açıkken FPS&#x27;i ekran yenileme hızının 3-4 FPS altına sabitlemezseniz, GPU V-Sync arka tamponuna çarpar.
+
+Bu durum frametime grafiğinde 16 ms&#x27;lik gecikme sıçramalarına yol açar. Reflex kapalıyken sınırsız FPS akıcılık değil, doğrudan giriş gecikmesi üretir.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796573538</guid>
+      <pubDate>Sun, 06 Dec 2026 19:12:18 +0300</pubDate>
+    </item>
     <item>
       <title>Çift modlu monitör pazarlaması ciddi bir illüzyon.
 
@@ -194,16 +204,6 @@ Statik arayüzlerde %100 beyaz doluluk oranı yerine koyu tema kullanmak, organi
       <description>TSMC N2X mimarisiyle 6.0 GHz sınırını zorlayacak Zen 6 işlemciler, ring bus gecikmesini düşürerek %1 Low FPS değerlerinde devrim yaratmaya hazırlanıyor.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796222627</guid>
       <pubDate>Wed, 02 Dec 2026 17:43:47 +0300</pubDate>
-    </item>
-    <item>
-      <title>AAA oyun boyutlarının şişmesine karşı çıkan Microsoft, DirectStorage 1.4 ile sıkıştırılmış dokularda %50 küçülme vadediyor.
-
-NVMe veri yolunda CPU yükünü sıfırlayan bu hamle, VRAM taşmalarını ve %1 Low FPS çöküşlerini engellemek için kritik bir dönüm noktası.</title>
-      <description>AAA oyun boyutlarının şişmesine karşı çıkan Microsoft, DirectStorage 1.4 ile sıkıştırılmış dokularda %50 küçülme vadediyor.
-
-NVMe veri yolunda CPU yükünü sıfırlayan bu hamle, VRAM taşmalarını ve %1 Low FPS çöküşlerini engellemek için kritik bir dönüm noktası.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796217939</guid>
-      <pubDate>Wed, 02 Dec 2026 16:25:39 +0300</pubDate>
     </item>
   </channel>
 </rss>
