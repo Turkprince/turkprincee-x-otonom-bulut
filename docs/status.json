@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-06T06:24:51+03:00",
-  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-06T17:32:02+03:00",
+  "durum": "Aktif — Son yayın: 16:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 22,
@@ -16,6 +16,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-06T17:32:02+03:00",
+      "dilim": "16:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796567522"
+      ],
+      "ana_tweetler": [
+        "Çift modlu monitör pazarlaması ciddi bir illüzyon.\n\n31.5 inç 4K panelde 1080p 320Hz moduna geçince piksel yoğunluğu 70 PPI'a çakılıyor.\n\nBilinear ölçekleme netliği ezerken, 3.8ms GtG süresi 320Hz'in 3.12ms yenileme penceresine yetişemiyor; ağır bir ghosting bırakıyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Çift modlu 4K/1080p monitörlerde 1080p 320Hz modunun 70 PPI keskinlik kaybı, bilinear ölçekleme ve 3.8ms GtG tepki süresinin 3.12ms yenileme penceresine yetişememesi teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-06T06:24:51+03:00",
       "dilim": "08:15",
@@ -150,21 +164,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "AMD sinirsel işleme (neural rendering) mimarisine geçiş, WMMA matris talimatları, FSR shader ALU yükü ve frametime latency analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-04T18:29:19+03:00",
-      "dilim": "18:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796398159"
-      ],
-      "ana_tweetler": [
-        "Eski nesil APU mimarilerinin bütçe odaklı dizüstü bilgisayarlara uyarlanması, modern oyun motorlarında %1 Low FPS değerlerini doğrudan aşağı çekiyor.",
-        "Düşük bellek bant genişliği ve yetersiz önbellek kapasitesi, yoğun sahnelerde frametime sürelerinin 35 ms üzerine çıkmasına neden oluyor."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Bütçe odaklı dizüstü bilgisayarlarda kullanılan eski nesil APU mimarilerinin bellek bant genişliği darboğazı ve frametime dalgalanmaları üzerindeki teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
