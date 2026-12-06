@@ -1014,6 +1014,25 @@
       "anket_secenekleri": [],
       "konu_ozeti": "G-Sync/VRR panelde FPS'i yenileme hızının 3 FPS altına limitlememenin V-Sync tamponuna çarpıp 16 ms frametime gecikmesi ve input lag yaratması analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-06T20:20:06+03:00",
+      "dilim": "20:30",
+      "aksiyon_tipi": "flood",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796577606"
+      ],
+      "ana_tweetler": [
+        "1/ Telefonunuza 24 GB RAM koyup cebinizde 100 milyar parametreli yapay zeka veya konsol kalitesinde oyun çalıştıracağınızı sanıyordunuz. SK hynix üretimi durdurdu ve donanım duvarına çarpıldı. 8533 MT/s LPDDR5X bellekler neden tıkandı? Analiz edelim.",
+        "2/ Mobil SoC mimarisinde CPU, GPU ve NPU aynı bellek havuzunu (Unified Memory) paylaşır. Masaüstündeki gibi GPU'nun 1000 GB/s GDDR6X hattı yoktur. 64-bit veya 128-bit veriyolunda LPDDR5X ile ulaşılabilen tavan bant genişliği sadece 68-136 GB/s seviyesindedir.",
+        "3/ 24 GB gibi devasa bir bellek modülü, silikon paketleme tarafında PoP (Package-on-Package) termal yoğunluğunu tavan yaptırıyor. SoC üzerine katmanlanan bu çipler, 8533 MT/s hızda sürekli çalışırken termal kısma (thermal throttling) sınırına 90 saniyede ulaşıyor.",
+        "4/ Bellek kontrolcüsü 85C üzerine çıktığında refresh cycle (yenileme döngüsü) sıklığını iki katına çıkarır. Bu tRFC gecikmesi, NPU çıkarım yaparken veya GPU sahne işlerken bellek erişimini dondurur. Sonuç: 65 ms frametime sıçraması ve takılma.",
+        "5/ SK hynix'in 24GB modüllerden çekilmesinin temel sebebi düşük verimlilik (yield) ve 1γ EUV geçişindeki maliyet artışı. Bellek üreticileri artık kapasiteyi zorlamak yerine LPDDR6 ile 10.667 MT/s ve 4 kanallı mimarilere odaklanmak zorunda kaldı.",
+        "6/ Özetle: Mobil donanımda yüksek RAM kapasitesi, yeterli bellek bant genişliği ve soğutma yoksa tamamen pazarlama illüzyonudur. Gerçek sıçrama, LPDDR6'nın 170 GB/s üzerine çıkan veri yolu ve ayrık silikon yerleşimleriyle gelecek."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "SK hynix'in 24GB LPDDR5X üretimini durdurması üzerinden mobil Unified Memory bant genişliği sınırları, PoP termal yoğunluğu, tRFC gecikmesi ve LPDDR6 geçişi analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
