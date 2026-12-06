@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sun, 06 Dec 2026 00:35:09 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:24:51 +0300</lastBuildDate>
+    <item>
+      <title>GeForce 621.47 sürücüsündeki UE5 çökmeleri doğrudan TDR sınır aşımından kaynaklanıyor.
+
+Shader derlemede GPU 2000 ms gecikince Windows D3D aygıtını sıfırlıyor. Çökme yaşayanların TdrDelay ayarını 8 saniyeye çekmesi veya DDU ile önceki sürücüye dönmesi gerekiyor.</title>
+      <description>GeForce 621.47 sürücüsündeki UE5 çökmeleri doğrudan TDR sınır aşımından kaynaklanıyor.
+
+Shader derlemede GPU 2000 ms gecikince Windows D3D aygıtını sıfırlıyor. Çökme yaşayanların TdrDelay ayarını 8 saniyeye çekmesi veya DDU ile önceki sürücüye dönmesi gerekiyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796527491</guid>
+      <pubDate>Sun, 06 Dec 2026 06:24:51 +0300</pubDate>
+    </item>
     <item>
       <title>RTX 5090 fiyatı Amazon&#x27;da 1 ayda %14.9 gerilerken, RX 9060 XT 16 GB %22.7 fırladı.
 
@@ -186,12 +196,6 @@ NVMe veri yolunda CPU yükünü sıfırlayan bu hamle, VRAM taşmalarını ve %1
       <description>1ms GtG ile 0.5ms MPRT pazarlama yalanıyla monitör satıyorlar. MPRT arka ışık yanıp sönmesiyle (strobe) gözü kandırırken, gerçek GtG piksel tepki süresi yüksekse gölgelenme (ghosting) ve frametime dalgalanması kaçınılmazdır.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796213380</guid>
       <pubDate>Wed, 02 Dec 2026 15:09:40 +0300</pubDate>
-    </item>
-    <item>
-      <title>Intel Core Ultra 400 serisi Nova Lake işlemciler ve LGA 1954 soket yapısına geçişte sizce en kritik eşik hangisi olacak? Anakart maliyetleri mi yoksa bellek kontrolcüsü kararlılığı mı?</title>
-      <description>Intel Core Ultra 400 serisi Nova Lake işlemciler ve LGA 1954 soket yapısına geçişte sizce en kritik eşik hangisi olacak? Anakart maliyetleri mi yoksa bellek kontrolcüsü kararlılığı mı?</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796208650</guid>
-      <pubDate>Wed, 02 Dec 2026 13:50:50 +0300</pubDate>
     </item>
   </channel>
 </rss>
