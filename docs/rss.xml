@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Mon, 07 Dec 2026 20:04:38 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:13:40 +0300</lastBuildDate>
+    <item>
+      <title>Asya tedarik zincirinden gece sızan rapor net: CXMT, HBM3E seri üretimine başladı fakat silikon verimi (yield) yalnızca %40 seviyesinde kaldı. 12 katmanlı TSV mikro-bağlantılarındaki termal eğrilme, üretilen yongaların %60&#x27;ını paketleme aşamasında hurdaya çıkarıyor.</title>
+      <description>Asya tedarik zincirinden gece sızan rapor net: CXMT, HBM3E seri üretimine başladı fakat silikon verimi (yield) yalnızca %40 seviyesinde kaldı. 12 katmanlı TSV mikro-bağlantılarındaki termal eğrilme, üretilen yongaların %60&#x27;ını paketleme aşamasında hurdaya çıkarıyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796681620</guid>
+      <pubDate>Tue, 08 Dec 2026 01:13:40 +0300</pubDate>
+    </item>
     <item>
       <title>1/ Bellek fiyatları %20 zamlanırken SSD tabanlı KV cache sistemleri konuşuluyor. Donanım pazarındaki bu maliyet dalgası oyun sistemlerini doğrudan vuruyor.</title>
       <description>1/ Bellek fiyatları %20 zamlanırken SSD tabanlı KV cache sistemleri konuşuluyor. Donanım pazarındaki bu maliyet dalgası oyun sistemlerini doğrudan vuruyor.</description>
@@ -198,16 +204,6 @@ Doku bütçesi aşıldığında PCIe veri yoluna düşen tahsisler, ortalama FPS
 Doku bütçesi aşıldığında PCIe veri yoluna düşen tahsisler, ortalama FPS yüksek kalsa bile %1 Low değerini 18 FPS bandına çekip frametime grafiğinde 45ms üstü mikrostutter üretiyor.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796364773</guid>
       <pubDate>Fri, 04 Dec 2026 09:12:53 +0300</pubDate>
-    </item>
-    <item>
-      <title>Eski optik sürücü PxHlpa64.sys sürücüsü Windows 11 açılışını kilitliyor. C:\Windows\System32\drivers yolundan silip BSOD ve boot döngüsünü bitirin.
-
-Yarın 09:30&#x27;da RTX 5070 VRAM sınırının %1 Low FPS üzerindeki etkisini masaya yatıracağız.</title>
-      <description>Eski optik sürücü PxHlpa64.sys sürücüsü Windows 11 açılışını kilitliyor. C:\Windows\System32\drivers yolundan silip BSOD ve boot döngüsünü bitirin.
-
-Yarın 09:30&#x27;da RTX 5070 VRAM sınırının %1 Low FPS üzerindeki etkisini masaya yatıracağız.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796324863</guid>
-      <pubDate>Thu, 03 Dec 2026 22:07:43 +0300</pubDate>
     </item>
   </channel>
 </rss>
