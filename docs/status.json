@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-07T00:40:11+03:00",
-  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-07T06:51:18+03:00",
+  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 22,
@@ -23,6 +23,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-07T06:51:18+03:00",
+      "dilim": "08:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796615478"
+      ],
+      "ana_tweetler": [
+        "Ucuz PCIe 4.0 SSD'lerde 5000 MB/s vaadi pazarlama illüzyonudur.\n\nDRAM önbelleği olmayan disklerde HMB tükenip SLC önbellek dolduğunda yazma hızı 180 MB/s'ye çakılır.\n\nBütçe sistem kurarken salt tepe hızlara değil, TLC NAND ve yerleşik DRAM önbellek varlığına bakın."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "DRAM-less PCIe 4.0 NVMe SSD'lerde HMB ve SLC önbellek dolması sonrası yazma hızının 180 MB/s seviyesine çökmesi ve TLC + yerleşik DRAM önbellek seçimi F/P analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-07T00:40:11+03:00",
       "dilim": "01:30",
@@ -157,20 +171,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Mobil GPU'larda 140W TGP pazarlaması, VRel voltaj sınırı, Dynamic Boost kaynaklı CPU darboğazı, termal throttling ve %1 Low FPS optimizasyonu analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-05T18:58:33+03:00",
-      "dilim": "18:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796486313"
-      ],
-      "ana_tweetler": [
-        "144 FPS almak akıcı oynadığınız anlamına gelmez.\n\nHyper-Threading açıkken aynı fiziksel çekirdeği paylaşan mantıksal thread'ler, L3 önbellek çekişmesiyle frametime'ı 6.9 ms'den 22 ms'ye fırlatır.\n\nSMT'yi kapatmak ortalama FPS'i %3 düşürür ama %1 Low'u %18 toparlar."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Hyper-Threading ve SMT'nin L3 önbellek çekişmesi yaratarak frametime dalgalanmasını 22 ms'ye fırlatması, kapatıldığında %1 Low FPS değerini %18 toparlaması teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

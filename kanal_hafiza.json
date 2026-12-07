@@ -1035,6 +1035,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "Intel Core 2000 Raptor Lake Next masaüstü ve HX sızıntısı, Core 9 tepe modelin iptali, Vmin voltaj aşınması ve ring bus frekans tavanı sınırlaması teknik analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-07T06:51:18+03:00",
+      "dilim": "08:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796615478"
+      ],
+      "ana_tweetler": [
+        "Ucuz PCIe 4.0 SSD'lerde 5000 MB/s vaadi pazarlama illüzyonudur.\n\nDRAM önbelleği olmayan disklerde HMB tükenip SLC önbellek dolduğunda yazma hızı 180 MB/s'ye çakılır.\n\nBütçe sistem kurarken salt tepe hızlara değil, TLC NAND ve yerleşik DRAM önbellek varlığına bakın."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "DRAM-less PCIe 4.0 NVMe SSD'lerde HMB ve SLC önbellek dolması sonrası yazma hızının 180 MB/s seviyesine çökmesi ve TLC + yerleşik DRAM önbellek seçimi F/P analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }

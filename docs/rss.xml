@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Mon, 07 Dec 2026 00:40:11 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:51:18 +0300</lastBuildDate>
+    <item>
+      <title>Ucuz PCIe 4.0 SSD&#x27;lerde 5000 MB/s vaadi pazarlama illüzyonudur.
+
+DRAM önbelleği olmayan disklerde HMB tükenip SLC önbellek dolduğunda yazma hızı 180 MB/s&#x27;ye çakılır.
+
+Bütçe sistem kurarken salt tepe hızlara değil, TLC NAND ve yerleşik DRAM önbellek varlığına bakın.</title>
+      <description>Ucuz PCIe 4.0 SSD&#x27;lerde 5000 MB/s vaadi pazarlama illüzyonudur.
+
+DRAM önbelleği olmayan disklerde HMB tükenip SLC önbellek dolduğunda yazma hızı 180 MB/s&#x27;ye çakılır.
+
+Bütçe sistem kurarken salt tepe hızlara değil, TLC NAND ve yerleşik DRAM önbellek varlığına bakın.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796615478</guid>
+      <pubDate>Mon, 07 Dec 2026 06:51:18 +0300</pubDate>
+    </item>
     <item>
       <title>Intel&#x27;in sızan Core 2000 &quot;Raptor Lake Next&quot; ailesinde Core 9 tamamen silindi.
 
@@ -198,16 +212,6 @@ Frametime grafiğindeki ani 35ms tepeler %1 Low FPS değerini yerle bir eder. İ
 Frametime grafiğindeki ani 35ms tepeler %1 Low FPS değerini yerle bir eder. İş parçacığı dengesini sağla, akıcılık geri gelsin.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796310748</guid>
       <pubDate>Thu, 03 Dec 2026 18:12:28 +0300</pubDate>
-    </item>
-    <item>
-      <title>&quot;Dinamik kontrast&quot; veya &quot;Mega yenileme hızı&quot; etiketleriyle satılan panellerin %80&#x27;i gerçeği yansıtmaz.
-
-3000:1 statik kontrast sunmayan VA veya IPS ekranlar, gerçek karanlık sahnelerde detayları yok eder ve ghosting yaratır. Sadece pazarlama terimlerine aldanmayın.</title>
-      <description>&quot;Dinamik kontrast&quot; veya &quot;Mega yenileme hızı&quot; etiketleriyle satılan panellerin %80&#x27;i gerçeği yansıtmaz.
-
-3000:1 statik kontrast sunmayan VA veya IPS ekranlar, gerçek karanlık sahnelerde detayları yok eder ve ghosting yaratır. Sadece pazarlama terimlerine aldanmayın.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796300114</guid>
-      <pubDate>Thu, 03 Dec 2026 15:15:14 +0300</pubDate>
     </item>
   </channel>
 </rss>
