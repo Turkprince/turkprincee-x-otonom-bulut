@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-07T06:51:18+03:00",
-  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-07T20:04:38+03:00",
+  "durum": "Aktif — Son yayın: 20:30 (flood)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 22,
@@ -23,6 +23,25 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-07T20:04:38+03:00",
+      "dilim": "20:30",
+      "aksiyon_tipi": "flood",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796663078"
+      ],
+      "ana_tweetler": [
+        "1/ Bellek fiyatları %20 zamlanırken SSD tabanlı KV cache sistemleri konuşuluyor. Donanım pazarındaki bu maliyet dalgası oyun sistemlerini doğrudan vuruyor.",
+        "2/ Samsung'un DRAM fiyat artışları HBM ve DDR5 modüllerini doğrudan etkiliyor. Üreticiler maliyetleri son kullanıcıya yansıtmak için hazırlık yapıyor.",
+        "3/ NVMe SSD üzerine KV cache depolayan yeni altyapılar, HBM bant genişliği darboğazını aşmayı hedefliyor ancak okuma/yazma ömrünü tüketiyor.",
+        "4/ 32 TBW üzeri veri yazma döngüleri, standart tüketici SSD'lerinin NAND flash hücre ömrünü hızla tüketiyor ve TBW sınırını erkenden dolduruyor.",
+        "5/ Sistem toplarken veya yükseltme yaparken DRAM ve SSD seçimi artık sadece performans değil, doğrudan bütçe sürdürülebilirliği meselesidir.",
+        "6/ Önümüzdeki dönemde yüksek kapasiteli RAM almak hayal olabilir. Donanım bütçenizi optimize etmek için mevcut bileşenlerin ömrünü uzatın."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Samsung DRAM fiyat artışları, HBM maliyetleri ve NVMe SSD tabanlı KV cache sistemlerinin NAND flash hücre ömrü ve TBW tüketimi üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-07T06:51:18+03:00",
       "dilim": "08:15",
@@ -152,25 +171,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "NVIDIA shader cache boyutunu 10 GB yapma mikro ipucu ile frametime sıçramasını önleme; sabah 09:30 Arrow Lake donanımsal thread gecikme krizi analizi açık döngüsü.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-05T20:27:32+03:00",
-      "dilim": "20:30",
-      "aksiyon_tipi": "flood",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796491652"
-      ],
-      "ana_tweetler": [
-        "1/ Dizüstü bilgisayar alırken 140W GPU etiketine aldanmak en büyük donanım tuzaklarından biri.\n\nÜreticiler kutuya 140W TGP yazsa da modern mobil GPU'lar silikon voltaj limiti (VRel) nedeniyle 100-105W üzerinde tek bir FPS bile kazandırmıyor.",
-        "2/ Mobil GPU mimarilerinde üretici voltajı 0.95V civarında kilitler.\n\nSaat frekansı eğrisi bu voltaj sınırına çarptığında, fazladan verilen her 35-40 Watt güç frekansa değil, yalnızca saf ısı enerjisine dönüşür. Frametime grafiği ise yerinde sayar.",
-        "3/ İşin daha vahim kısmı: Dynamic Boost mekanizması.\n\nGPU'ya 140W basabilmek için CPU'nun güç bütçesinden 25W çalınır. CPU 45W'tan 20W'a düştüğünde saat hızı 1.8 GHz'e çakılır; bu da oyunlarda %1 Low FPS değerinde %35 çöküş ve mikro takılma yaratır.",
-        "4/ Üstelik kasa içi termal doyum 15 dakika içinde 86°C GPU hotspot sıcaklığına ulaşır.\n\nKart frekansı koruyamaz, termal koruma devreye girer ve 140W olarak pazarlanan çip, 75W seviyesine kadar kısılır (thermal throttling).",
-        "5/ Gerçek optimizasyon: VBIOS üzerinden kartı 95W-100W aralığına limitleyip 0.875V civarında undervolt yapmak.\n\nSıcaklık 14°C düşer, fan gürültüsü yarıya iner, CPU güç bütçesini geri alır ve %1 Low FPS dip yapmak yerine taş gibi sabit kalır.",
-        "6/ Dizüstü oyun sistemi seçerken TGP tavanına değil, soğutma bloğunun buhar odası (vapor chamber) kalitesine ve CPU/GPU ortak güç paylaşım algoritmasına bakın.\n\n2000 MHz frekansı 100W'ta koruyan bir makine, 140W'ta throttling yaşayan cihazı ezer geçer."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Mobil GPU'larda 140W TGP pazarlaması, VRel voltaj sınırı, Dynamic Boost kaynaklı CPU darboğazı, termal throttling ve %1 Low FPS optimizasyonu analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
