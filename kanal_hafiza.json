@@ -1068,6 +1068,24 @@
       "anket_secenekleri": [],
       "konu_ozeti": "Intel Arrow Lake donanımsal thread gecikme krizi, ring bus frekansı ve %1 Low FPS frametime dalgalanmaları teknik analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-08T19:53:17+03:00",
+      "dilim": "20:30",
+      "aksiyon_tipi": "flood",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796748797"
+      ],
+      "ana_tweetler": [
+        "1/ Donanım dünyasında yeni nesil anakartlar ve işlemciler duyurulurken, soğutucu ve soket uyumluluğu ezberleri bozuyor. Intel Core Ultra 9 4950K ve Z990 platformu masada.",
+        "2/ 8 performans ve 20 verimlilik çekirdeğinden oluşan 28 çekirdekli bu yeni mimari, yüksek termal yoğunluk ve güç tüketimini beraberinde getiriyor. Z990 anakart veri yolu hatları genişliyor.",
+        "3/ LGA 1954 soket yapısına geçişle birlikte VRM aşırı yüklenme senaryoları ve 12V ripple dalgalanmaları, işlemci kararlılığını doğrudan test eden kritik eşikler haline geliyor.",
+        "4/ Önceki nesil soğutucuların Z-stack montaj yüksekliği ve termal blok temas yüzeyi, bu yüksek ısı yayılımını tolere edemeyebilir. Montaj kiti uyumsuzlukları sıkça yaşanacak.",
+        "5/ %1 Low FPS ve frametime kararlılığını korumak için, yeni nesil platformlara geçerken sadece işlemciye değil, VRM faz yapısına ve bellek kontrolcüsü jitter değerine de odaklanın."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Intel Core Ultra 9 4950K ve Z990 anakart platformunun LGA 1954 soket geçişi, VRM faz yapısı ve termal yoğunluk teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
