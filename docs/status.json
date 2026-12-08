@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-08T01:13:40+03:00",
-  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-08T06:21:47+03:00",
+  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 22,
@@ -23,6 +23,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-08T06:21:47+03:00",
+      "dilim": "08:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796700107"
+      ],
+      "ana_tweetler": [
+        "RTX 30 serisi için gelen yeni açık kaynaklı DLSS modu, Ray Reconstruction işlemlerini INT8 ile hızlandırarak ışın izlemede %15 FPS kazancı sunuyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "RTX 30 serisine gelen açık kaynaklı INT8 tabanlı DLSS modunun ray reconstruction ve FPS artışı teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-08T01:13:40+03:00",
       "dilim": "01:30",
@@ -157,20 +171,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "GeForce 621.47 WHQL sürücüsünde Unreal Engine 5 çökmeleri, Windows TDR 2000 ms zaman aşımı, D3D Device Removed hatası ve TdrDelay / DDU geri dönüş çözümü.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-06T00:35:09+03:00",
-      "dilim": "01:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796506509"
-      ],
-      "ana_tweetler": [
-        "RTX 5090 fiyatı Amazon'da 1 ayda %14.9 gerilerken, RX 9060 XT 16 GB %22.7 fırladı.\n\nTepe segment doyuma ulaştı; yerel AI modelleri ve 1440p doku yükleri yüzünden 16 GB VRAM bütçe sınıfında karaborsaya dönüştü. 128-bit veri yoluna sıkışan talep fiyat dengesini kopardı."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "RTX 5090 fiyat düşüşü ve RX 9060 XT 16GB fiyat artışı zıtlığı üzerinden bütçe 16GB VRAM ve 128-bit bellek veri yolu talep baskısı analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
