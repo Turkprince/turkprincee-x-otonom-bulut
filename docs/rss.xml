@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Tue, 08 Dec 2026 23:38:17 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:55:12 +0300</lastBuildDate>
+    <item>
+      <title>Sony&#x27;nin sızan patenti, 4K 120 FPS için tüm kare yerine sadece aktif poligon kümelerini yapay zekayla işliyor.
+
+Geleneksel tensör yükünü %40 azaltan bu yöntem, frametime süresini 8.3 ms bandına sabitleyerek konsollardaki GPU darboğazını kırabilir.</title>
+      <description>Sony&#x27;nin sızan patenti, 4K 120 FPS için tüm kare yerine sadece aktif poligon kümelerini yapay zekayla işliyor.
+
+Geleneksel tensör yükünü %40 azaltan bu yöntem, frametime süresini 8.3 ms bandına sabitleyerek konsollardaki GPU darboğazını kırabilir.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796766912</guid>
+      <pubDate>Wed, 09 Dec 2026 00:55:12 +0300</pubDate>
+    </item>
     <item>
       <title>Çekirdek Yalıtımı altındaki Bellek Bütünlüğü&#x27;nü kapatmak, sanallaştırma yükünü kesip %1 Low FPS&#x27;i %9 toparlar.
 
@@ -190,16 +200,6 @@ Yalıtkan sanılan soğutma sıvıları 6 ayda çözünen iyonlarla iletken hale
 Üreticiler doğruladı: LGA 1851 montaj vida aralığı ve Z-stack yüksekliği Nova Lake-S ile birebir aynı kalıyor. Anakart değişse de kaliteli hava veya sıvı soğutmanızı değiştirmek zorunda değilsiniz.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796437932</guid>
       <pubDate>Sat, 05 Dec 2026 05:32:12 +0300</pubDate>
-    </item>
-    <item>
-      <title>Gece sızıntısı: ASUS, 20 Xe2 çekirdekli Intel Arc Pro B65 Super modeline tam 32 GB VRAM yerleştirdi.
-
-Oyun tarafında zayıf kalan bu çekirdek yapısı, yerel LLM çıkarımında 16 GB sınırına takılan tüketici kartlarına karşı devasa bellek havuzuyla ezber bozacak.</title>
-      <description>Gece sızıntısı: ASUS, 20 Xe2 çekirdekli Intel Arc Pro B65 Super modeline tam 32 GB VRAM yerleştirdi.
-
-Oyun tarafında zayıf kalan bu çekirdek yapısı, yerel LLM çıkarımında 16 GB sınırına takılan tüketici kartlarına karşı devasa bellek havuzuyla ezber bozacak.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796424578</guid>
-      <pubDate>Sat, 05 Dec 2026 01:49:38 +0300</pubDate>
     </item>
   </channel>
 </rss>
