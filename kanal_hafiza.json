@@ -100,6 +100,13 @@
       "soz_verilen_konu": "Ağ bağdaştırıcısı Interrupt Moderation ayarı ile paket kuyruğu ve ping gecikmesi optimizasyonu; sabah 09:30 Intel Hammer Lake mimari analizi açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1796589743",
       "tamamlandi": true
+    },
+    {
+      "hedef_tarih": "2026-12-09",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "Windows Bellek Bütünlüğü kapatma ile CPU sanallastirma yukunun %1 Low FPS etkisi mikro ipucu ve yarin 09:30 GeForce 621.47 CPU darbogazi acik dongusu.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1796762297",
+      "tamamlandi": false
     }
   ],
   "son_14_gun_konu_hafizasi": [
@@ -1085,6 +1092,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Intel Core Ultra 9 4950K ve Z990 anakart platformunun LGA 1954 soket geçişi, VRM faz yapısı ve termal yoğunluk teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-08T23:38:17+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796762297"
+      ],
+      "ana_tweetler": [
+        "Çekirdek Yalıtımı altındaki Bellek Bütünlüğü'nü kapatmak, sanallaştırma yükünü kesip %1 Low FPS'i %9 toparlar.\n\nYarın 09:30'da: Yeni GeForce 621.47 sürücüsünün CPU darboğazında yol açtığı %18 frametime çöküşünün teknik anatomisini inceliyoruz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Windows Bellek Bütünlüğü kapatma ile CPU sanallastirma yukunun %1 Low FPS etkisi mikro ipucu ve yarin 09:30 GeForce 621.47 CPU darbogazi acik dongusu.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
