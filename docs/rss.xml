@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 09 Dec 2026 22:03:58 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:44:27 +0300</lastBuildDate>
+    <item>
+      <title>DirectX 12 Shader Model 6.10 ile gelen LinAlg API testleri sızdı.
+
+NVIDIA Tensor, AMD WMMA ve Intel XMX donanımlarını doğrudan eşleyen yeni yapı, AI çıkarım hızını 9.6 kat artırıyor. Shader ALU yükü hafiflerken frametime gecikmesi doğrudan donanım seviyesinde düşüyor.</title>
+      <description>DirectX 12 Shader Model 6.10 ile gelen LinAlg API testleri sızdı.
+
+NVIDIA Tensor, AMD WMMA ve Intel XMX donanımlarını doğrudan eşleyen yeni yapı, AI çıkarım hızını 9.6 kat artırıyor. Shader ALU yükü hafiflerken frametime gecikmesi doğrudan donanım seviyesinde düşüyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796852667</guid>
+      <pubDate>Thu, 10 Dec 2026 00:44:27 +0300</pubDate>
+    </item>
     <item>
       <title>Wi-Fi kartı ayarlarında &#x27;Roaming Aggressiveness&#x27; değerini &#x27;En Düşük&#x27; yapın.
 
@@ -186,16 +196,6 @@ Varsayılan 4 GB dolunca silinen shader&#x27;lar anlık yeniden derlenip 25 ms f
 Yarın 09:30&#x27;da: Arrow Lake mimarisindeki donanımsal thread gecikme krizini masaya yatırıyoruz.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796502334</guid>
       <pubDate>Sat, 05 Dec 2026 23:25:34 +0300</pubDate>
-    </item>
-    <item>
-      <title>1/ Dizüstü bilgisayar alırken 140W GPU etiketine aldanmak en büyük donanım tuzaklarından biri.
-
-Üreticiler kutuya 140W TGP yazsa da modern mobil GPU&#x27;lar silikon voltaj limiti (VRel) nedeniyle 100-105W üzerinde tek bir FPS bile kazandırmıyor.</title>
-      <description>1/ Dizüstü bilgisayar alırken 140W GPU etiketine aldanmak en büyük donanım tuzaklarından biri.
-
-Üreticiler kutuya 140W TGP yazsa da modern mobil GPU&#x27;lar silikon voltaj limiti (VRel) nedeniyle 100-105W üzerinde tek bir FPS bile kazandırmıyor.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796491652</guid>
-      <pubDate>Sat, 05 Dec 2026 20:27:32 +0300</pubDate>
     </item>
   </channel>
 </rss>
