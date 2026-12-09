@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 09 Dec 2026 05:55:59 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:02:37 +0300</lastBuildDate>
+    <item>
+      <title>GeForce 621.47 sürücüsü SSD yazma sorununu çözerken işlemciyi kilitledi. CPU darboğazı yaşayan sistemlerde %1 Low FPS değerlerinde %18&#x27;e varan çöküş ve 35 ms frametime sıçramaları ölçülüyor. Düşük çözünürlük veya rekabetçi oyun oynuyorsanız acilen 618.xx sürümüne dönün.</title>
+      <description>GeForce 621.47 sürücüsü SSD yazma sorununu çözerken işlemciyi kilitledi. CPU darboğazı yaşayan sistemlerde %1 Low FPS değerlerinde %18&#x27;e varan çöküş ve 35 ms frametime sıçramaları ölçülüyor. Düşük çözünürlük veya rekabetçi oyun oynuyorsanız acilen 618.xx sürümüne dönün.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796799757</guid>
+      <pubDate>Wed, 09 Dec 2026 10:02:37 +0300</pubDate>
+    </item>
     <item>
       <title>80 Plus Gold sertifikası kalite veya dayanıklılık belgesi değildir; yalnızca prizden çekilen gücün verim testidir.
 
@@ -190,16 +196,6 @@ Hyper-Threading açıkken aynı fiziksel çekirdeği paylaşan mantıksal thread
 SMT&#x27;yi kapatmak ortalama FPS&#x27;i %3 düşürür ama %1 Low&#x27;u %18 toparlar.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796486313</guid>
       <pubDate>Sat, 05 Dec 2026 18:58:33 +0300</pubDate>
-    </item>
-    <item>
-      <title>Kapalı devre (AIO) sızıntıları şanssızlık değil, malzeme ve basınç hatasıdır.
-
-Yalıtkan sanılan soğutma sıvıları 6 ayda çözünen iyonlarla iletken hale gelir. Döngüde 1.2 bar üstü basınç tahliye valfi yoksa, mikro çatlaklar GPU devre kartını doğrudan kısa devre yapar.</title>
-      <description>Kapalı devre (AIO) sızıntıları şanssızlık değil, malzeme ve basınç hatasıdır.
-
-Yalıtkan sanılan soğutma sıvıları 6 ayda çözünen iyonlarla iletken hale gelir. Döngüde 1.2 bar üstü basınç tahliye valfi yoksa, mikro çatlaklar GPU devre kartını doğrudan kısa devre yapar.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796481139</guid>
-      <pubDate>Sat, 05 Dec 2026 17:32:19 +0300</pubDate>
     </item>
   </channel>
 </rss>
