@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 09 Dec 2026 10:02:37 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:03:58 +0300</lastBuildDate>
+    <item>
+      <title>Wi-Fi kartı ayarlarında &#x27;Roaming Aggressiveness&#x27; değerini &#x27;En Düşük&#x27; yapın.
+
+Windows&#x27;un arka planda 60 saniyede bir BSSID taramasını keser, 120 ms ping sıçramasını önler.
+
+Yarın 09:30&#x27;da: NAND spot fiyat çöküşünün Gen5 SSD&#x27;lere gerçek etkisini masaya yatırıyoruz.</title>
+      <description>Wi-Fi kartı ayarlarında &#x27;Roaming Aggressiveness&#x27; değerini &#x27;En Düşük&#x27; yapın.
+
+Windows&#x27;un arka planda 60 saniyede bir BSSID taramasını keser, 120 ms ping sıçramasını önler.
+
+Yarın 09:30&#x27;da: NAND spot fiyat çöküşünün Gen5 SSD&#x27;lere gerçek etkisini masaya yatırıyoruz.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796843038</guid>
+      <pubDate>Wed, 09 Dec 2026 22:03:58 +0300</pubDate>
+    </item>
     <item>
       <title>GeForce 621.47 sürücüsü SSD yazma sorununu çözerken işlemciyi kilitledi. CPU darboğazı yaşayan sistemlerde %1 Low FPS değerlerinde %18&#x27;e varan çöküş ve 35 ms frametime sıçramaları ölçülüyor. Düşük çözünürlük veya rekabetçi oyun oynuyorsanız acilen 618.xx sürümüne dönün.</title>
       <description>GeForce 621.47 sürücüsü SSD yazma sorununu çözerken işlemciyi kilitledi. CPU darboğazı yaşayan sistemlerde %1 Low FPS değerlerinde %18&#x27;e varan çöküş ve 35 ms frametime sıçramaları ölçülüyor. Düşük çözünürlük veya rekabetçi oyun oynuyorsanız acilen 618.xx sürümüne dönün.</description>
@@ -182,20 +196,6 @@ Yarın 09:30&#x27;da: Arrow Lake mimarisindeki donanımsal thread gecikme krizin
 Üreticiler kutuya 140W TGP yazsa da modern mobil GPU&#x27;lar silikon voltaj limiti (VRel) nedeniyle 100-105W üzerinde tek bir FPS bile kazandırmıyor.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796491652</guid>
       <pubDate>Sat, 05 Dec 2026 20:27:32 +0300</pubDate>
-    </item>
-    <item>
-      <title>144 FPS almak akıcı oynadığınız anlamına gelmez.
-
-Hyper-Threading açıkken aynı fiziksel çekirdeği paylaşan mantıksal thread&#x27;ler, L3 önbellek çekişmesiyle frametime&#x27;ı 6.9 ms&#x27;den 22 ms&#x27;ye fırlatır.
-
-SMT&#x27;yi kapatmak ortalama FPS&#x27;i %3 düşürür ama %1 Low&#x27;u %18 toparlar.</title>
-      <description>144 FPS almak akıcı oynadığınız anlamına gelmez.
-
-Hyper-Threading açıkken aynı fiziksel çekirdeği paylaşan mantıksal thread&#x27;ler, L3 önbellek çekişmesiyle frametime&#x27;ı 6.9 ms&#x27;den 22 ms&#x27;ye fırlatır.
-
-SMT&#x27;yi kapatmak ortalama FPS&#x27;i %3 düşürür ama %1 Low&#x27;u %18 toparlar.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796486313</guid>
-      <pubDate>Sat, 05 Dec 2026 18:58:33 +0300</pubDate>
     </item>
   </channel>
 </rss>

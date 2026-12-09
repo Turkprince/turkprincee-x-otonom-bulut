@@ -1,13 +1,35 @@
 {
-  "guncellenme_tsi": "2026-12-09T10:02:37+03:00",
-  "durum": "Aktif — Son yayın: 09:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-09T22:03:58+03:00",
+  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 22,
   "aktif_faz": 1,
   "sabitlenmis_tweet_id": "2123930006766092611",
-  "bekleyen_acik_donguler": [],
+  "bekleyen_acik_donguler": [
+    {
+      "hedef_tarih": "2026-12-10",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "Wi-Fi kartinda Roaming Aggressiveness ayarini dusurerek 60 saniyelik BSSID tarama ping sicramalarini onleme mikro ipucu; yarin 09:30 NAND flash spot fiyati cokusunun Gen5 SSD pazarina etkisi acik dongusu.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1796843038",
+      "tamamlandi": false
+    }
+  ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-09T22:03:58+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796843038"
+      ],
+      "ana_tweetler": [
+        "Wi-Fi kartı ayarlarında 'Roaming Aggressiveness' değerini 'En Düşük' yapın.\n\nWindows'un arka planda 60 saniyede bir BSSID taramasını keser, 120 ms ping sıçramasını önler.\n\nYarın 09:30'da: NAND spot fiyat çöküşünün Gen5 SSD'lere gerçek etkisini masaya yatırıyoruz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Wi-Fi kartinda Roaming Aggressiveness ayarini dusurerek 60 saniyelik BSSID tarama ping sicramalarini onleme mikro ipucu; yarin 09:30 NAND flash spot fiyati cokusunun Gen5 SSD pazarina etkisi acik dongusu.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-09T10:02:37+03:00",
       "dilim": "09:30",
@@ -141,20 +163,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Samsung DRAM fiyat artışları, HBM maliyetleri ve NVMe SSD tabanlı KV cache sistemlerinin NAND flash hücre ömrü ve TBW tüketimi üzerindeki teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-07T06:51:18+03:00",
-      "dilim": "08:15",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796615478"
-      ],
-      "ana_tweetler": [
-        "Ucuz PCIe 4.0 SSD'lerde 5000 MB/s vaadi pazarlama illüzyonudur.\n\nDRAM önbelleği olmayan disklerde HMB tükenip SLC önbellek dolduğunda yazma hızı 180 MB/s'ye çakılır.\n\nBütçe sistem kurarken salt tepe hızlara değil, TLC NAND ve yerleşik DRAM önbellek varlığına bakın."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "DRAM-less PCIe 4.0 NVMe SSD'lerde HMB ve SLC önbellek dolması sonrası yazma hızının 180 MB/s seviyesine çökmesi ve TLC + yerleşik DRAM önbellek seçimi F/P analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

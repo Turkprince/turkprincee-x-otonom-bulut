@@ -107,42 +107,16 @@
       "soz_verilen_konu": "Windows Bellek Bütünlüğü kapatma ile CPU sanallastirma yukunun %1 Low FPS etkisi mikro ipucu ve yarin 09:30 GeForce 621.47 CPU darbogazi acik dongusu.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1796762297",
       "tamamlandi": true
+    },
+    {
+      "hedef_tarih": "2026-12-10",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "Wi-Fi kartinda Roaming Aggressiveness ayarini dusurerek 60 saniyelik BSSID tarama ping sicramalarini onleme mikro ipucu; yarin 09:30 NAND flash spot fiyati cokusunun Gen5 SSD pazarina etkisi acik dongusu.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1796843038",
+      "tamamlandi": false
     }
   ],
   "son_14_gun_konu_hafizasi": [
-    {
-      "tarih_tsi": "2026-11-25T18:50:20+03:00",
-      "dilim": "18:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1795621820"
-      ],
-      "ana_tweetler": [
-        "Konsollarda GTA 6 yoğunluğunda frametime sıçramaları ve %1 Low FPS çöküşleri anlık ısınma eşiklerini aşıyor.",
-        "Sabit 60Hz yerine VRR açık 120Hz cap ve dinamik çözünürlük ölçekleme kullanmak milisaniyelik takılmaları %40 oranında törpüler."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "GTA 6 konsol performansinda frametime ve %1 Low FPS dalgalanmalarinin VRR ve dinamik cozunurluk ile optimizasyonu",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-11-25T21:53:33+03:00",
-      "dilim": "20:30",
-      "aksiyon_tipi": "flood",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1795632813"
-      ],
-      "ana_tweetler": [
-        "1/ Tarayici uzantilari arka planda sessizce SSD omrunu tuketiyor. Adobe Acrobat uzantisinin yalnizca 3 gunde 300 GB uzerinde yazma aktivitesi urettigi rapor edildi.",
-        "2/ QLC ve TLC NAND flash hucrelerinin belirli bir TBW siniri vardir. Tarayici tabanli surekli onbellek yazmalari, SSD'nizin omrunden yillar calar.",
-        "3/ NVMe surucunuzun saglik durumunu izlemek icin SMART verilerini duzenli kontrol edin. Anormal GB yazma artislari goruyorsaniz suclari tarayici eklentileridir.",
-        "4/ Background proseslerde calisan gereksiz uzantilari kaldirarak rastgele 4K IOPS performans dususlerinin ve SSDasiri asinmasinin onune gecebilirsiniz.",
-        "5/ Donanim omrunu korumak yalnizca guclu PSU secimiyle degil, yazilim katmanindaki gizli veri yazma tuzaklarini engellemekle baslar."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Tarayici uzantilarinin (Adobe Acrobat vb.) arka planda SSD uzerinde asiri yazma aktivitesi olusturmasi ve TBW tuketimi analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
     {
       "tarih_tsi": "2026-11-26T00:47:34+03:00",
       "dilim": "01:30",
@@ -1120,6 +1094,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "GeForce 621.47 sürücüsünün CPU limitli senaryolarda %1 Low FPS değerini %18 düşürmesi ve 35 ms frametime sıçramaları teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-09T22:03:58+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796843038"
+      ],
+      "ana_tweetler": [
+        "Wi-Fi kartı ayarlarında 'Roaming Aggressiveness' değerini 'En Düşük' yapın.\n\nWindows'un arka planda 60 saniyede bir BSSID taramasını keser, 120 ms ping sıçramasını önler.\n\nYarın 09:30'da: NAND spot fiyat çöküşünün Gen5 SSD'lere gerçek etkisini masaya yatırıyoruz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Wi-Fi kartinda Roaming Aggressiveness ayarini dusurerek 60 saniyelik BSSID tarama ping sicramalarini onleme mikro ipucu; yarin 09:30 NAND flash spot fiyati cokusunun Gen5 SSD pazarina etkisi acik dongusu.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
