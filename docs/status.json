@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-09T00:55:12+03:00",
-  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-09T05:55:59+03:00",
+  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 22,
@@ -16,6 +16,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-09T05:55:59+03:00",
+      "dilim": "08:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796784959"
+      ],
+      "ana_tweetler": [
+        "80 Plus Gold sertifikası kalite veya dayanıklılık belgesi değildir; yalnızca prizden çekilen gücün verim testidir.\n\n12V kanalındaki ripple dalgalanması 120 mV tavanını aşıyorsa veya ani güç sıçramasında voltaj çöküyorsa o PSU sistemi kilitler."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "80 Plus Gold sertifikasının kalite değil sadece verimlilik testi olduğu, 12V ripple voltaj dalgalanması ve transient spike korumasının önemi analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-09T00:55:12+03:00",
       "dilim": "01:30",
@@ -149,20 +163,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Intel Core 2000 Raptor Lake Next masaüstü ve HX sızıntısı, Core 9 tepe modelin iptali, Vmin voltaj aşınması ve ring bus frekans tavanı sınırlaması teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-06T23:42:23+03:00",
-      "dilim": "23:15",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796589743"
-      ],
-      "ana_tweetler": [
-        "Ağ kartı ayarlarından 'Interrupt Moderation'ı kapatın.\n\nPaket yığma kuyruğunu sıfırlayarak rekabetçi oyunlarda anlık ping sıçramalarını 8 ms aşağı çeker.\n\nYarın 09:30'da Intel Hammer Lake ile silikon mimarisindeki gecikme kırılımını inceliyoruz."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Ağ bağdaştırıcısı Interrupt Moderation ayarı ile paket kuyruğu ve ping gecikmesi optimizasyonu; sabah 09:30 Intel Hammer Lake mimari analizi açık döngüsü.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
