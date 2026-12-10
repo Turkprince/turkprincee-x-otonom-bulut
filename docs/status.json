@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-11T00:05:37+03:00",
-  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-11T02:33:16+03:00",
+  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -16,6 +16,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-11T02:33:16+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796945596"
+      ],
+      "ana_tweetler": [
+        "Valve'ın Source 2 motoru modern GPU'ların draw call gücünü kilitliyor.\n\nFacepunch, s&box projesinde Source 2'yi terk edip Boreal mimarisine geçti. Draw call yükü %75 azalırken frametime 16.2 ms'den 4.8 ms'ye geriledi, render performansı tam 3 katına çıktı."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Valve Source 2 motorunun draw call darboğazı; s&box Boreal mimarisine geçişle frametime süresinin 16.2 ms'den 4.8 ms'ye gerilemesi ve 3 kat performans artışı analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-11T00:05:37+03:00",
       "dilim": "23:15",
@@ -145,20 +159,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "80 Plus Gold sertifikasının kalite değil sadece verimlilik testi olduğu, 12V ripple voltaj dalgalanması ve transient spike korumasının önemi analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-09T00:55:12+03:00",
-      "dilim": "01:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796766912"
-      ],
-      "ana_tweetler": [
-        "Sony'nin sızan patenti, 4K 120 FPS için tüm kare yerine sadece aktif poligon kümelerini yapay zekayla işliyor.\n\nGeleneksel tensör yükünü %40 azaltan bu yöntem, frametime süresini 8.3 ms bandına sabitleyerek konsollardaki GPU darboğazını kırabilir."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Sony'nin yeni nesil konsollar icin gelistirdigi secici poligon AI olcekleme patenti, ALU tensor yuku tasarrufu ve 8.3 ms frametime analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
