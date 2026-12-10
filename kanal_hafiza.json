@@ -114,55 +114,16 @@
       "soz_verilen_konu": "Wi-Fi kartinda Roaming Aggressiveness ayarini dusurerek 60 saniyelik BSSID tarama ping sicramalarini onleme mikro ipucu; yarin 09:30 NAND flash spot fiyati cokusunun Gen5 SSD pazarina etkisi acik dongusu.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1796843038",
       "tamamlandi": true
+    },
+    {
+      "hedef_tarih": "2026-12-12",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "Windows Game DVR arka plan kaydının 1.5 GB VRAM rezerve etmesi ve 4 ms gecikme yaratması mikro ipucu; yarın 09:30 RDNA 5 mimarisinde Infinity Cache iptali analizi açık döngüsü.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1796936737",
+      "tamamlandi": false
     }
   ],
   "son_14_gun_konu_hafizasi": [
-    {
-      "tarih_tsi": "2026-11-26T18:17:10+03:00",
-      "dilim": "18:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1795706230"
-      ],
-      "ana_tweetler": [
-        "NVIDIA 621.40 sürücüsü SSD aşınmasını düzeltirken RTX 50 serisinde DisplayPort sinyal kaybı ve siyah ekran tetikliyor. %1 Low FPS düşüşü yaşamamak için acele etmeyin."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "NVIDIA 621.40 sürücüsünün RTX 50 ekran kartlarında siyah ekran ve DisplayPort sinyal kaybı yaratması analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-11-26T20:31:27+03:00",
-      "dilim": "20:30",
-      "aksiyon_tipi": "flood",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1795714287"
-      ],
-      "ana_tweetler": [
-        "1/ Oyunda ray tracing açtığınızda donanımın tıkanma sebebi BVH (Bounding Volume Hierarchy) hesaplarıdır. AMD'nin yeni RT-MLAS teknolojisi tam bu darboğazı hedef alıyor.",
-        "2/ Geleneksel BVH mimarisi her ışın sıçramasında devasa bellek bant genişliği tüketir. RT-MLAS ise bellek kullanımını %92 oranında azaltarak donanımı rahatlatıyor.",
-        "3/ Bu mimari değişim sayesinde Radeon RX 9070 gibi kartlarda BVH yeniden oluşturma süresi (rebuild) 3.7 kata kadar hızlanıyor, %1 Low FPS fırlıyor.",
-        "4/ Özellikle karmaşık sahnelerde anlık kare süresi (frametime) sıçramaları ve takılmalar (stutter) bu bellek optimizasyonu ile büyük ölçüde yok oluyor.",
-        "5/ Saf rasterizasyon gücü kadar artık ışın izleme maliyetini donanım seviyesinde sıkıştıran bu tür algoritmik hamleler gelecekte standart olacak."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "AMD RT-MLAS teknolojisinin ray tracing BVH bellek kullanımını %92 azaltması ve Radeon RX 9070 ile 3.7x hızlı rebuild analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-11-26T22:26:51+03:00",
-      "dilim": "23:15",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1795721211"
-      ],
-      "ana_tweetler": [
-        "Monitöründe Ghosting mi yaşıyorsun? 1ms MPRT bulanıklık azaltma modunu kapatıp gerçek GtG piksel tepki süresine odaklan; arka plan titremesi biter.\n\nYarın 09:30'da NAND flash hücre aşınması ve SSD TBW ömrü analizi ile geliyorum."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Gece mikro ipucu olarak 1ms MPRT vs GtG piksel tepki süresi ve ghosting çözümü verildi, yarın sabahki NAND flash hücre aşınması ve SSD TBW analizi için açık döngü kuruldu.",
-      "gelir_aksiyonu_var_mi": false
-    },
     {
       "tarih_tsi": "2026-11-27T00:44:45+03:00",
       "dilim": "01:30",
@@ -1155,6 +1116,20 @@
         "Test etmeden bilinmez"
       ],
       "konu_ozeti": "NVIDIA Reflex 2 ve Frame Warp teknolojisinin %74 gecikme azaltma iddiası ve oyuncuların beklentileri odaklı anket çalışması.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-11T00:05:37+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796936737"
+      ],
+      "ana_tweetler": [
+        "Game DVR arka planda kayıt açıksa VRAM'inizde 1.5 GB gizli alan rezerve edilir ve D3D pipeline'ında 4 ms input lag oluşur.\n\nAyarlar > Oyun > Yakalamalar sekmesinden arka plan kaydını kapatın.\n\nYarın 09:30'da: AMD RDNA 5 mimarisinde Infinity Cache neden çöpe atılıyor?"
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Windows Game DVR arka plan kaydının 1.5 GB VRAM rezerve etmesi ve 4 ms gecikme yaratması mikro ipucu; yarın 09:30 RDNA 5 mimarisinde Infinity Cache iptali analizi açık döngüsü.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

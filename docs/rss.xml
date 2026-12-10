@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Thu, 10 Dec 2026 13:45:00 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:05:37 +0300</lastBuildDate>
+    <item>
+      <title>Game DVR arka planda kayıt açıksa VRAM&#x27;inizde 1.5 GB gizli alan rezerve edilir ve D3D pipeline&#x27;ında 4 ms input lag oluşur.
+
+Ayarlar &gt; Oyun &gt; Yakalamalar sekmesinden arka plan kaydını kapatın.
+
+Yarın 09:30&#x27;da: AMD RDNA 5 mimarisinde Infinity Cache neden çöpe atılıyor?</title>
+      <description>Game DVR arka planda kayıt açıksa VRAM&#x27;inizde 1.5 GB gizli alan rezerve edilir ve D3D pipeline&#x27;ında 4 ms input lag oluşur.
+
+Ayarlar &gt; Oyun &gt; Yakalamalar sekmesinden arka plan kaydını kapatın.
+
+Yarın 09:30&#x27;da: AMD RDNA 5 mimarisinde Infinity Cache neden çöpe atılıyor?</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796936737</guid>
+      <pubDate>Fri, 11 Dec 2026 00:05:37 +0300</pubDate>
+    </item>
     <item>
       <title>Fare tıklaması ile ekrandaki piksel tepkisi arasındaki sürede %74 azalma vadettiği duyurulan yeni Frame Warp mimarili NVIDIA Reflex 2 teknolojisi testlerde.</title>
       <description>Fare tıklaması ile ekrandaki piksel tepkisi arasındaki sürede %74 azalma vadettiği duyurulan yeni Frame Warp mimarili NVIDIA Reflex 2 teknolojisi testlerde.</description>
@@ -174,16 +188,6 @@ Yarın 09:30&#x27;da Intel Hammer Lake ile silikon mimarisindeki gecikme kırıl
       <description>1/ Telefonunuza 24 GB RAM koyup cebinizde 100 milyar parametreli yapay zeka veya konsol kalitesinde oyun çalıştıracağınızı sanıyordunuz. SK hynix üretimi durdurdu ve donanım duvarına çarpıldı. 8533 MT/s LPDDR5X bellekler neden tıkandı? Analiz edelim.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796577606</guid>
       <pubDate>Sun, 06 Dec 2026 20:20:06 +0300</pubDate>
-    </item>
-    <item>
-      <title>VRR ve G-Sync açıkken FPS&#x27;i ekran yenileme hızının 3-4 FPS altına sabitlemezseniz, GPU V-Sync arka tamponuna çarpar.
-
-Bu durum frametime grafiğinde 16 ms&#x27;lik gecikme sıçramalarına yol açar. Reflex kapalıyken sınırsız FPS akıcılık değil, doğrudan giriş gecikmesi üretir.</title>
-      <description>VRR ve G-Sync açıkken FPS&#x27;i ekran yenileme hızının 3-4 FPS altına sabitlemezseniz, GPU V-Sync arka tamponuna çarpar.
-
-Bu durum frametime grafiğinde 16 ms&#x27;lik gecikme sıçramalarına yol açar. Reflex kapalıyken sınırsız FPS akıcılık değil, doğrudan giriş gecikmesi üretir.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796573538</guid>
-      <pubDate>Sun, 06 Dec 2026 19:12:18 +0300</pubDate>
     </item>
   </channel>
 </rss>
