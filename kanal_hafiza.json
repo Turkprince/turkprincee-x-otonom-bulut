@@ -1123,6 +1123,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "NAND flash perakende satış düşüşü, Gen5 SSD pazarında Phison E26 11W güç tüketimi, 80°C termal throttling ve PCIe 4.0 seviyesine düşen hızların teknik analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-10T11:59:47+03:00",
+      "dilim": "11:20",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796893187"
+      ],
+      "ana_tweetler": [
+        "DDR5 belleklerde tRFC değerini optimize etmeden yüksek MHz hızlarına çıkmak, saf bant genişliği kazancını nötrler.\n\n700 ns altı tRFC gecikmesi hedeflemeden yapılan hız aşırtmalar, %1 Low FPS değerlerinde %14'e varan frametime dalgalanmaları yaratır."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "DDR5 belleklerde tRFC gecikme optimizasyonunun %1 Low FPS ve frametime dalgalanmaları üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }

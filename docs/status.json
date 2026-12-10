@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-10T10:16:34+03:00",
-  "durum": "Aktif — Son yayın: 09:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-10T11:59:47+03:00",
+  "durum": "Aktif — Son yayın: 11:20 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -8,6 +8,20 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-10T11:59:47+03:00",
+      "dilim": "11:20",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796893187"
+      ],
+      "ana_tweetler": [
+        "DDR5 belleklerde tRFC değerini optimize etmeden yüksek MHz hızlarına çıkmak, saf bant genişliği kazancını nötrler.\n\n700 ns altı tRFC gecikmesi hedeflemeden yapılan hız aşırtmalar, %1 Low FPS değerlerinde %14'e varan frametime dalgalanmaları yaratır."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "DDR5 belleklerde tRFC gecikme optimizasyonunun %1 Low FPS ve frametime dalgalanmaları üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-10T10:16:34+03:00",
       "dilim": "09:30",
@@ -136,20 +150,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Intel Core Ultra 9 4950K ve Z990 anakart platformunun LGA 1954 soket geçişi, VRM faz yapısı ve termal yoğunluk teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-08T09:51:38+03:00",
-      "dilim": "09:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796712698"
-      ],
-      "ana_tweetler": [
-        "Intel Arrow Lake mimarisinde halkalar arası ring bus frekans tavanı ve çekirdekler arası donanımsal thread gecikme krizi, %1 Low FPS değerlerinde dalgalanma yaratıyor. OS zamanlayıcı çekirdek atama mantığını manuel optimize etmeden frametime istikrarı yakalayamazsınız."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Intel Arrow Lake donanımsal thread gecikme krizi, ring bus frekansı ve %1 Low FPS frametime dalgalanmaları teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
