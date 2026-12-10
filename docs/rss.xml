@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Thu, 10 Dec 2026 11:59:47 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:45:00 +0300</lastBuildDate>
+    <item>
+      <title>Fare tıklaması ile ekrandaki piksel tepkisi arasındaki sürede %74 azalma vadettiği duyurulan yeni Frame Warp mimarili NVIDIA Reflex 2 teknolojisi testlerde.</title>
+      <description>Fare tıklaması ile ekrandaki piksel tepkisi arasındaki sürede %74 azalma vadettiği duyurulan yeni Frame Warp mimarili NVIDIA Reflex 2 teknolojisi testlerde.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796899500</guid>
+      <pubDate>Thu, 10 Dec 2026 13:45:00 +0300</pubDate>
+    </item>
     <item>
       <title>DDR5 belleklerde tRFC değerini optimize etmeden yüksek MHz hızlarına çıkmak, saf bant genişliği kazancını nötrler.
 
@@ -178,20 +184,6 @@ Bu durum frametime grafiğinde 16 ms&#x27;lik gecikme sıçramalarına yol açar
 Bu durum frametime grafiğinde 16 ms&#x27;lik gecikme sıçramalarına yol açar. Reflex kapalıyken sınırsız FPS akıcılık değil, doğrudan giriş gecikmesi üretir.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796573538</guid>
       <pubDate>Sun, 06 Dec 2026 19:12:18 +0300</pubDate>
-    </item>
-    <item>
-      <title>Çift modlu monitör pazarlaması ciddi bir illüzyon.
-
-31.5 inç 4K panelde 1080p 320Hz moduna geçince piksel yoğunluğu 70 PPI&#x27;a çakılıyor.
-
-Bilinear ölçekleme netliği ezerken, 3.8ms GtG süresi 320Hz&#x27;in 3.12ms yenileme penceresine yetişemiyor; ağır bir ghosting bırakıyor.</title>
-      <description>Çift modlu monitör pazarlaması ciddi bir illüzyon.
-
-31.5 inç 4K panelde 1080p 320Hz moduna geçince piksel yoğunluğu 70 PPI&#x27;a çakılıyor.
-
-Bilinear ölçekleme netliği ezerken, 3.8ms GtG süresi 320Hz&#x27;in 3.12ms yenileme penceresine yetişemiyor; ağır bir ghosting bırakıyor.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796567522</guid>
-      <pubDate>Sun, 06 Dec 2026 17:32:02 +0300</pubDate>
     </item>
   </channel>
 </rss>
