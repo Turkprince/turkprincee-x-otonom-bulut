@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-10T00:44:27+03:00",
-  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-10T05:56:31+03:00",
+  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -16,6 +16,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-10T05:56:31+03:00",
+      "dilim": "08:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796871391"
+      ],
+      "ana_tweetler": [
+        "F/P sistem toplarken anakarttan kısıp bütçeyi GPU'ya yatırmak cazip gelebilir. Ancak 4+2 fazlı soğutucusuz VRM, 120W üzeri CPU yükünde 105°C'yi aşar.\n\nVRM termal kısması (throttling) işlemci frekansını 800 MHz'e çakıp frametime süresini 80 ms'ye fırlatır."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "F/P sistemlerde ucuz 4+2 faz VRM anakartların 120W yükte 105°C termal throttling yaşaması, CPU frekansını 800 MHz'e düşürüp 80 ms frametime sıçraması yaratması analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-10T00:44:27+03:00",
       "dilim": "01:30",
@@ -144,20 +158,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "RTX 30 serisine gelen açık kaynaklı INT8 tabanlı DLSS modunun ray reconstruction ve FPS artışı teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-08T01:13:40+03:00",
-      "dilim": "01:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796681620"
-      ],
-      "ana_tweetler": [
-        "Asya tedarik zincirinden gece sızan rapor net: CXMT, HBM3E seri üretimine başladı fakat silikon verimi (yield) yalnızca %40 seviyesinde kaldı. 12 katmanlı TSV mikro-bağlantılarındaki termal eğrilme, üretilen yongaların %60'ını paketleme aşamasında hurdaya çıkarıyor."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "CXMT HBM3E bellek seri üretiminde %40 verim oranı, 12 katmanlı TSV mikro-bağlantı ve termal eğrilme paketleme hatası analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

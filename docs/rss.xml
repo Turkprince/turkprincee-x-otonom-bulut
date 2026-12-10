@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Thu, 10 Dec 2026 00:44:27 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:56:31 +0300</lastBuildDate>
+    <item>
+      <title>F/P sistem toplarken anakarttan kısıp bütçeyi GPU&#x27;ya yatırmak cazip gelebilir. Ancak 4+2 fazlı soğutucusuz VRM, 120W üzeri CPU yükünde 105°C&#x27;yi aşar.
+
+VRM termal kısması (throttling) işlemci frekansını 800 MHz&#x27;e çakıp frametime süresini 80 ms&#x27;ye fırlatır.</title>
+      <description>F/P sistem toplarken anakarttan kısıp bütçeyi GPU&#x27;ya yatırmak cazip gelebilir. Ancak 4+2 fazlı soğutucusuz VRM, 120W üzeri CPU yükünde 105°C&#x27;yi aşar.
+
+VRM termal kısması (throttling) işlemci frekansını 800 MHz&#x27;e çakıp frametime süresini 80 ms&#x27;ye fırlatır.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796871391</guid>
+      <pubDate>Thu, 10 Dec 2026 05:56:31 +0300</pubDate>
+    </item>
     <item>
       <title>DirectX 12 Shader Model 6.10 ile gelen LinAlg API testleri sızdı.
 
@@ -182,20 +192,6 @@ Tepe segment doyuma ulaştı; yerel AI modelleri ve 1440p doku yükleri yüzünd
 Tepe segment doyuma ulaştı; yerel AI modelleri ve 1440p doku yükleri yüzünden 16 GB VRAM bütçe sınıfında karaborsaya dönüştü. 128-bit veri yoluna sıkışan talep fiyat dengesini kopardı.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796506509</guid>
       <pubDate>Sun, 06 Dec 2026 00:35:09 +0300</pubDate>
-    </item>
-    <item>
-      <title>NVIDIA Denetim Masası&#x27;nda &#x27;Gölgelendirici Önbellek Boyutu&#x27;nu 10 GB yapın.
-
-Varsayılan 4 GB dolunca silinen shader&#x27;lar anlık yeniden derlenip 25 ms frametime sıçraması üretir.
-
-Yarın 09:30&#x27;da: Arrow Lake mimarisindeki donanımsal thread gecikme krizini masaya yatırıyoruz.</title>
-      <description>NVIDIA Denetim Masası&#x27;nda &#x27;Gölgelendirici Önbellek Boyutu&#x27;nu 10 GB yapın.
-
-Varsayılan 4 GB dolunca silinen shader&#x27;lar anlık yeniden derlenip 25 ms frametime sıçraması üretir.
-
-Yarın 09:30&#x27;da: Arrow Lake mimarisindeki donanımsal thread gecikme krizini masaya yatırıyoruz.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796502334</guid>
-      <pubDate>Sat, 05 Dec 2026 23:25:34 +0300</pubDate>
     </item>
   </channel>
 </rss>
