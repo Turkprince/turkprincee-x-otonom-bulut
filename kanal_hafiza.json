@@ -113,24 +113,10 @@
       "hedef_dilim": "09:30",
       "soz_verilen_konu": "Wi-Fi kartinda Roaming Aggressiveness ayarini dusurerek 60 saniyelik BSSID tarama ping sicramalarini onleme mikro ipucu; yarin 09:30 NAND flash spot fiyati cokusunun Gen5 SSD pazarina etkisi acik dongusu.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1796843038",
-      "tamamlandi": false
+      "tamamlandi": true
     }
   ],
   "son_14_gun_konu_hafizasi": [
-    {
-      "tarih_tsi": "2026-11-26T06:02:11+03:00",
-      "dilim": "08:15",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1795662131"
-      ],
-      "ana_tweetler": [
-        "750 dolarlık hazır RTX 5060 sistemler piyasada cazip görünse de, 8GB VRAM sınırının modern AAA oyunlarda %1 Low FPS çöküşlerine yol açtığını unutmayın."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "750 dolarlik RTX 5060 hazir sistemler ve 8GB VRAM sinirinin %1 Low FPS uzerindeki etkisi analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
     {
       "tarih_tsi": "2026-11-26T18:17:10+03:00",
       "dilim": "18:30",
@@ -1122,6 +1108,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "F/P sistemlerde ucuz 4+2 faz VRM anakartların 120W yükte 105°C termal throttling yaşaması, CPU frekansını 800 MHz'e düşürüp 80 ms frametime sıçraması yaratması analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-10T10:16:34+03:00",
+      "dilim": "09:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796886994"
+      ],
+      "ana_tweetler": [
+        "Gen5 SSD'ler 14.000 MB/s hız vaat ediyor ama perakende satışları %19 çakıldı.\n\nNAND spot fiyatı değil asıl fren: Phison E26 kontrolcülerin 11W güç tüketip 80°C'de termal throttling yemesi. Aktif minik fan olmadan hız doğrudan PCIe 4.0 seviyesine çakılıyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "NAND flash perakende satış düşüşü, Gen5 SSD pazarında Phison E26 11W güç tüketimi, 80°C termal throttling ve PCIe 4.0 seviyesine düşen hızların teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

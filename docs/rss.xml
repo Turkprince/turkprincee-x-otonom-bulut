@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Thu, 10 Dec 2026 05:56:31 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:16:34 +0300</lastBuildDate>
+    <item>
+      <title>Gen5 SSD&#x27;ler 14.000 MB/s hız vaat ediyor ama perakende satışları %19 çakıldı.
+
+NAND spot fiyatı değil asıl fren: Phison E26 kontrolcülerin 11W güç tüketip 80°C&#x27;de termal throttling yemesi. Aktif minik fan olmadan hız doğrudan PCIe 4.0 seviyesine çakılıyor.</title>
+      <description>Gen5 SSD&#x27;ler 14.000 MB/s hız vaat ediyor ama perakende satışları %19 çakıldı.
+
+NAND spot fiyatı değil asıl fren: Phison E26 kontrolcülerin 11W güç tüketip 80°C&#x27;de termal throttling yemesi. Aktif minik fan olmadan hız doğrudan PCIe 4.0 seviyesine çakılıyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796886994</guid>
+      <pubDate>Thu, 10 Dec 2026 10:16:34 +0300</pubDate>
+    </item>
     <item>
       <title>F/P sistem toplarken anakarttan kısıp bütçeyi GPU&#x27;ya yatırmak cazip gelebilir. Ancak 4+2 fazlı soğutucusuz VRM, 120W üzeri CPU yükünde 105°C&#x27;yi aşar.
 
@@ -182,16 +192,6 @@ Shader derlemede GPU 2000 ms gecikince Windows D3D aygıtını sıfırlıyor. Ç
 Shader derlemede GPU 2000 ms gecikince Windows D3D aygıtını sıfırlıyor. Çökme yaşayanların TdrDelay ayarını 8 saniyeye çekmesi veya DDU ile önceki sürücüye dönmesi gerekiyor.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796527491</guid>
       <pubDate>Sun, 06 Dec 2026 06:24:51 +0300</pubDate>
-    </item>
-    <item>
-      <title>RTX 5090 fiyatı Amazon&#x27;da 1 ayda %14.9 gerilerken, RX 9060 XT 16 GB %22.7 fırladı.
-
-Tepe segment doyuma ulaştı; yerel AI modelleri ve 1440p doku yükleri yüzünden 16 GB VRAM bütçe sınıfında karaborsaya dönüştü. 128-bit veri yoluna sıkışan talep fiyat dengesini kopardı.</title>
-      <description>RTX 5090 fiyatı Amazon&#x27;da 1 ayda %14.9 gerilerken, RX 9060 XT 16 GB %22.7 fırladı.
-
-Tepe segment doyuma ulaştı; yerel AI modelleri ve 1440p doku yükleri yüzünden 16 GB VRAM bütçe sınıfında karaborsaya dönüştü. 128-bit veri yoluna sıkışan talep fiyat dengesini kopardı.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796506509</guid>
-      <pubDate>Sun, 06 Dec 2026 00:35:09 +0300</pubDate>
     </item>
   </channel>
 </rss>
