@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-11T14:47:05+03:00",
-  "durum": "Aktif — Son yayın: 15:00 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-12T01:09:44+03:00",
+  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -8,6 +8,20 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-12T01:09:44+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797026984"
+      ],
+      "ana_tweetler": [
+        "Discord, Electron hantallığını terk edip Rust mimarisine geçiyor.\n\nChromium V8 motorunun yarattığı rastgele Garbage Collection döngüleri, CPU çekirdeğinde 18 ms frametime sıçraması yapıyordu. Rust ile yerel bellek yönetimi ve sıfır GC, %1 Low FPS çöküşünü bitiriyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Discord'un Electron'dan Rust mimarisine geçişi, Chromium V8 Garbage Collection gecikmeleri, 18 ms frametime sıçraması ve %1 Low FPS teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-11T14:47:05+03:00",
       "dilim": "15:00",
@@ -141,20 +155,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "DDR5 belleklerde tRFC gecikme optimizasyonunun %1 Low FPS ve frametime dalgalanmaları üzerindeki teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-10T10:16:34+03:00",
-      "dilim": "09:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796886994"
-      ],
-      "ana_tweetler": [
-        "Gen5 SSD'ler 14.000 MB/s hız vaat ediyor ama perakende satışları %19 çakıldı.\n\nNAND spot fiyatı değil asıl fren: Phison E26 kontrolcülerin 11W güç tüketip 80°C'de termal throttling yemesi. Aktif minik fan olmadan hız doğrudan PCIe 4.0 seviyesine çakılıyor."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "NAND flash perakende satış düşüşü, Gen5 SSD pazarında Phison E26 11W güç tüketimi, 80°C termal throttling ve PCIe 4.0 seviyesine düşen hızların teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

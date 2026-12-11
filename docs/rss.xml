@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Fri, 11 Dec 2026 14:47:05 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:09:44 +0300</lastBuildDate>
+    <item>
+      <title>Discord, Electron hantallığını terk edip Rust mimarisine geçiyor.
+
+Chromium V8 motorunun yarattığı rastgele Garbage Collection döngüleri, CPU çekirdeğinde 18 ms frametime sıçraması yapıyordu. Rust ile yerel bellek yönetimi ve sıfır GC, %1 Low FPS çöküşünü bitiriyor.</title>
+      <description>Discord, Electron hantallığını terk edip Rust mimarisine geçiyor.
+
+Chromium V8 motorunun yarattığı rastgele Garbage Collection döngüleri, CPU çekirdeğinde 18 ms frametime sıçraması yapıyordu. Rust ile yerel bellek yönetimi ve sıfır GC, %1 Low FPS çöküşünü bitiriyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797026984</guid>
+      <pubDate>Sat, 12 Dec 2026 01:09:44 +0300</pubDate>
+    </item>
     <item>
       <title>Sistem pazarında göz boyayan &#x27;Ultra Hız&#x27; ve &#x27;Mega Performans&#x27; etiketlerine aldanmayın. 4800 MT/s tabanlı JEDEC bellekleri &#x27;hız aşırtmalı&#x27; diye satanlar, 82 ns bellek gecikmesi ve %1 Low FPS çöküşüyle cüzdanınızı boşaltırken frametime değerinizi mahveder.</title>
       <description>Sistem pazarında göz boyayan &#x27;Ultra Hız&#x27; ve &#x27;Mega Performans&#x27; etiketlerine aldanmayın. 4800 MT/s tabanlı JEDEC bellekleri &#x27;hız aşırtmalı&#x27; diye satanlar, 82 ns bellek gecikmesi ve %1 Low FPS çöküşüyle cüzdanınızı boşaltırken frametime değerinizi mahveder.</description>
@@ -182,12 +192,6 @@ Yarın 09:30&#x27;da: Yeni GeForce 621.47 sürücüsünün CPU darboğazında yo
       <description>Intel Arrow Lake mimarisinde halkalar arası ring bus frekans tavanı ve çekirdekler arası donanımsal thread gecikme krizi, %1 Low FPS değerlerinde dalgalanma yaratıyor. OS zamanlayıcı çekirdek atama mantığını manuel optimize etmeden frametime istikrarı yakalayamazsınız.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796712698</guid>
       <pubDate>Tue, 08 Dec 2026 09:51:38 +0300</pubDate>
-    </item>
-    <item>
-      <title>RTX 30 serisi için gelen yeni açık kaynaklı DLSS modu, Ray Reconstruction işlemlerini INT8 ile hızlandırarak ışın izlemede %15 FPS kazancı sunuyor.</title>
-      <description>RTX 30 serisi için gelen yeni açık kaynaklı DLSS modu, Ray Reconstruction işlemlerini INT8 ile hızlandırarak ışın izlemede %15 FPS kazancı sunuyor.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796700107</guid>
-      <pubDate>Tue, 08 Dec 2026 06:21:47 +0300</pubDate>
     </item>
   </channel>
 </rss>
