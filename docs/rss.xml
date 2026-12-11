@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Fri, 11 Dec 2026 06:10:04 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:54:42 +0300</lastBuildDate>
+    <item>
+      <title>AMD, RDNA 5 mimarisinde Infinity Cache SRAM bloklarını tamamen çöpe atıyor.
+
+Sebep: 32 Gbps GDDR7 ile 1.5 TB/s saf bant genişliği varken silikon alanını boşa harcamamak.
+
+Fakat DRAM erişim gecikmesi 85 ns artacak; bu da %1 Low FPS tutarlılığında doğrudan risk.</title>
+      <description>AMD, RDNA 5 mimarisinde Infinity Cache SRAM bloklarını tamamen çöpe atıyor.
+
+Sebep: 32 Gbps GDDR7 ile 1.5 TB/s saf bant genişliği varken silikon alanını boşa harcamamak.
+
+Fakat DRAM erişim gecikmesi 85 ns artacak; bu da %1 Low FPS tutarlılığında doğrudan risk.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796972082</guid>
+      <pubDate>Fri, 11 Dec 2026 09:54:42 +0300</pubDate>
+    </item>
     <item>
       <title>PCIe 4.0 x8 ekran kartını PCIe 3.0 anakarta takmak bant genişliğini 8 GB/s sınırına hapseder.
 
@@ -178,16 +192,6 @@ DRAM önbelleği olmayan disklerde HMB tükenip SLC önbellek dolduğunda yazma 
 Bütçe sistem kurarken salt tepe hızlara değil, TLC NAND ve yerleşik DRAM önbellek varlığına bakın.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796615478</guid>
       <pubDate>Mon, 07 Dec 2026 06:51:18 +0300</pubDate>
-    </item>
-    <item>
-      <title>Intel&#x27;in sızan Core 2000 &quot;Raptor Lake Next&quot; ailesinde Core 9 tamamen silindi.
-
-Tepe model 8P+16E ile Core 7&#x27;de bırakıldı. Ring bus frekansını ve Vmin voltaj eğrisini 5.6 GHz altına sabitleyerek silikon aşınmasını gizleme hamlesi; mimari aynı, tavan güç tüketimi kısıtlı.</title>
-      <description>Intel&#x27;in sızan Core 2000 &quot;Raptor Lake Next&quot; ailesinde Core 9 tamamen silindi.
-
-Tepe model 8P+16E ile Core 7&#x27;de bırakıldı. Ring bus frekansını ve Vmin voltaj eğrisini 5.6 GHz altına sabitleyerek silikon aşınmasını gizleme hamlesi; mimari aynı, tavan güç tüketimi kısıtlı.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796593211</guid>
-      <pubDate>Mon, 07 Dec 2026 00:40:11 +0300</pubDate>
     </item>
   </channel>
 </rss>

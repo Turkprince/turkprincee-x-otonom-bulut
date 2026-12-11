@@ -1,21 +1,27 @@
 {
-  "guncellenme_tsi": "2026-12-11T06:10:04+03:00",
-  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-11T09:54:42+03:00",
+  "durum": "Aktif — Son yayın: 09:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
   "aktif_faz": 1,
   "sabitlenmis_tweet_id": "2123930006766092611",
-  "bekleyen_acik_donguler": [
-    {
-      "hedef_tarih": "2026-12-12",
-      "hedef_dilim": "09:30",
-      "soz_verilen_konu": "Windows Game DVR arka plan kaydının 1.5 GB VRAM rezerve etmesi ve 4 ms gecikme yaratması mikro ipucu; yarın 09:30 RDNA 5 mimarisinde Infinity Cache iptali analizi açık döngüsü.",
-      "kaynak_tweet_id": "CLOUD_QUEUE_1796936737",
-      "tamamlandi": false
-    }
-  ],
+  "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-11T09:54:42+03:00",
+      "dilim": "09:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796972082"
+      ],
+      "ana_tweetler": [
+        "AMD, RDNA 5 mimarisinde Infinity Cache SRAM bloklarını tamamen çöpe atıyor.\n\nSebep: 32 Gbps GDDR7 ile 1.5 TB/s saf bant genişliği varken silikon alanını boşa harcamamak.\n\nFakat DRAM erişim gecikmesi 85 ns artacak; bu da %1 Low FPS tutarlılığında doğrudan risk."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "RDNA 5 mimarisinde Infinity Cache SRAM iptali, 32 Gbps GDDR7 saf bant genişliği, silikon alanı optimizasyonu ve 85 ns DRAM gecikmesinin %1 Low FPS üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-11T06:10:04+03:00",
       "dilim": "08:15",
@@ -145,20 +151,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Wi-Fi kartinda Roaming Aggressiveness ayarini dusurerek 60 saniyelik BSSID tarama ping sicramalarini onleme mikro ipucu; yarin 09:30 NAND flash spot fiyati cokusunun Gen5 SSD pazarina etkisi acik dongusu.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-09T10:02:37+03:00",
-      "dilim": "09:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796799757"
-      ],
-      "ana_tweetler": [
-        "GeForce 621.47 sürücüsü SSD yazma sorununu çözerken işlemciyi kilitledi. CPU darboğazı yaşayan sistemlerde %1 Low FPS değerlerinde %18'e varan çöküş ve 35 ms frametime sıçramaları ölçülüyor. Düşük çözünürlük veya rekabetçi oyun oynuyorsanız acilen 618.xx sürümüne dönün."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "GeForce 621.47 sürücüsünün CPU limitli senaryolarda %1 Low FPS değerini %18 düşürmesi ve 35 ms frametime sıçramaları teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
