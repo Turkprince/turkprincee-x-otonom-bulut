@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-11T02:33:16+03:00",
-  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-11T06:10:04+03:00",
+  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -16,6 +16,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-11T06:10:04+03:00",
+      "dilim": "08:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796958604"
+      ],
+      "ana_tweetler": [
+        "PCIe 4.0 x8 ekran kartını PCIe 3.0 anakarta takmak bant genişliğini 8 GB/s sınırına hapseder.\n\nVRAM sınırına gelindiğinde veri yolu tıkanır; ortalama FPS yüksek kalsa da frametime 35 ms'ye fırlar ve %1 Low FPS %40 çöker. Anakart PCIe neslini göz ardı etmeyin."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "PCIe 4.0 x8 ekran kartlarının PCIe 3.0 anakartlarda 8 GB/s bant genişliği darboğazı yaratması, doku aktarımında frametime sıçraması ve %1 Low FPS çöküşü analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-11T02:33:16+03:00",
       "dilim": "01:30",
@@ -145,20 +159,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "GeForce 621.47 sürücüsünün CPU limitli senaryolarda %1 Low FPS değerini %18 düşürmesi ve 35 ms frametime sıçramaları teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-09T05:55:59+03:00",
-      "dilim": "08:15",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796784959"
-      ],
-      "ana_tweetler": [
-        "80 Plus Gold sertifikası kalite veya dayanıklılık belgesi değildir; yalnızca prizden çekilen gücün verim testidir.\n\n12V kanalındaki ripple dalgalanması 120 mV tavanını aşıyorsa veya ani güç sıçramasında voltaj çöküyorsa o PSU sistemi kilitler."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "80 Plus Gold sertifikasının kalite değil sadece verimlilik testi olduğu, 12V ripple voltaj dalgalanması ve transient spike korumasının önemi analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
