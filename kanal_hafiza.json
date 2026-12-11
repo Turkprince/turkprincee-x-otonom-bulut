@@ -1172,6 +1172,24 @@
       "anket_secenekleri": [],
       "konu_ozeti": "DDR5-10400 CUDIMM belleklerde CKD çipi, CL46 gecikmesi ve bellek denetleyicisinin Gear 4 moduna geçişinin yarattığı nanosaniye gecikmesi analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-11T13:27:52+03:00",
+      "dilim": "13:00",
+      "aksiyon_tipi": "anket",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796984872"
+      ],
+      "ana_tweetler": [
+        "Unreal Engine 5.9 tarayıcı içi kurulumsuz projeler ve yapay zeka ajanları entegrasyonu getirdi. 60 FPS hedefleyen ağır sahnelerde tarayıcı tabanlı derleme yükü ve frametime dalgalanmaları sence masaüstü performansı yakalayabilir mi?"
+      ],
+      "anket_secenekleri": [
+        "Yakalar, bulut çözer",
+        "Masaüstü şart, lag olur",
+        "Sadece basit testler"
+      ],
+      "konu_ozeti": "Unreal Engine 5.9 sürümünün tarayıcıda kurulumsuz çalışma ve yapay zeka ajanları entegrasyonu özellikleri ile frametime performans dalgalanmaları karşılaştırmalı anket analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }

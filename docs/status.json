@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-11T11:55:45+03:00",
-  "durum": "Aktif — Son yayın: 11:20 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-11T13:27:52+03:00",
+  "durum": "Aktif — Son yayın: 13:00 (anket)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -8,6 +8,24 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-11T13:27:52+03:00",
+      "dilim": "13:00",
+      "aksiyon_tipi": "anket",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796984872"
+      ],
+      "ana_tweetler": [
+        "Unreal Engine 5.9 tarayıcı içi kurulumsuz projeler ve yapay zeka ajanları entegrasyonu getirdi. 60 FPS hedefleyen ağır sahnelerde tarayıcı tabanlı derleme yükü ve frametime dalgalanmaları sence masaüstü performansı yakalayabilir mi?"
+      ],
+      "anket_secenekleri": [
+        "Yakalar, bulut çözer",
+        "Masaüstü şart, lag olur",
+        "Sadece basit testler"
+      ],
+      "konu_ozeti": "Unreal Engine 5.9 sürümünün tarayıcıda kurulumsuz çalışma ve yapay zeka ajanları entegrasyonu özellikleri ile frametime performans dalgalanmaları karşılaştırmalı anket analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-11T11:55:45+03:00",
       "dilim": "11:20",
@@ -137,20 +155,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "F/P sistemlerde ucuz 4+2 faz VRM anakartların 120W yükte 105°C termal throttling yaşaması, CPU frekansını 800 MHz'e düşürüp 80 ms frametime sıçraması yaratması analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-10T00:44:27+03:00",
-      "dilim": "01:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796852667"
-      ],
-      "ana_tweetler": [
-        "DirectX 12 Shader Model 6.10 ile gelen LinAlg API testleri sızdı.\n\nNVIDIA Tensor, AMD WMMA ve Intel XMX donanımlarını doğrudan eşleyen yeni yapı, AI çıkarım hızını 9.6 kat artırıyor. Shader ALU yükü hafiflerken frametime gecikmesi doğrudan donanım seviyesinde düşüyor."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "DirectX 12 Shader Model 6.10 LinAlg API benchmark sızıntısı; NVIDIA Tensor, AMD WMMA ve Intel XMX donanımlarında 9.6x AI çıkarım artışı ve shader ALU yükünün frametime optimizasyonuna etkisi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

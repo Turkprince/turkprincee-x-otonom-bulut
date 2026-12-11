@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Fri, 11 Dec 2026 11:55:45 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:27:52 +0300</lastBuildDate>
+    <item>
+      <title>Unreal Engine 5.9 tarayıcı içi kurulumsuz projeler ve yapay zeka ajanları entegrasyonu getirdi. 60 FPS hedefleyen ağır sahnelerde tarayıcı tabanlı derleme yükü ve frametime dalgalanmaları sence masaüstü performansı yakalayabilir mi?</title>
+      <description>Unreal Engine 5.9 tarayıcı içi kurulumsuz projeler ve yapay zeka ajanları entegrasyonu getirdi. 60 FPS hedefleyen ağır sahnelerde tarayıcı tabanlı derleme yükü ve frametime dalgalanmaları sence masaüstü performansı yakalayabilir mi?</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796984872</guid>
+      <pubDate>Fri, 11 Dec 2026 13:27:52 +0300</pubDate>
+    </item>
     <item>
       <title>DDR5-10400 MT/s duyuruldu ancak oyunlarda sıçrama yaratmayacak.
 
@@ -182,12 +188,6 @@ Yarın 09:30&#x27;da: Yeni GeForce 621.47 sürücüsünün CPU darboğazında yo
       <description>Asya tedarik zincirinden gece sızan rapor net: CXMT, HBM3E seri üretimine başladı fakat silikon verimi (yield) yalnızca %40 seviyesinde kaldı. 12 katmanlı TSV mikro-bağlantılarındaki termal eğrilme, üretilen yongaların %60&#x27;ını paketleme aşamasında hurdaya çıkarıyor.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796681620</guid>
       <pubDate>Tue, 08 Dec 2026 01:13:40 +0300</pubDate>
-    </item>
-    <item>
-      <title>1/ Bellek fiyatları %20 zamlanırken SSD tabanlı KV cache sistemleri konuşuluyor. Donanım pazarındaki bu maliyet dalgası oyun sistemlerini doğrudan vuruyor.</title>
-      <description>1/ Bellek fiyatları %20 zamlanırken SSD tabanlı KV cache sistemleri konuşuluyor. Donanım pazarındaki bu maliyet dalgası oyun sistemlerini doğrudan vuruyor.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796663078</guid>
-      <pubDate>Mon, 07 Dec 2026 20:04:38 +0300</pubDate>
     </item>
   </channel>
 </rss>
