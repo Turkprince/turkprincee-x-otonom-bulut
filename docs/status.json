@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-11T13:27:52+03:00",
-  "durum": "Aktif — Son yayın: 13:00 (anket)",
+  "guncellenme_tsi": "2026-12-11T14:47:05+03:00",
+  "durum": "Aktif — Son yayın: 15:00 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -8,6 +8,20 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-11T14:47:05+03:00",
+      "dilim": "15:00",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796989625"
+      ],
+      "ana_tweetler": [
+        "Sistem pazarında göz boyayan 'Ultra Hız' ve 'Mega Performans' etiketlerine aldanmayın. 4800 MT/s tabanlı JEDEC bellekleri 'hız aşırtmalı' diye satanlar, 82 ns bellek gecikmesi ve %1 Low FPS çöküşüyle cüzdanınızı boşaltırken frametime değerinizi mahveder."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Magaza ve hazir sistem indirimlerinde gizlenen dusuk hizli JEDEC belleklerin 82 ns gecikme ve %1 Low FPS uzerindeki olumsuz etkisi teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-11T13:27:52+03:00",
       "dilim": "13:00",
@@ -141,20 +155,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "NAND flash perakende satış düşüşü, Gen5 SSD pazarında Phison E26 11W güç tüketimi, 80°C termal throttling ve PCIe 4.0 seviyesine düşen hızların teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-10T05:56:31+03:00",
-      "dilim": "08:15",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796871391"
-      ],
-      "ana_tweetler": [
-        "F/P sistem toplarken anakarttan kısıp bütçeyi GPU'ya yatırmak cazip gelebilir. Ancak 4+2 fazlı soğutucusuz VRM, 120W üzeri CPU yükünde 105°C'yi aşar.\n\nVRM termal kısması (throttling) işlemci frekansını 800 MHz'e çakıp frametime süresini 80 ms'ye fırlatır."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "F/P sistemlerde ucuz 4+2 faz VRM anakartların 120W yükte 105°C termal throttling yaşaması, CPU frekansını 800 MHz'e düşürüp 80 ms frametime sıçraması yaratması analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

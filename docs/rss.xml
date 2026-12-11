@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Fri, 11 Dec 2026 13:27:52 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:47:05 +0300</lastBuildDate>
+    <item>
+      <title>Sistem pazarında göz boyayan &#x27;Ultra Hız&#x27; ve &#x27;Mega Performans&#x27; etiketlerine aldanmayın. 4800 MT/s tabanlı JEDEC bellekleri &#x27;hız aşırtmalı&#x27; diye satanlar, 82 ns bellek gecikmesi ve %1 Low FPS çöküşüyle cüzdanınızı boşaltırken frametime değerinizi mahveder.</title>
+      <description>Sistem pazarında göz boyayan &#x27;Ultra Hız&#x27; ve &#x27;Mega Performans&#x27; etiketlerine aldanmayın. 4800 MT/s tabanlı JEDEC bellekleri &#x27;hız aşırtmalı&#x27; diye satanlar, 82 ns bellek gecikmesi ve %1 Low FPS çöküşüyle cüzdanınızı boşaltırken frametime değerinizi mahveder.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796989625</guid>
+      <pubDate>Fri, 11 Dec 2026 14:47:05 +0300</pubDate>
+    </item>
     <item>
       <title>Unreal Engine 5.9 tarayıcı içi kurulumsuz projeler ve yapay zeka ajanları entegrasyonu getirdi. 60 FPS hedefleyen ağır sahnelerde tarayıcı tabanlı derleme yükü ve frametime dalgalanmaları sence masaüstü performansı yakalayabilir mi?</title>
       <description>Unreal Engine 5.9 tarayıcı içi kurulumsuz projeler ve yapay zeka ajanları entegrasyonu getirdi. 60 FPS hedefleyen ağır sahnelerde tarayıcı tabanlı derleme yükü ve frametime dalgalanmaları sence masaüstü performansı yakalayabilir mi?</description>
@@ -182,12 +188,6 @@ Yarın 09:30&#x27;da: Yeni GeForce 621.47 sürücüsünün CPU darboğazında yo
       <description>RTX 30 serisi için gelen yeni açık kaynaklı DLSS modu, Ray Reconstruction işlemlerini INT8 ile hızlandırarak ışın izlemede %15 FPS kazancı sunuyor.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796700107</guid>
       <pubDate>Tue, 08 Dec 2026 06:21:47 +0300</pubDate>
-    </item>
-    <item>
-      <title>Asya tedarik zincirinden gece sızan rapor net: CXMT, HBM3E seri üretimine başladı fakat silikon verimi (yield) yalnızca %40 seviyesinde kaldı. 12 katmanlı TSV mikro-bağlantılarındaki termal eğrilme, üretilen yongaların %60&#x27;ını paketleme aşamasında hurdaya çıkarıyor.</title>
-      <description>Asya tedarik zincirinden gece sızan rapor net: CXMT, HBM3E seri üretimine başladı fakat silikon verimi (yield) yalnızca %40 seviyesinde kaldı. 12 katmanlı TSV mikro-bağlantılarındaki termal eğrilme, üretilen yongaların %60&#x27;ını paketleme aşamasında hurdaya çıkarıyor.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796681620</guid>
-      <pubDate>Tue, 08 Dec 2026 01:13:40 +0300</pubDate>
     </item>
   </channel>
 </rss>
