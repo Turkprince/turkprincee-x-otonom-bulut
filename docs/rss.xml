@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Fri, 11 Dec 2026 09:54:42 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:55:45 +0300</lastBuildDate>
+    <item>
+      <title>DDR5-10400 MT/s duyuruldu ancak oyunlarda sıçrama yaratmayacak.
+
+CKD çipi saat jitter&#x27;ını engellese de CL46 gecikmesi 8.8 ns seviyesinde kalıyor. Bellek kontrolcüsü Gear 4 moduna düştüğü an artan nanosaniye gecikmesi, saf frekans avantajını ve %1 Low FPS&#x27;i eritiyor.</title>
+      <description>DDR5-10400 MT/s duyuruldu ancak oyunlarda sıçrama yaratmayacak.
+
+CKD çipi saat jitter&#x27;ını engellese de CL46 gecikmesi 8.8 ns seviyesinde kalıyor. Bellek kontrolcüsü Gear 4 moduna düştüğü an artan nanosaniye gecikmesi, saf frekans avantajını ve %1 Low FPS&#x27;i eritiyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1796979345</guid>
+      <pubDate>Fri, 11 Dec 2026 11:55:45 +0300</pubDate>
+    </item>
     <item>
       <title>AMD, RDNA 5 mimarisinde Infinity Cache SRAM bloklarını tamamen çöpe atıyor.
 
@@ -178,20 +188,6 @@ Yarın 09:30&#x27;da: Yeni GeForce 621.47 sürücüsünün CPU darboğazında yo
       <description>1/ Bellek fiyatları %20 zamlanırken SSD tabanlı KV cache sistemleri konuşuluyor. Donanım pazarındaki bu maliyet dalgası oyun sistemlerini doğrudan vuruyor.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796663078</guid>
       <pubDate>Mon, 07 Dec 2026 20:04:38 +0300</pubDate>
-    </item>
-    <item>
-      <title>Ucuz PCIe 4.0 SSD&#x27;lerde 5000 MB/s vaadi pazarlama illüzyonudur.
-
-DRAM önbelleği olmayan disklerde HMB tükenip SLC önbellek dolduğunda yazma hızı 180 MB/s&#x27;ye çakılır.
-
-Bütçe sistem kurarken salt tepe hızlara değil, TLC NAND ve yerleşik DRAM önbellek varlığına bakın.</title>
-      <description>Ucuz PCIe 4.0 SSD&#x27;lerde 5000 MB/s vaadi pazarlama illüzyonudur.
-
-DRAM önbelleği olmayan disklerde HMB tükenip SLC önbellek dolduğunda yazma hızı 180 MB/s&#x27;ye çakılır.
-
-Bütçe sistem kurarken salt tepe hızlara değil, TLC NAND ve yerleşik DRAM önbellek varlığına bakın.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796615478</guid>
-      <pubDate>Mon, 07 Dec 2026 06:51:18 +0300</pubDate>
     </item>
   </channel>
 </rss>

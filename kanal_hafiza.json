@@ -1158,6 +1158,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "RDNA 5 mimarisinde Infinity Cache SRAM iptali, 32 Gbps GDDR7 saf bant genişliği, silikon alanı optimizasyonu ve 85 ns DRAM gecikmesinin %1 Low FPS üzerindeki teknik analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-11T11:55:45+03:00",
+      "dilim": "11:20",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1796979345"
+      ],
+      "ana_tweetler": [
+        "DDR5-10400 MT/s duyuruldu ancak oyunlarda sıçrama yaratmayacak.\n\nCKD çipi saat jitter'ını engellese de CL46 gecikmesi 8.8 ns seviyesinde kalıyor. Bellek kontrolcüsü Gear 4 moduna düştüğü an artan nanosaniye gecikmesi, saf frekans avantajını ve %1 Low FPS'i eritiyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "DDR5-10400 CUDIMM belleklerde CKD çipi, CL46 gecikmesi ve bellek denetleyicisinin Gear 4 moduna geçişinin yarattığı nanosaniye gecikmesi analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
