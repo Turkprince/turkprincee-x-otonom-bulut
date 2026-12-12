@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-12T10:53:17+03:00",
-  "durum": "Aktif — Son yayın: 11:20 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-12T13:45:32+03:00",
+  "durum": "Aktif — Son yayın: 13:00 (anket)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -8,6 +8,25 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-12T13:45:32+03:00",
+      "dilim": "13:00",
+      "aksiyon_tipi": "anket",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797072332"
+      ],
+      "ana_tweetler": [
+        "OLED paneller 0.03 ms GtG ve sonsuz kontrast sunarken statik HUD öğelerinde 2 yıl sonra parlaklık kaybı riski taşıyor. Mini-LED ise 1200+ nit tepe parlaklığı verirken karanlık sahnelerde blooming (hale) üretiyor.\n\nMasaüstü ana monitör tercihiniz hangisi?"
+      ],
+      "anket_secenekleri": [
+        "QD-OLED (0.03 ms Tepki)",
+        "Mini-LED (Sıfır Yanma)",
+        "Fast-IPS / F/P Odaklı",
+        "Kararsızım / Sonuçlar"
+      ],
+      "konu_ozeti": "Masaüstü monitörlerde QD-OLED (0.03 ms GtG, sonsuz kontrast, HUD yanma riski) ile Mini-LED (1200+ nit, sıfır yanma, blooming etkisi) panel teknolojisi tercihi anketi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-12T10:53:17+03:00",
       "dilim": "11:20",
@@ -136,20 +155,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "PCIe 4.0 x8 ekran kartlarının PCIe 3.0 anakartlarda 8 GB/s bant genişliği darboğazı yaratması, doku aktarımında frametime sıçraması ve %1 Low FPS çöküşü analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-11T02:33:16+03:00",
-      "dilim": "01:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796945596"
-      ],
-      "ana_tweetler": [
-        "Valve'ın Source 2 motoru modern GPU'ların draw call gücünü kilitliyor.\n\nFacepunch, s&box projesinde Source 2'yi terk edip Boreal mimarisine geçti. Draw call yükü %75 azalırken frametime 16.2 ms'den 4.8 ms'ye geriledi, render performansı tam 3 katına çıktı."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Valve Source 2 motorunun draw call darboğazı; s&box Boreal mimarisine geçişle frametime süresinin 16.2 ms'den 4.8 ms'ye gerilemesi ve 3 kat performans artışı analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
