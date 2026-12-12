@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sat, 12 Dec 2026 14:59:41 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:58:30 +0300</lastBuildDate>
+    <item>
+      <title>Windows Agresif Güç Planı&#x27;nda PCI Express Link State Power Management ayarını Off yaparak GPU veri yolu gecikmesini 4 ms düşürebilirsin.
+
+Yarın sabah 09:30&#x27;da Tandem OLED panellerin piksel ömrü ve tepe parlaklık limitlerini masaya yatıracağız.</title>
+      <description>Windows Agresif Güç Planı&#x27;nda PCI Express Link State Power Management ayarını Off yaparak GPU veri yolu gecikmesini 4 ms düşürebilirsin.
+
+Yarın sabah 09:30&#x27;da Tandem OLED panellerin piksel ömrü ve tepe parlaklık limitlerini masaya yatıracağız.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797109110</guid>
+      <pubDate>Sat, 12 Dec 2026 23:58:30 +0300</pubDate>
+    </item>
     <item>
       <title>HDR etiketi taşıyan monitör indirimlerinin %85&#x27;i saf aldatmaca.
 
@@ -202,12 +212,6 @@ Windows&#x27;un arka planda 60 saniyede bir BSSID taramasını keser, 120 ms pin
 Yarın 09:30&#x27;da: NAND spot fiyat çöküşünün Gen5 SSD&#x27;lere gerçek etkisini masaya yatırıyoruz.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796843038</guid>
       <pubDate>Wed, 09 Dec 2026 22:03:58 +0300</pubDate>
-    </item>
-    <item>
-      <title>GeForce 621.47 sürücüsü SSD yazma sorununu çözerken işlemciyi kilitledi. CPU darboğazı yaşayan sistemlerde %1 Low FPS değerlerinde %18&#x27;e varan çöküş ve 35 ms frametime sıçramaları ölçülüyor. Düşük çözünürlük veya rekabetçi oyun oynuyorsanız acilen 618.xx sürümüne dönün.</title>
-      <description>GeForce 621.47 sürücüsü SSD yazma sorununu çözerken işlemciyi kilitledi. CPU darboğazı yaşayan sistemlerde %1 Low FPS değerlerinde %18&#x27;e varan çöküş ve 35 ms frametime sıçramaları ölçülüyor. Düşük çözünürlük veya rekabetçi oyun oynuyorsanız acilen 618.xx sürümüne dönün.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796799757</guid>
-      <pubDate>Wed, 09 Dec 2026 10:02:37 +0300</pubDate>
     </item>
   </channel>
 </rss>

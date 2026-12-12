@@ -1,13 +1,35 @@
 {
-  "guncellenme_tsi": "2026-12-12T14:59:41+03:00",
-  "durum": "Aktif — Son yayın: 15:00 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-12T23:58:30+03:00",
+  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
   "aktif_faz": 1,
   "sabitlenmis_tweet_id": "2123930006766092611",
-  "bekleyen_acik_donguler": [],
+  "bekleyen_acik_donguler": [
+    {
+      "hedef_tarih": "2026-12-13",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "Windows PCIe Link State Power Management kapatarak GPU veri yolu gecikmesini dusurme mikro ipucu ve yarin 09:30 Tandem OLED piksel omru ve parlaklik limitleri analizi acik dongusu.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1797109110",
+      "tamamlandi": false
+    }
+  ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-12T23:58:30+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797109110"
+      ],
+      "ana_tweetler": [
+        "Windows Agresif Güç Planı'nda PCI Express Link State Power Management ayarını Off yaparak GPU veri yolu gecikmesini 4 ms düşürebilirsin.\n\nYarın sabah 09:30'da Tandem OLED panellerin piksel ömrü ve tepe parlaklık limitlerini masaya yatıracağız."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Windows PCIe Link State Power Management kapatarak GPU veri yolu gecikmesini dusurme mikro ipucu ve yarin 09:30 Tandem OLED piksel omru ve parlaklik limitleri analizi acik dongusu.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-12T14:59:41+03:00",
       "dilim": "15:00",
@@ -141,20 +163,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "DDR5-10400 CUDIMM belleklerde CKD çipi, CL46 gecikmesi ve bellek denetleyicisinin Gear 4 moduna geçişinin yarattığı nanosaniye gecikmesi analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-11T09:54:42+03:00",
-      "dilim": "09:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796972082"
-      ],
-      "ana_tweetler": [
-        "AMD, RDNA 5 mimarisinde Infinity Cache SRAM bloklarını tamamen çöpe atıyor.\n\nSebep: 32 Gbps GDDR7 ile 1.5 TB/s saf bant genişliği varken silikon alanını boşa harcamamak.\n\nFakat DRAM erişim gecikmesi 85 ns artacak; bu da %1 Low FPS tutarlılığında doğrudan risk."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "RDNA 5 mimarisinde Infinity Cache SRAM iptali, 32 Gbps GDDR7 saf bant genişliği, silikon alanı optimizasyonu ve 85 ns DRAM gecikmesinin %1 Low FPS üzerindeki teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
