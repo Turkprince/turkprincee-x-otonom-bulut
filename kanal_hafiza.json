@@ -1203,6 +1203,20 @@
       ],
       "konu_ozeti": "Masaüstü monitörlerde QD-OLED (0.03 ms GtG, sonsuz kontrast, HUD yanma riski) ile Mini-LED (1200+ nit, sıfır yanma, blooming etkisi) panel teknolojisi tercihi anketi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-12T14:59:41+03:00",
+      "dilim": "15:00",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797076781"
+      ],
+      "ana_tweetler": [
+        "HDR etiketi taşıyan monitör indirimlerinin %85'i saf aldatmaca.\n\n\"HDR 400\" sertifikalı panellerde yerel karartma (local dimming) yok; kenar aydınlatma 350 nit tepe parlaklığa sıkışır. 1000:1 kontrastla HDR açınca siyahlar griye döner.\n\nFALD veya OLED yoksa HDR açmayın."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Monitörlerde VESA DisplayHDR 400 etiketinin yerel karartma eksikliği, 350 nit tavanı ve 1000:1 statik kontrast nedeniyle sahte HDR deneyimi sunması indirim tuzağı analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
