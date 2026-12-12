@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-12T06:01:23+03:00",
-  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-12T09:43:50+03:00",
+  "durum": "Aktif — Son yayın: 09:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -8,6 +8,20 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-12T09:43:50+03:00",
+      "dilim": "09:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797057830"
+      ],
+      "ana_tweetler": [
+        "PC'de 4K HDR izlerken Dolby Vision Profile 7 FEL kısıtlaması nihayet aşıldı.\n\nNormalde 10-bit Profile 8'e düşen GPU video motoru, yeni açık kaynak çözümle 12-bit artık katmanı shader ALU'larında birleştirip 4000 nit dinamik ton eşlemeyi kayıpsız işleyebiliyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "PC ortamında Dolby Vision Profile 7 FEL çift katman kod çözümü, 12-bit renk derinliği, shader ALU ile artık katman birleştirme ve dinamik ton eşleme analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-12T06:01:23+03:00",
       "dilim": "08:15",
@@ -136,25 +150,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Windows Game DVR arka plan kaydının 1.5 GB VRAM rezerve etmesi ve 4 ms gecikme yaratması mikro ipucu; yarın 09:30 RDNA 5 mimarisinde Infinity Cache iptali analizi açık döngüsü.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-10T13:45:00+03:00",
-      "dilim": "13:00",
-      "aksiyon_tipi": "anket",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796899500"
-      ],
-      "ana_tweetler": [
-        "Fare tıklaması ile ekrandaki piksel tepkisi arasındaki sürede %74 azalma vadettiği duyurulan yeni Frame Warp mimarili NVIDIA Reflex 2 teknolojisi testlerde."
-      ],
-      "anket_secenekleri": [
-        "Devrim yaratır",
-        "Pazarlamabalonu",
-        "Fark edilmez",
-        "Test etmeden bilinmez"
-      ],
-      "konu_ozeti": "NVIDIA Reflex 2 ve Frame Warp teknolojisinin %74 gecikme azaltma iddiası ve oyuncuların beklentileri odaklı anket çalışması.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

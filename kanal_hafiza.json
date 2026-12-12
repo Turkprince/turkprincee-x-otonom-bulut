@@ -1156,6 +1156,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "12V-2x6 ve 12VHPWR güç bağlantılarında pin bazlı akım dengesizliği, bükülme kaynaklı 14A aşırı yük ve soket sıcaklığı riski analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-12T09:43:50+03:00",
+      "dilim": "09:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797057830"
+      ],
+      "ana_tweetler": [
+        "PC'de 4K HDR izlerken Dolby Vision Profile 7 FEL kısıtlaması nihayet aşıldı.\n\nNormalde 10-bit Profile 8'e düşen GPU video motoru, yeni açık kaynak çözümle 12-bit artık katmanı shader ALU'larında birleştirip 4000 nit dinamik ton eşlemeyi kayıpsız işleyebiliyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "PC ortamında Dolby Vision Profile 7 FEL çift katman kod çözümü, 12-bit renk derinliği, shader ALU ile artık katman birleştirme ve dinamik ton eşleme analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }

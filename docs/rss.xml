@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sat, 12 Dec 2026 06:01:23 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:43:50 +0300</lastBuildDate>
+    <item>
+      <title>PC&#x27;de 4K HDR izlerken Dolby Vision Profile 7 FEL kısıtlaması nihayet aşıldı.
+
+Normalde 10-bit Profile 8&#x27;e düşen GPU video motoru, yeni açık kaynak çözümle 12-bit artık katmanı shader ALU&#x27;larında birleştirip 4000 nit dinamik ton eşlemeyi kayıpsız işleyebiliyor.</title>
+      <description>PC&#x27;de 4K HDR izlerken Dolby Vision Profile 7 FEL kısıtlaması nihayet aşıldı.
+
+Normalde 10-bit Profile 8&#x27;e düşen GPU video motoru, yeni açık kaynak çözümle 12-bit artık katmanı shader ALU&#x27;larında birleştirip 4000 nit dinamik ton eşlemeyi kayıpsız işleyebiliyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797057830</guid>
+      <pubDate>Sat, 12 Dec 2026 09:43:50 +0300</pubDate>
+    </item>
     <item>
       <title>12V-2x6 konektörlerde 600W güç eşit dağılmaz. Kablodaki 1 mm&#x27;lik bükülme tek bir 12V pinine 14A yük bindirip soketi 95°C&#x27;ye fırlatabilir.
 
@@ -190,12 +200,6 @@ Yarın 09:30&#x27;da: Yeni GeForce 621.47 sürücüsünün CPU darboğazında yo
 Yarın 09:30&#x27;da: Yeni GeForce 621.47 sürücüsünün CPU darboğazında yol açtığı %18 frametime çöküşünün teknik anatomisini inceliyoruz.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796762297</guid>
       <pubDate>Tue, 08 Dec 2026 23:38:17 +0300</pubDate>
-    </item>
-    <item>
-      <title>1/ Donanım dünyasında yeni nesil anakartlar ve işlemciler duyurulurken, soğutucu ve soket uyumluluğu ezberleri bozuyor. Intel Core Ultra 9 4950K ve Z990 platformu masada.</title>
-      <description>1/ Donanım dünyasında yeni nesil anakartlar ve işlemciler duyurulurken, soğutucu ve soket uyumluluğu ezberleri bozuyor. Intel Core Ultra 9 4950K ve Z990 platformu masada.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796748797</guid>
-      <pubDate>Tue, 08 Dec 2026 19:53:17 +0300</pubDate>
     </item>
   </channel>
 </rss>
