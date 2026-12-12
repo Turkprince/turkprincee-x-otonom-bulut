@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-12T23:58:30+03:00",
-  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-13T01:45:47+03:00",
+  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -16,6 +16,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-13T01:45:47+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797115547"
+      ],
+      "ana_tweetler": [
+        "Nova Lake Q970 platform haritası sızdı.\n\nİkinci Gen5 M.2 yuvası CPU yerine DMI 4.0 x8 veri yoluna bağlı. Yoğun I/O yükünde 15.75 GB/s bant genişliği sınırı kontrolcü gecikmesi yaratacak.\n\nZ serisi harici anakartlarda çift Gen5 SSD vaadi pratikte saf pazarlamadan ibaret."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Intel Nova Lake Q970 platform şeması sızıntısı; DMI 4.0 x8 veri yolu darboğazı, 15.75 GB/s hat sınırı ve B/Q serisi anakartlarda Gen5 M.2 kontrolcü gecikmesi analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-12T23:58:30+03:00",
       "dilim": "23:15",
@@ -149,20 +163,6 @@
         "Sadece basit testler"
       ],
       "konu_ozeti": "Unreal Engine 5.9 sürümünün tarayıcıda kurulumsuz çalışma ve yapay zeka ajanları entegrasyonu özellikleri ile frametime performans dalgalanmaları karşılaştırmalı anket analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-11T11:55:45+03:00",
-      "dilim": "11:20",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796979345"
-      ],
-      "ana_tweetler": [
-        "DDR5-10400 MT/s duyuruldu ancak oyunlarda sıçrama yaratmayacak.\n\nCKD çipi saat jitter'ını engellese de CL46 gecikmesi 8.8 ns seviyesinde kalıyor. Bellek kontrolcüsü Gear 4 moduna düştüğü an artan nanosaniye gecikmesi, saf frekans avantajını ve %1 Low FPS'i eritiyor."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "DDR5-10400 CUDIMM belleklerde CKD çipi, CL46 gecikmesi ve bellek denetleyicisinin Gear 4 moduna geçişinin yarattığı nanosaniye gecikmesi analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
