@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sat, 12 Dec 2026 09:43:50 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:53:17 +0300</lastBuildDate>
+    <item>
+      <title>Monitör kutusundaki &#x27;0.5 ms GtG&#x27; vaadi saf bir laboratuvar illüzyonudur.
+
+Maksimum overdrive açıldığında piksel geçişi hızlansa da %45&#x27;e varan overshoot (ters gölgelenme) oluşur.
+
+Piksel hedef rengi ıskalayıp parlak hale döner. Temiz panelde gerçek sınır 3.8-4.2 ms&#x27;dir.</title>
+      <description>Monitör kutusundaki &#x27;0.5 ms GtG&#x27; vaadi saf bir laboratuvar illüzyonudur.
+
+Maksimum overdrive açıldığında piksel geçişi hızlansa da %45&#x27;e varan overshoot (ters gölgelenme) oluşur.
+
+Piksel hedef rengi ıskalayıp parlak hale döner. Temiz panelde gerçek sınır 3.8-4.2 ms&#x27;dir.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797061997</guid>
+      <pubDate>Sat, 12 Dec 2026 10:53:17 +0300</pubDate>
+    </item>
     <item>
       <title>PC&#x27;de 4K HDR izlerken Dolby Vision Profile 7 FEL kısıtlaması nihayet aşıldı.
 
@@ -190,16 +204,6 @@ Geleneksel tensör yükünü %40 azaltan bu yöntem, frametime süresini 8.3 ms 
 Geleneksel tensör yükünü %40 azaltan bu yöntem, frametime süresini 8.3 ms bandına sabitleyerek konsollardaki GPU darboğazını kırabilir.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796766912</guid>
       <pubDate>Wed, 09 Dec 2026 00:55:12 +0300</pubDate>
-    </item>
-    <item>
-      <title>Çekirdek Yalıtımı altındaki Bellek Bütünlüğü&#x27;nü kapatmak, sanallaştırma yükünü kesip %1 Low FPS&#x27;i %9 toparlar.
-
-Yarın 09:30&#x27;da: Yeni GeForce 621.47 sürücüsünün CPU darboğazında yol açtığı %18 frametime çöküşünün teknik anatomisini inceliyoruz.</title>
-      <description>Çekirdek Yalıtımı altındaki Bellek Bütünlüğü&#x27;nü kapatmak, sanallaştırma yükünü kesip %1 Low FPS&#x27;i %9 toparlar.
-
-Yarın 09:30&#x27;da: Yeni GeForce 621.47 sürücüsünün CPU darboğazında yol açtığı %18 frametime çöküşünün teknik anatomisini inceliyoruz.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796762297</guid>
-      <pubDate>Tue, 08 Dec 2026 23:38:17 +0300</pubDate>
     </item>
   </channel>
 </rss>

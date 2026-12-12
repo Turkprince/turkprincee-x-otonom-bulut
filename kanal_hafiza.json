@@ -1170,6 +1170,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "PC ortamında Dolby Vision Profile 7 FEL çift katman kod çözümü, 12-bit renk derinliği, shader ALU ile artık katman birleştirme ve dinamik ton eşleme analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-12T10:53:17+03:00",
+      "dilim": "11:20",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797061997"
+      ],
+      "ana_tweetler": [
+        "Monitör kutusundaki '0.5 ms GtG' vaadi saf bir laboratuvar illüzyonudur.\n\nMaksimum overdrive açıldığında piksel geçişi hızlansa da %45'e varan overshoot (ters gölgelenme) oluşur.\n\nPiksel hedef rengi ıskalayıp parlak hale döner. Temiz panelde gerçek sınır 3.8-4.2 ms'dir."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Monitörlerde 0.5 ms GtG pazarlaması, agresif overdrive modunun yol açtığı %45 overshoot (inverse ghosting) ve gerçek kullanılabilir 3.8-4.2 ms panel gecikmesi analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
