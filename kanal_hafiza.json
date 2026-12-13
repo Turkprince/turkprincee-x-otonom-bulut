@@ -1206,6 +1206,23 @@
       "anket_secenekleri": [],
       "konu_ozeti": "Ağ gecikmesinde bant genişliği yanılgısı, router FIFO kuyruk şişmesi (Bufferbloat) ve SQM (CAKE/FQ-CoDel) ile ping dalgalanmasını önleme teknik analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-13T12:50:20+03:00",
+      "dilim": "13:00",
+      "aksiyon_tipi": "anket",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797155420"
+      ],
+      "ana_tweetler": [
+        "Rekabetçi FPS için hangisi?\n\n500Hz Fast-IPS: 2.0 ms kare penceresi, maksimum tarama hızı ama 1.5 ms GtG sınırında overshoot riski.\n\n240Hz OLED: 4.16 ms kare penceresi ama 0.03 ms anlık piksel yanıtı, sıfır hareket bulanıklığı ve kusursuz netlik."
+      ],
+      "anket_secenekleri": [
+        "500Hz Fast-IPS (Tarama)",
+        "240Hz OLED (0.03ms GtG)"
+      ],
+      "konu_ozeti": "500Hz Fast-IPS (2.0 ms yenileme penceresi, GtG sınırı) ile 240Hz OLED (0.03 ms piksel tepkisi, hareket netliği) rekabetçi monitör tercihi anketi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
