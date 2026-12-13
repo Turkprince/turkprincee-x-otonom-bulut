@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sun, 13 Dec 2026 01:45:47 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:22:15 +0300</lastBuildDate>
+    <item>
+      <title>Monitörlerde HDMI 2.1 etiketi büyük bir F/P tuzağıdır.
+
+HDMI Forum kuralı gereği HDMI 2.0 portlar da 2.1 adıyla satılabiliyor.
+
+Kutuda FRL (48 Gbps) yazmıyorsa TMDS ile 18 Gbps&#x27;e kilitlenirsiniz. 4K 120Hz yerine 4K 60Hz ve 4:2:0 renk sıkıştırmasına mahkum kalırsınız.</title>
+      <description>Monitörlerde HDMI 2.1 etiketi büyük bir F/P tuzağıdır.
+
+HDMI Forum kuralı gereği HDMI 2.0 portlar da 2.1 adıyla satılabiliyor.
+
+Kutuda FRL (48 Gbps) yazmıyorsa TMDS ile 18 Gbps&#x27;e kilitlenirsiniz. 4K 120Hz yerine 4K 60Hz ve 4:2:0 renk sıkıştırmasına mahkum kalırsınız.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797135735</guid>
+      <pubDate>Sun, 13 Dec 2026 07:22:15 +0300</pubDate>
+    </item>
     <item>
       <title>Nova Lake Q970 platform haritası sızdı.
 
@@ -202,16 +216,6 @@ VRM termal kısması (throttling) işlemci frekansını 800 MHz&#x27;e çakıp f
 VRM termal kısması (throttling) işlemci frekansını 800 MHz&#x27;e çakıp frametime süresini 80 ms&#x27;ye fırlatır.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796871391</guid>
       <pubDate>Thu, 10 Dec 2026 05:56:31 +0300</pubDate>
-    </item>
-    <item>
-      <title>DirectX 12 Shader Model 6.10 ile gelen LinAlg API testleri sızdı.
-
-NVIDIA Tensor, AMD WMMA ve Intel XMX donanımlarını doğrudan eşleyen yeni yapı, AI çıkarım hızını 9.6 kat artırıyor. Shader ALU yükü hafiflerken frametime gecikmesi doğrudan donanım seviyesinde düşüyor.</title>
-      <description>DirectX 12 Shader Model 6.10 ile gelen LinAlg API testleri sızdı.
-
-NVIDIA Tensor, AMD WMMA ve Intel XMX donanımlarını doğrudan eşleyen yeni yapı, AI çıkarım hızını 9.6 kat artırıyor. Shader ALU yükü hafiflerken frametime gecikmesi doğrudan donanım seviyesinde düşüyor.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796852667</guid>
-      <pubDate>Thu, 10 Dec 2026 00:44:27 +0300</pubDate>
     </item>
   </channel>
 </rss>
