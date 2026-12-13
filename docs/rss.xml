@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sun, 13 Dec 2026 12:50:20 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 23:07:19 +0300</lastBuildDate>
+    <item>
+      <title>Pencereli oyunda anlık takılmanın gizli sebebi Windows MPO.
+
+Regedit&#x27;te Dwm altına &#x27;OverlayTestMode&#x27;=5 ekleyin; 16 ms frametime sıçramaları son bulur.
+
+Yarın 09:30&#x27;da spot çip düşerken perakende DDR5 fiyatlarının neden fırladığını inceliyoruz.</title>
+      <description>Pencereli oyunda anlık takılmanın gizli sebebi Windows MPO.
+
+Regedit&#x27;te Dwm altına &#x27;OverlayTestMode&#x27;=5 ekleyin; 16 ms frametime sıçramaları son bulur.
+
+Yarın 09:30&#x27;da spot çip düşerken perakende DDR5 fiyatlarının neden fırladığını inceliyoruz.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797192439</guid>
+      <pubDate>Sun, 13 Dec 2026 23:07:19 +0300</pubDate>
+    </item>
     <item>
       <title>Rekabetçi FPS için hangisi?
 
@@ -218,12 +232,6 @@ Ayarlar &gt; Oyun &gt; Yakalamalar sekmesinden arka plan kaydını kapatın.
 Yarın 09:30&#x27;da: AMD RDNA 5 mimarisinde Infinity Cache neden çöpe atılıyor?</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796936737</guid>
       <pubDate>Fri, 11 Dec 2026 00:05:37 +0300</pubDate>
-    </item>
-    <item>
-      <title>Fare tıklaması ile ekrandaki piksel tepkisi arasındaki sürede %74 azalma vadettiği duyurulan yeni Frame Warp mimarili NVIDIA Reflex 2 teknolojisi testlerde.</title>
-      <description>Fare tıklaması ile ekrandaki piksel tepkisi arasındaki sürede %74 azalma vadettiği duyurulan yeni Frame Warp mimarili NVIDIA Reflex 2 teknolojisi testlerde.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796899500</guid>
-      <pubDate>Thu, 10 Dec 2026 13:45:00 +0300</pubDate>
     </item>
   </channel>
 </rss>
