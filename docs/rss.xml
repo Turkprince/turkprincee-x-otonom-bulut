@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sun, 13 Dec 2026 07:22:15 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:07:10 +0300</lastBuildDate>
+    <item>
+      <title>Tandem OLED paneller iki kat yüksek parlaklık değil, aynı 1000 nit tepe değerini yarı akım yoğunluğuyla üretir.
+
+Piksel başına düşen termal yük %40 azalınca ABL agresifliği kırılır ve hızla aşınan mavi emisyon katmanının yanma ömrü 4 kata kadar uzar.</title>
+      <description>Tandem OLED paneller iki kat yüksek parlaklık değil, aynı 1000 nit tepe değerini yarı akım yoğunluğuyla üretir.
+
+Piksel başına düşen termal yük %40 azalınca ABL agresifliği kırılır ve hızla aşınan mavi emisyon katmanının yanma ömrü 4 kata kadar uzar.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797142030</guid>
+      <pubDate>Sun, 13 Dec 2026 09:07:10 +0300</pubDate>
+    </item>
     <item>
       <title>Monitörlerde HDMI 2.1 etiketi büyük bir F/P tuzağıdır.
 
@@ -206,16 +216,6 @@ NAND spot fiyatı değil asıl fren: Phison E26 kontrolcülerin 11W güç tüket
 NAND spot fiyatı değil asıl fren: Phison E26 kontrolcülerin 11W güç tüketip 80°C&#x27;de termal throttling yemesi. Aktif minik fan olmadan hız doğrudan PCIe 4.0 seviyesine çakılıyor.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796886994</guid>
       <pubDate>Thu, 10 Dec 2026 10:16:34 +0300</pubDate>
-    </item>
-    <item>
-      <title>F/P sistem toplarken anakarttan kısıp bütçeyi GPU&#x27;ya yatırmak cazip gelebilir. Ancak 4+2 fazlı soğutucusuz VRM, 120W üzeri CPU yükünde 105°C&#x27;yi aşar.
-
-VRM termal kısması (throttling) işlemci frekansını 800 MHz&#x27;e çakıp frametime süresini 80 ms&#x27;ye fırlatır.</title>
-      <description>F/P sistem toplarken anakarttan kısıp bütçeyi GPU&#x27;ya yatırmak cazip gelebilir. Ancak 4+2 fazlı soğutucusuz VRM, 120W üzeri CPU yükünde 105°C&#x27;yi aşar.
-
-VRM termal kısması (throttling) işlemci frekansını 800 MHz&#x27;e çakıp frametime süresini 80 ms&#x27;ye fırlatır.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796871391</guid>
-      <pubDate>Thu, 10 Dec 2026 05:56:31 +0300</pubDate>
     </item>
   </channel>
 </rss>

@@ -127,7 +127,7 @@
       "hedef_dilim": "09:30",
       "soz_verilen_konu": "Windows PCIe Link State Power Management kapatarak GPU veri yolu gecikmesini dusurme mikro ipucu ve yarin 09:30 Tandem OLED piksel omru ve parlaklik limitleri analizi acik dongusu.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1797109110",
-      "tamamlandi": false
+      "tamamlandi": true
     }
   ],
   "son_14_gun_konu_hafizasi": [
@@ -1177,6 +1177,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "HDMI 2.1 etiketli monitörlerde FRL (48 Gbps) yerine TMDS (18 Gbps) bant genişliği tuzağı, 4K 120Hz yerine 4K 60Hz 4:2:0 renk sıkışması F/P analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-13T09:07:10+03:00",
+      "dilim": "09:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797142030"
+      ],
+      "ana_tweetler": [
+        "Tandem OLED paneller iki kat yüksek parlaklık değil, aynı 1000 nit tepe değerini yarı akım yoğunluğuyla üretir.\n\nPiksel başına düşen termal yük %40 azalınca ABL agresifliği kırılır ve hızla aşınan mavi emisyon katmanının yanma ömrü 4 kata kadar uzar."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Tandem OLED panellerde çift katmanlı yapı, akım yoğunluğu, ABL davranışı, termal stres ve mavi emisyon alt piksel ömrü teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
