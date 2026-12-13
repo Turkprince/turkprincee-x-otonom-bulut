@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-13T23:07:19+03:00",
-  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-14T01:15:49+03:00",
+  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -16,6 +16,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-14T01:15:49+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797200149"
+      ],
+      "ana_tweetler": [
+        "Intel Battlemage mimarisi MXM formuna indi.\n\nGUNNIR, Arc Pro B70'i modüler MXM 3.1 kartına taşıdı. 14 Xe2 çekirdeği ve 160W masaüstü profilinin 80W TGP sınırına çekilmesi, termal kısma olmadan kompakt iş istasyonlarında nasıl çalışacak göreceğiz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "GUNNIR Arc Pro B70 Battlemage MXM 3.1 modülü sızıntısı; 14 Xe2 çekirdeği, 160W masaüstünden 80W TGP kısıtlaması, termal yoğunluk ve PCIe 4.0 x8 veri yolu teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-13T23:07:19+03:00",
       "dilim": "23:15",
@@ -148,20 +162,6 @@
         "Kararsızım / Sonuçlar"
       ],
       "konu_ozeti": "Masaüstü monitörlerde QD-OLED (0.03 ms GtG, sonsuz kontrast, HUD yanma riski) ile Mini-LED (1200+ nit, sıfır yanma, blooming etkisi) panel teknolojisi tercihi anketi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-12T10:53:17+03:00",
-      "dilim": "11:20",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797061997"
-      ],
-      "ana_tweetler": [
-        "Monitör kutusundaki '0.5 ms GtG' vaadi saf bir laboratuvar illüzyonudur.\n\nMaksimum overdrive açıldığında piksel geçişi hızlansa da %45'e varan overshoot (ters gölgelenme) oluşur.\n\nPiksel hedef rengi ıskalayıp parlak hale döner. Temiz panelde gerçek sınır 3.8-4.2 ms'dir."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Monitörlerde 0.5 ms GtG pazarlaması, agresif overdrive modunun yol açtığı %45 overshoot (inverse ghosting) ve gerçek kullanılabilir 3.8-4.2 ms panel gecikmesi analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
