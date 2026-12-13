@@ -1192,6 +1192,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "Tandem OLED panellerde çift katmanlı yapı, akım yoğunluğu, ABL davranışı, termal stres ve mavi emisyon alt piksel ömrü teknik analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-13T11:47:26+03:00",
+      "dilim": "11:20",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797151646"
+      ],
+      "ana_tweetler": [
+        "1 Gbps fiber alsanız bile oyunda ani ping sıçramasının sebebi hız değil, Bufferbloat.\n\nAğ yüke bindiğinde router'ın ilkel FIFO kuyruğu şişer; gecikme 4 ms'den 180 ms'ye fırlar.\n\nÇözüm paket büyütmek değil, SQM (CAKE/FQ-CoDel) açarak kuyruk gecikmesini sıfırlamaktır."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Ağ gecikmesinde bant genişliği yanılgısı, router FIFO kuyruk şişmesi (Bufferbloat) ve SQM (CAKE/FQ-CoDel) ile ping dalgalanmasını önleme teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }

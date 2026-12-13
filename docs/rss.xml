@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sun, 13 Dec 2026 09:07:10 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 11:47:26 +0300</lastBuildDate>
+    <item>
+      <title>1 Gbps fiber alsanız bile oyunda ani ping sıçramasının sebebi hız değil, Bufferbloat.
+
+Ağ yüke bindiğinde router&#x27;ın ilkel FIFO kuyruğu şişer; gecikme 4 ms&#x27;den 180 ms&#x27;ye fırlar.
+
+Çözüm paket büyütmek değil, SQM (CAKE/FQ-CoDel) açarak kuyruk gecikmesini sıfırlamaktır.</title>
+      <description>1 Gbps fiber alsanız bile oyunda ani ping sıçramasının sebebi hız değil, Bufferbloat.
+
+Ağ yüke bindiğinde router&#x27;ın ilkel FIFO kuyruğu şişer; gecikme 4 ms&#x27;den 180 ms&#x27;ye fırlar.
+
+Çözüm paket büyütmek değil, SQM (CAKE/FQ-CoDel) açarak kuyruk gecikmesini sıfırlamaktır.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797151646</guid>
+      <pubDate>Sun, 13 Dec 2026 11:47:26 +0300</pubDate>
+    </item>
     <item>
       <title>Tandem OLED paneller iki kat yüksek parlaklık değil, aynı 1000 nit tepe değerini yarı akım yoğunluğuyla üretir.
 
@@ -206,16 +220,6 @@ Yarın 09:30&#x27;da: AMD RDNA 5 mimarisinde Infinity Cache neden çöpe atılı
 700 ns altı tRFC gecikmesi hedeflemeden yapılan hız aşırtmalar, %1 Low FPS değerlerinde %14&#x27;e varan frametime dalgalanmaları yaratır.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796893187</guid>
       <pubDate>Thu, 10 Dec 2026 11:59:47 +0300</pubDate>
-    </item>
-    <item>
-      <title>Gen5 SSD&#x27;ler 14.000 MB/s hız vaat ediyor ama perakende satışları %19 çakıldı.
-
-NAND spot fiyatı değil asıl fren: Phison E26 kontrolcülerin 11W güç tüketip 80°C&#x27;de termal throttling yemesi. Aktif minik fan olmadan hız doğrudan PCIe 4.0 seviyesine çakılıyor.</title>
-      <description>Gen5 SSD&#x27;ler 14.000 MB/s hız vaat ediyor ama perakende satışları %19 çakıldı.
-
-NAND spot fiyatı değil asıl fren: Phison E26 kontrolcülerin 11W güç tüketip 80°C&#x27;de termal throttling yemesi. Aktif minik fan olmadan hız doğrudan PCIe 4.0 seviyesine çakılıyor.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796886994</guid>
-      <pubDate>Thu, 10 Dec 2026 10:16:34 +0300</pubDate>
     </item>
   </channel>
 </rss>
