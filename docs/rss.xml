@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Mon, 14 Dec 2026 01:15:49 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:44:14 +0300</lastBuildDate>
+    <item>
+      <title>Curved VA panellerde 240Hz veya 300Hz etiketine aldanmayın.
+
+Koyu ton geçişlerinde piksel tepki süresi 30-35 ms seviyesine çıkar. 240Hz yenileme penceresi 4.1 ms iken bu gecikme yoğun black smearing yaratır.
+
+Giriş-orta segmentte IPS panel hızından şaşmayın.</title>
+      <description>Curved VA panellerde 240Hz veya 300Hz etiketine aldanmayın.
+
+Koyu ton geçişlerinde piksel tepki süresi 30-35 ms seviyesine çıkar. 240Hz yenileme penceresi 4.1 ms iken bu gecikme yoğun black smearing yaratır.
+
+Giriş-orta segmentte IPS panel hızından şaşmayın.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797219854</guid>
+      <pubDate>Mon, 14 Dec 2026 06:44:14 +0300</pubDate>
+    </item>
     <item>
       <title>Intel Battlemage mimarisi MXM formuna indi.
 
@@ -218,16 +232,6 @@ VRAM sınırına gelindiğinde veri yolu tıkanır; ortalama FPS yüksek kalsa d
 VRAM sınırına gelindiğinde veri yolu tıkanır; ortalama FPS yüksek kalsa da frametime 35 ms&#x27;ye fırlar ve %1 Low FPS %40 çöker. Anakart PCIe neslini göz ardı etmeyin.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796958604</guid>
       <pubDate>Fri, 11 Dec 2026 06:10:04 +0300</pubDate>
-    </item>
-    <item>
-      <title>Valve&#x27;ın Source 2 motoru modern GPU&#x27;ların draw call gücünü kilitliyor.
-
-Facepunch, s&amp;box projesinde Source 2&#x27;yi terk edip Boreal mimarisine geçti. Draw call yükü %75 azalırken frametime 16.2 ms&#x27;den 4.8 ms&#x27;ye geriledi, render performansı tam 3 katına çıktı.</title>
-      <description>Valve&#x27;ın Source 2 motoru modern GPU&#x27;ların draw call gücünü kilitliyor.
-
-Facepunch, s&amp;box projesinde Source 2&#x27;yi terk edip Boreal mimarisine geçti. Draw call yükü %75 azalırken frametime 16.2 ms&#x27;den 4.8 ms&#x27;ye geriledi, render performansı tam 3 katına çıktı.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796945596</guid>
-      <pubDate>Fri, 11 Dec 2026 02:33:16 +0300</pubDate>
     </item>
   </channel>
 </rss>
