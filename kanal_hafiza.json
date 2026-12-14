@@ -134,7 +134,7 @@
       "hedef_dilim": "09:30",
       "soz_verilen_konu": "Windows Multi-Plane Overlay (MPO) devre dışı bırakma ile pencereli modda 16 ms frametime takılmalarını giderme mikro ipucu; yarın 09:30 DDR5 spot çip fiyatı düşüşüne rağmen perakende zam krizinin analizi açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1797192439",
-      "tamamlandi": false
+      "tamamlandi": true
     }
   ],
   "son_14_gun_konu_hafizasi": [
@@ -1224,6 +1224,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Curved VA monitörlerde 240Hz-300Hz etiketine rağmen koyu tonlarda 30-35 ms piksel gecikmesi, black smearing etkisi ve IPS panel hız avantajı F/P analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-14T10:16:01+03:00",
+      "dilim": "09:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797232561"
+      ],
+      "ana_tweetler": [
+        "DRAMeXchange verisine göre 16 Gb DDR5 spot çip fiyatı %10 düştü ama perakende 64 GB kitler 120$ zamlandı.\n\nÇip ucuzlarken kitlerin pahalanma sebebi: Fabrikaların silikon kapasitesini HBM3E hatlarına kaydırması ve modül üreticilerinin yapay stok marjı tutması."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "16 Gb DDR5 spot çip fiyatlarındaki %10 düşüşe rağmen perakende RAM kit fiyatlarının artışı, HBM3E üretim hatlarının silikon payı ve modül marjı teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

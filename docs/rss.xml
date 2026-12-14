@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Mon, 14 Dec 2026 06:44:14 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:16:01 +0300</lastBuildDate>
+    <item>
+      <title>DRAMeXchange verisine göre 16 Gb DDR5 spot çip fiyatı %10 düştü ama perakende 64 GB kitler 120$ zamlandı.
+
+Çip ucuzlarken kitlerin pahalanma sebebi: Fabrikaların silikon kapasitesini HBM3E hatlarına kaydırması ve modül üreticilerinin yapay stok marjı tutması.</title>
+      <description>DRAMeXchange verisine göre 16 Gb DDR5 spot çip fiyatı %10 düştü ama perakende 64 GB kitler 120$ zamlandı.
+
+Çip ucuzlarken kitlerin pahalanma sebebi: Fabrikaların silikon kapasitesini HBM3E hatlarına kaydırması ve modül üreticilerinin yapay stok marjı tutması.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797232561</guid>
+      <pubDate>Mon, 14 Dec 2026 10:16:01 +0300</pubDate>
+    </item>
     <item>
       <title>Curved VA panellerde 240Hz veya 300Hz etiketine aldanmayın.
 
@@ -222,16 +232,6 @@ Sebep: 32 Gbps GDDR7 ile 1.5 TB/s saf bant genişliği varken silikon alanını 
 Fakat DRAM erişim gecikmesi 85 ns artacak; bu da %1 Low FPS tutarlılığında doğrudan risk.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796972082</guid>
       <pubDate>Fri, 11 Dec 2026 09:54:42 +0300</pubDate>
-    </item>
-    <item>
-      <title>PCIe 4.0 x8 ekran kartını PCIe 3.0 anakarta takmak bant genişliğini 8 GB/s sınırına hapseder.
-
-VRAM sınırına gelindiğinde veri yolu tıkanır; ortalama FPS yüksek kalsa da frametime 35 ms&#x27;ye fırlar ve %1 Low FPS %40 çöker. Anakart PCIe neslini göz ardı etmeyin.</title>
-      <description>PCIe 4.0 x8 ekran kartını PCIe 3.0 anakarta takmak bant genişliğini 8 GB/s sınırına hapseder.
-
-VRAM sınırına gelindiğinde veri yolu tıkanır; ortalama FPS yüksek kalsa da frametime 35 ms&#x27;ye fırlar ve %1 Low FPS %40 çöker. Anakart PCIe neslini göz ardı etmeyin.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796958604</guid>
-      <pubDate>Fri, 11 Dec 2026 06:10:04 +0300</pubDate>
     </item>
   </channel>
 </rss>
