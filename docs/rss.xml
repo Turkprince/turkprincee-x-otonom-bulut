@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Mon, 14 Dec 2026 12:04:07 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:14:01 +0300</lastBuildDate>
+    <item>
+      <title>Colorful X870E ile DDR5-10600 desteği gelse de AM5 mimarisinde asıl sınır bellek denetleyicisi.
+
+6000 MHz CL30 ile 1:1 UCLK (62 ns) mi, yoksa 8000+ MHz ile 1:2 modda 120 GB/s bant genişliği ama 74 ns gecikme mi?
+
+Oyunlarda kararlı %1 Low FPS için tercihiniz hangisi?</title>
+      <description>Colorful X870E ile DDR5-10600 desteği gelse de AM5 mimarisinde asıl sınır bellek denetleyicisi.
+
+6000 MHz CL30 ile 1:1 UCLK (62 ns) mi, yoksa 8000+ MHz ile 1:2 modda 120 GB/s bant genişliği ama 74 ns gecikme mi?
+
+Oyunlarda kararlı %1 Low FPS için tercihiniz hangisi?</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797243241</guid>
+      <pubDate>Mon, 14 Dec 2026 13:14:01 +0300</pubDate>
+    </item>
     <item>
       <title>OLED monitörlerdeki metin bulanıklığı panelden değil, alt piksel dizilimindendir.
 
@@ -222,16 +236,6 @@ Chromium V8 motorunun yarattığı rastgele Garbage Collection döngüleri, CPU 
       <description>Unreal Engine 5.9 tarayıcı içi kurulumsuz projeler ve yapay zeka ajanları entegrasyonu getirdi. 60 FPS hedefleyen ağır sahnelerde tarayıcı tabanlı derleme yükü ve frametime dalgalanmaları sence masaüstü performansı yakalayabilir mi?</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1796984872</guid>
       <pubDate>Fri, 11 Dec 2026 13:27:52 +0300</pubDate>
-    </item>
-    <item>
-      <title>DDR5-10400 MT/s duyuruldu ancak oyunlarda sıçrama yaratmayacak.
-
-CKD çipi saat jitter&#x27;ını engellese de CL46 gecikmesi 8.8 ns seviyesinde kalıyor. Bellek kontrolcüsü Gear 4 moduna düştüğü an artan nanosaniye gecikmesi, saf frekans avantajını ve %1 Low FPS&#x27;i eritiyor.</title>
-      <description>DDR5-10400 MT/s duyuruldu ancak oyunlarda sıçrama yaratmayacak.
-
-CKD çipi saat jitter&#x27;ını engellese de CL46 gecikmesi 8.8 ns seviyesinde kalıyor. Bellek kontrolcüsü Gear 4 moduna düştüğü an artan nanosaniye gecikmesi, saf frekans avantajını ve %1 Low FPS&#x27;i eritiyor.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1796979345</guid>
-      <pubDate>Fri, 11 Dec 2026 11:55:45 +0300</pubDate>
     </item>
   </channel>
 </rss>

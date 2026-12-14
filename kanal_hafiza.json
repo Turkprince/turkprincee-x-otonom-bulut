@@ -1253,6 +1253,23 @@
       "anket_secenekleri": [],
       "konu_ozeti": "OLED panellerde alt piksel dizilimi (QD-OLED üçgen ve WOLED) ile Windows ClearType uyumsuzluğunun harf kenarlarında renk saçılması (fringing) ve metin bulanıklığı yaratması analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-14T13:14:01+03:00",
+      "dilim": "13:00",
+      "aksiyon_tipi": "anket",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797243241"
+      ],
+      "ana_tweetler": [
+        "Colorful X870E ile DDR5-10600 desteği gelse de AM5 mimarisinde asıl sınır bellek denetleyicisi.\n\n6000 MHz CL30 ile 1:1 UCLK (62 ns) mi, yoksa 8000+ MHz ile 1:2 modda 120 GB/s bant genişliği ama 74 ns gecikme mi?\n\nOyunlarda kararlı %1 Low FPS için tercihiniz hangisi?"
+      ],
+      "anket_secenekleri": [
+        "6000 CL30 1:1 (62 ns)",
+        "8000+ CL38 1:2 (74 ns)"
+      ],
+      "konu_ozeti": "AM5 bellek kontrolcüsü 1:1 UCLK 6000 CL30 düşük nanosaniye gecikmesi ile 1:2 mod 8000+ MHz yüksek bant genişliğinin %1 Low FPS performansına etkisi anketi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
