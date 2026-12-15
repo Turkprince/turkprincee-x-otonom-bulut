@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Tue, 15 Dec 2026 13:05:03 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:16:01 +0300</lastBuildDate>
+    <item>
+      <title>&quot;250 GB SSD alanı&quot; diye satılan oyun depolama zorunluluğu, %1 Low FPS ve frametime optimizasyonunu kurtarmaz.
+
+Saniyede 7000 MB/s okuma diyen pazarlama etiketlerine kanmayın; 4K doku sıkıştırma algoritmaları ve zayıf rastgele okuma IOPS değerleri asıl takılma sebebidir.</title>
+      <description>&quot;250 GB SSD alanı&quot; diye satılan oyun depolama zorunluluğu, %1 Low FPS ve frametime optimizasyonunu kurtarmaz.
+
+Saniyede 7000 MB/s okuma diyen pazarlama etiketlerine kanmayın; 4K doku sıkıştırma algoritmaları ve zayıf rastgele okuma IOPS değerleri asıl takılma sebebidir.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797336961</guid>
+      <pubDate>Tue, 15 Dec 2026 15:16:01 +0300</pubDate>
+    </item>
     <item>
       <title>220W tepe yükündeki modern bir CPU için sistem kuruyorsunuz.
 
@@ -242,16 +252,6 @@ Maksimum overdrive açıldığında piksel geçişi hızlansa da %45&#x27;e vara
 Piksel hedef rengi ıskalayıp parlak hale döner. Temiz panelde gerçek sınır 3.8-4.2 ms&#x27;dir.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797061997</guid>
       <pubDate>Sat, 12 Dec 2026 10:53:17 +0300</pubDate>
-    </item>
-    <item>
-      <title>PC&#x27;de 4K HDR izlerken Dolby Vision Profile 7 FEL kısıtlaması nihayet aşıldı.
-
-Normalde 10-bit Profile 8&#x27;e düşen GPU video motoru, yeni açık kaynak çözümle 12-bit artık katmanı shader ALU&#x27;larında birleştirip 4000 nit dinamik ton eşlemeyi kayıpsız işleyebiliyor.</title>
-      <description>PC&#x27;de 4K HDR izlerken Dolby Vision Profile 7 FEL kısıtlaması nihayet aşıldı.
-
-Normalde 10-bit Profile 8&#x27;e düşen GPU video motoru, yeni açık kaynak çözümle 12-bit artık katmanı shader ALU&#x27;larında birleştirip 4000 nit dinamik ton eşlemeyi kayıpsız işleyebiliyor.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797057830</guid>
-      <pubDate>Sat, 12 Dec 2026 09:43:50 +0300</pubDate>
     </item>
   </channel>
 </rss>
