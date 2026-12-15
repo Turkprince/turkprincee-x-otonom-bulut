@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-15T05:43:02+03:00",
-  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-15T10:24:22+03:00",
+  "durum": "Aktif — Son yayın: 09:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -8,6 +8,20 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-15T10:24:22+03:00",
+      "dilim": "09:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797319462"
+      ],
+      "ana_tweetler": [
+        "Intel Nova Lake ile yerel DDR5-8000 desteği geliyor ama 32 GB kitler 710 dolardan başlıyor.\n\nİşlemciden pahalı RAM dönemi: IMC Gear 2 modunda 128 GB/s teorik bant genişliği vadetse de oyunlarda %1 Low FPS farkı %4'ü aşmayacak donanıma bu parayı vermek mantık dışı."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Intel Nova Lake mimarisinde yerel DDR5-8000 bellek desteği, 710 dolarlık 32 GB kit maliyeti, Gear 2 IMC ve %1 Low FPS kazanımının dengesizliği analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-15T05:43:02+03:00",
       "dilim": "08:15",
@@ -138,20 +152,6 @@
         "240Hz OLED (0.03ms GtG)"
       ],
       "konu_ozeti": "500Hz Fast-IPS (2.0 ms yenileme penceresi, GtG sınırı) ile 240Hz OLED (0.03 ms piksel tepkisi, hareket netliği) rekabetçi monitör tercihi anketi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-13T11:47:26+03:00",
-      "dilim": "11:20",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797151646"
-      ],
-      "ana_tweetler": [
-        "1 Gbps fiber alsanız bile oyunda ani ping sıçramasının sebebi hız değil, Bufferbloat.\n\nAğ yüke bindiğinde router'ın ilkel FIFO kuyruğu şişer; gecikme 4 ms'den 180 ms'ye fırlar.\n\nÇözüm paket büyütmek değil, SQM (CAKE/FQ-CoDel) açarak kuyruk gecikmesini sıfırlamaktır."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Ağ gecikmesinde bant genişliği yanılgısı, router FIFO kuyruk şişmesi (Bufferbloat) ve SQM (CAKE/FQ-CoDel) ile ping dalgalanmasını önleme teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
