@@ -139,39 +139,6 @@
   ],
   "son_14_gun_konu_hafizasi": [
     {
-      "tarih_tsi": "2026-12-01T11:11:32+03:00",
-      "dilim": "11:20",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796112692"
-      ],
-      "ana_tweetler": [
-        "OLED ekranlarda pikselleri koruyan ABL parlaklık sınırlaması, statik UI elemanlarında %40'a varan nit düşüşüne yol açar.\n\nTam ekran beyaz sahnelerde 250 nit eşiğini aşamayan paneller, yüksek kontrast yanılsamasıyla göz yorgunluğunu tetikler."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "OLED panel ABL parlaklık sınırlaması, tam ekran beyaz sahnelerde nit düşüşü ve göz yorgunluğu teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-01T12:37:16+03:00",
-      "dilim": "13:00",
-      "aksiyon_tipi": "anket",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796117836"
-      ],
-      "ana_tweetler": [
-        "Konsol soğutma ezberleri bozuluyor. Aylar süren yoğun yük altında konsol APU sıvı metal uygulaması kuruyor, sıcaklıklar uçuyor ve %1 Low FPS çöküşleri tetikleniyor.\n\nSizce bu kronik termal dar boğazın en kalıcı ve risksiz ev tipi müdahale çözümü hangisi olmalı?"
-      ],
-      "anket_secenekleri": [
-        "Termal Macun Değişimi",
-        "Bakır Levha Modifikasyonu",
-        "Harici Vakumlu Soğutucu",
-        "Garantili Servis Bakımı"
-      ],
-      "konu_ozeti": "Konsol sıvı metal kuruması ve termal dar boğaz karşısında uygulanan soğutma yöntemlerini karşılaştıran anket.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
       "tarih_tsi": "2026-12-02T03:04:54+03:00",
       "dilim": "01:30",
       "aksiyon_tipi": "tek_tweet",
@@ -1248,6 +1215,24 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Intel Nova Lake mimarisinde yerel DDR5-8000 bellek desteği, 710 dolarlık 32 GB kit maliyeti, Gear 2 IMC ve %1 Low FPS kazanımının dengesizliği analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-15T13:05:03+03:00",
+      "dilim": "13:00",
+      "aksiyon_tipi": "anket",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797329103"
+      ],
+      "ana_tweetler": [
+        "220W tepe yükündeki modern bir CPU için sistem kuruyorsunuz.\n\nPompa arızası, sızıntı ve sıvı buharlaşması riskine rağmen 360mm AIO mu; 3-5°C daha sıcak çalışan sıfır riskli çift kule hava soğutma mı?\n\nHangisi daha rasyonel?"
+      ],
+      "anket_secenekleri": [
+        "360mm AIO Sıvı Soğutma",
+        "Çift Kule Hava Soğutma",
+        "Agresif Undervolt + Hava"
+      ],
+      "konu_ozeti": "Yüksek TDP'li modern işlemcilerde 360mm AIO sıvı soğutma risk/verim dengesi ile çift kule hava soğutma dayanıklılığı tercihi anketi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

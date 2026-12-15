@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Tue, 15 Dec 2026 10:24:22 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:05:03 +0300</lastBuildDate>
+    <item>
+      <title>220W tepe yükündeki modern bir CPU için sistem kuruyorsunuz.
+
+Pompa arızası, sızıntı ve sıvı buharlaşması riskine rağmen 360mm AIO mu; 3-5°C daha sıcak çalışan sıfır riskli çift kule hava soğutma mı?
+
+Hangisi daha rasyonel?</title>
+      <description>220W tepe yükündeki modern bir CPU için sistem kuruyorsunuz.
+
+Pompa arızası, sızıntı ve sıvı buharlaşması riskine rağmen 360mm AIO mu; 3-5°C daha sıcak çalışan sıfır riskli çift kule hava soğutma mı?
+
+Hangisi daha rasyonel?</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797329103</guid>
+      <pubDate>Tue, 15 Dec 2026 13:05:03 +0300</pubDate>
+    </item>
     <item>
       <title>Intel Nova Lake ile yerel DDR5-8000 desteği geliyor ama 32 GB kitler 710 dolardan başlıyor.
 
@@ -238,16 +252,6 @@ Normalde 10-bit Profile 8&#x27;e düşen GPU video motoru, yeni açık kaynak ç
 Normalde 10-bit Profile 8&#x27;e düşen GPU video motoru, yeni açık kaynak çözümle 12-bit artık katmanı shader ALU&#x27;larında birleştirip 4000 nit dinamik ton eşlemeyi kayıpsız işleyebiliyor.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797057830</guid>
       <pubDate>Sat, 12 Dec 2026 09:43:50 +0300</pubDate>
-    </item>
-    <item>
-      <title>12V-2x6 konektörlerde 600W güç eşit dağılmaz. Kablodaki 1 mm&#x27;lik bükülme tek bir 12V pinine 14A yük bindirip soketi 95°C&#x27;ye fırlatabilir.
-
-Ucuz 90 derece adaptörler yerine kabloyu en az 35 mm payla dik takmak donanımınızı koruyan en net F/P adımıdır.</title>
-      <description>12V-2x6 konektörlerde 600W güç eşit dağılmaz. Kablodaki 1 mm&#x27;lik bükülme tek bir 12V pinine 14A yük bindirip soketi 95°C&#x27;ye fırlatabilir.
-
-Ucuz 90 derece adaptörler yerine kabloyu en az 35 mm payla dik takmak donanımınızı koruyan en net F/P adımıdır.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797044483</guid>
-      <pubDate>Sat, 12 Dec 2026 06:01:23 +0300</pubDate>
     </item>
   </channel>
 </rss>

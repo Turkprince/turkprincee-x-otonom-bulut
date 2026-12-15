@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-15T10:24:22+03:00",
-  "durum": "Aktif — Son yayın: 09:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-15T13:05:03+03:00",
+  "durum": "Aktif — Son yayın: 13:00 (anket)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -8,6 +8,24 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-15T13:05:03+03:00",
+      "dilim": "13:00",
+      "aksiyon_tipi": "anket",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797329103"
+      ],
+      "ana_tweetler": [
+        "220W tepe yükündeki modern bir CPU için sistem kuruyorsunuz.\n\nPompa arızası, sızıntı ve sıvı buharlaşması riskine rağmen 360mm AIO mu; 3-5°C daha sıcak çalışan sıfır riskli çift kule hava soğutma mı?\n\nHangisi daha rasyonel?"
+      ],
+      "anket_secenekleri": [
+        "360mm AIO Sıvı Soğutma",
+        "Çift Kule Hava Soğutma",
+        "Agresif Undervolt + Hava"
+      ],
+      "konu_ozeti": "Yüksek TDP'li modern işlemcilerde 360mm AIO sıvı soğutma risk/verim dengesi ile çift kule hava soğutma dayanıklılığı tercihi anketi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-15T10:24:22+03:00",
       "dilim": "09:30",
@@ -135,23 +153,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Windows Multi-Plane Overlay (MPO) devre dışı bırakma ile pencereli modda 16 ms frametime takılmalarını giderme mikro ipucu; yarın 09:30 DDR5 spot çip fiyatı düşüşüne rağmen perakende zam krizinin analizi açık döngüsü.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-13T12:50:20+03:00",
-      "dilim": "13:00",
-      "aksiyon_tipi": "anket",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797155420"
-      ],
-      "ana_tweetler": [
-        "Rekabetçi FPS için hangisi?\n\n500Hz Fast-IPS: 2.0 ms kare penceresi, maksimum tarama hızı ama 1.5 ms GtG sınırında overshoot riski.\n\n240Hz OLED: 4.16 ms kare penceresi ama 0.03 ms anlık piksel yanıtı, sıfır hareket bulanıklığı ve kusursuz netlik."
-      ],
-      "anket_secenekleri": [
-        "500Hz Fast-IPS (Tarama)",
-        "240Hz OLED (0.03ms GtG)"
-      ],
-      "konu_ozeti": "500Hz Fast-IPS (2.0 ms yenileme penceresi, GtG sınırı) ile 240Hz OLED (0.03 ms piksel tepkisi, hareket netliği) rekabetçi monitör tercihi anketi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
