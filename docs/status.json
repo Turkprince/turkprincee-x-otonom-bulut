@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-15T16:43:03+03:00",
-  "durum": "Aktif — Son yayın: 16:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-15T18:14:50+03:00",
+  "durum": "Aktif — Son yayın: 18:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -8,6 +8,20 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-15T18:14:50+03:00",
+      "dilim": "18:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797347690"
+      ],
+      "ana_tweetler": [
+        "Oyunlarda 250GB depolama alanı gereksinimi sadece veri boyutu değil, asset streaming darboğazıdır. Düşük IOPS değerli SSD'ler, open-world sahnelerinde 100ms+ frametime sıçramaları ve %1 Low FPS çöküşü yaratır. NVMe Gen4 şart, SATA ve HDD artık milat."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Oyunlarda 250GB+ depolama gereksiniminin sadece alan değil, IOPS ve frametime stutters üzerindeki teknik etkisi analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-15T16:43:03+03:00",
       "dilim": "16:30",
@@ -139,20 +153,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "16 Gb DDR5 spot çip fiyatlarındaki %10 düşüşe rağmen perakende RAM kit fiyatlarının artışı, HBM3E üretim hatlarının silikon payı ve modül marjı teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-14T06:44:14+03:00",
-      "dilim": "08:15",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797219854"
-      ],
-      "ana_tweetler": [
-        "Curved VA panellerde 240Hz veya 300Hz etiketine aldanmayın.\n\nKoyu ton geçişlerinde piksel tepki süresi 30-35 ms seviyesine çıkar. 240Hz yenileme penceresi 4.1 ms iken bu gecikme yoğun black smearing yaratır.\n\nGiriş-orta segmentte IPS panel hızından şaşmayın."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Curved VA monitörlerde 240Hz-300Hz etiketine rağmen koyu tonlarda 30-35 ms piksel gecikmesi, black smearing etkisi ve IPS panel hız avantajı F/P analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
