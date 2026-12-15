@@ -1250,6 +1250,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "Intel Arc G3 Xe3 APU ve TMR manyetik joystick donanımlı sızan yeni el konsolu; 15-28W TDP verimliliği ve %1 Low FPS potansiyeli analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-15T05:43:02+03:00",
+      "dilim": "08:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797302582"
+      ],
+      "ana_tweetler": [
+        "F/P NVMe SSD alırken kutudaki okuma hızına aldanmayın.\n\nDRAM barındırmayan QLC NAND disklerde SLC önbellek dolduğu an yazma hızı 5000 MB/s'den 85 MB/s seviyesine çakılır. HDD hızına düşer.\n\nİşletim sistemi ve oyun için minimum kural: TLC NAND ve yerleşik DRAM önbellek."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "F/P NVMe SSD'lerde DRAMless QLC NAND SLC önbellek tükenmesi ve yazma hızının 85 MB/s HDD seviyesine çökmesi teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }

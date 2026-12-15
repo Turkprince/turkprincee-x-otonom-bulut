@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-15T01:38:54+03:00",
-  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-15T05:43:02+03:00",
+  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -8,6 +8,20 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-15T05:43:02+03:00",
+      "dilim": "08:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797302582"
+      ],
+      "ana_tweetler": [
+        "F/P NVMe SSD alırken kutudaki okuma hızına aldanmayın.\n\nDRAM barındırmayan QLC NAND disklerde SLC önbellek dolduğu an yazma hızı 5000 MB/s'den 85 MB/s seviyesine çakılır. HDD hızına düşer.\n\nİşletim sistemi ve oyun için minimum kural: TLC NAND ve yerleşik DRAM önbellek."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "F/P NVMe SSD'lerde DRAMless QLC NAND SLC önbellek tükenmesi ve yazma hızının 85 MB/s HDD seviyesine çökmesi teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-15T01:38:54+03:00",
       "dilim": "01:30",
@@ -138,20 +152,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Ağ gecikmesinde bant genişliği yanılgısı, router FIFO kuyruk şişmesi (Bufferbloat) ve SQM (CAKE/FQ-CoDel) ile ping dalgalanmasını önleme teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-13T09:07:10+03:00",
-      "dilim": "09:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797142030"
-      ],
-      "ana_tweetler": [
-        "Tandem OLED paneller iki kat yüksek parlaklık değil, aynı 1000 nit tepe değerini yarı akım yoğunluğuyla üretir.\n\nPiksel başına düşen termal yük %40 azalınca ABL agresifliği kırılır ve hızla aşınan mavi emisyon katmanının yanma ömrü 4 kata kadar uzar."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Tandem OLED panellerde çift katmanlı yapı, akım yoğunluğu, ABL davranışı, termal stres ve mavi emisyon alt piksel ömrü teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
