@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-15T18:14:50+03:00",
-  "durum": "Aktif — Son yayın: 18:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-16T04:14:45+03:00",
+  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -8,6 +8,20 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-16T04:14:45+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797383685"
+      ],
+      "ana_tweetler": [
+        "Snapdragon 8 Elite Extreme sızıntısı: Yonga maliyeti 350 dolara dayandı.\n\n4.6 GHz saat hızı kağıt üzerinde canavar görünse de 16W anlık güç tüketimi, buhar odası yetersiz cihazlarda 45 saniye içinde %40 termal throttling ve 22 ms frametime dalgalanması demek."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Snapdragon 8 Elite Extreme 350 dolar yonga maliyeti sızıntısı, 16W anlık güç çekimi, buhar odası yetersizliğinde 45 saniyede termal throttling ve 22 ms frametime dalgalanması teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-15T18:14:50+03:00",
       "dilim": "18:30",
@@ -139,20 +153,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "OLED panellerde alt piksel dizilimi (QD-OLED üçgen ve WOLED) ile Windows ClearType uyumsuzluğunun harf kenarlarında renk saçılması (fringing) ve metin bulanıklığı yaratması analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-14T10:16:01+03:00",
-      "dilim": "09:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797232561"
-      ],
-      "ana_tweetler": [
-        "DRAMeXchange verisine göre 16 Gb DDR5 spot çip fiyatı %10 düştü ama perakende 64 GB kitler 120$ zamlandı.\n\nÇip ucuzlarken kitlerin pahalanma sebebi: Fabrikaların silikon kapasitesini HBM3E hatlarına kaydırması ve modül üreticilerinin yapay stok marjı tutması."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "16 Gb DDR5 spot çip fiyatlarındaki %10 düşüşe rağmen perakende RAM kit fiyatlarının artışı, HBM3E üretim hatlarının silikon payı ve modül marjı teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
