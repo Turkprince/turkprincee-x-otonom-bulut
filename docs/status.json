@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-16T22:07:50+03:00",
-  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-17T00:57:10+03:00",
+  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -16,6 +16,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-17T00:57:10+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797458230"
+      ],
+      "ana_tweetler": [
+        "RTX 5090 güç krizinde yeni perde: Bu kez GPU tarafı değil, doğrudan PSU tarafındaki çift 8-pin soket eridi.\n\n600W tepe yükünde terminal başına 9.2A akım ve mikron düzeyindeki gevşeklik, kontak direncini artırarak Joule ısınmasıyla konnektörü plastiğe kaynaklıyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "RTX 5090 güç tüketiminde GPU soketi yerine PSU tarafındaki modüler çift 8-pin konnektörün erimesi; 600W yük altında 9.2A terminal akımı, kontak direnci ve Joule ısınması arızası teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-16T22:07:50+03:00",
       "dilim": "23:15",
@@ -151,20 +165,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Oyunlarda 250GB+ depolama gereksiniminin sadece alan değil, IOPS ve frametime stutters üzerindeki teknik etkisi analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-15T16:43:03+03:00",
-      "dilim": "16:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797342183"
-      ],
-      "ana_tweetler": [
-        "8000 Hz donanım pazarlaması büyük bir illüzyon.\n\n0.125 ms tepki için gelen 8000 USB kesintisi tek çekirdeğe biner. Bu yük frametime çizgisini bozup %1 Low FPS değerini %12 düşürür.\n\nRekabetçi tarafta 1000 Hz (1 ms) hâlâ en kararlı eşik."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "8000 Hz donanımlarda 0.125 ms polling ve saniyede 8000 USB kesintisinin CPU tek çekirdek yükü, frametime dalgalanması ve %1 Low FPS düşüşü teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

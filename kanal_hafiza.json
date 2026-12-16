@@ -1301,6 +1301,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "Ağ bağdaştırıcısında Interrupt Moderation (Kesme Denetimi) kapatılarak paket kuyruğu ve ping jitterının önlenmesi mikro ipucu; yarın 09:30 Zen 6 mobil güç verimliliği analizi açık döngüsü.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-17T00:57:10+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797458230"
+      ],
+      "ana_tweetler": [
+        "RTX 5090 güç krizinde yeni perde: Bu kez GPU tarafı değil, doğrudan PSU tarafındaki çift 8-pin soket eridi.\n\n600W tepe yükünde terminal başına 9.2A akım ve mikron düzeyindeki gevşeklik, kontak direncini artırarak Joule ısınmasıyla konnektörü plastiğe kaynaklıyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "RTX 5090 güç tüketiminde GPU soketi yerine PSU tarafındaki modüler çift 8-pin konnektörün erimesi; 600W yük altında 9.2A terminal akımı, kontak direnci ve Joule ısınması arızası teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }

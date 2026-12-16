@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 16 Dec 2026 22:07:50 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:57:10 +0300</lastBuildDate>
+    <item>
+      <title>RTX 5090 güç krizinde yeni perde: Bu kez GPU tarafı değil, doğrudan PSU tarafındaki çift 8-pin soket eridi.
+
+600W tepe yükünde terminal başına 9.2A akım ve mikron düzeyindeki gevşeklik, kontak direncini artırarak Joule ısınmasıyla konnektörü plastiğe kaynaklıyor.</title>
+      <description>RTX 5090 güç krizinde yeni perde: Bu kez GPU tarafı değil, doğrudan PSU tarafındaki çift 8-pin soket eridi.
+
+600W tepe yükünde terminal başına 9.2A akım ve mikron düzeyindeki gevşeklik, kontak direncini artırarak Joule ısınmasıyla konnektörü plastiğe kaynaklıyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797458230</guid>
+      <pubDate>Thu, 17 Dec 2026 00:57:10 +0300</pubDate>
+    </item>
     <item>
       <title>Ethernet kartınızda &#x27;Kesme Denetimi&#x27;ni (Interrupt Moderation) kapatın.
 
@@ -218,16 +228,6 @@ Koyu ton geçişlerinde piksel tepki süresi 30-35 ms seviyesine çıkar. 240Hz 
 Giriş-orta segmentte IPS panel hızından şaşmayın.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797219854</guid>
       <pubDate>Mon, 14 Dec 2026 06:44:14 +0300</pubDate>
-    </item>
-    <item>
-      <title>Intel Battlemage mimarisi MXM formuna indi.
-
-GUNNIR, Arc Pro B70&#x27;i modüler MXM 3.1 kartına taşıdı. 14 Xe2 çekirdeği ve 160W masaüstü profilinin 80W TGP sınırına çekilmesi, termal kısma olmadan kompakt iş istasyonlarında nasıl çalışacak göreceğiz.</title>
-      <description>Intel Battlemage mimarisi MXM formuna indi.
-
-GUNNIR, Arc Pro B70&#x27;i modüler MXM 3.1 kartına taşıdı. 14 Xe2 çekirdeği ve 160W masaüstü profilinin 80W TGP sınırına çekilmesi, termal kısma olmadan kompakt iş istasyonlarında nasıl çalışacak göreceğiz.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797200149</guid>
-      <pubDate>Mon, 14 Dec 2026 01:15:49 +0300</pubDate>
     </item>
   </channel>
 </rss>
