@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 16 Dec 2026 09:52:00 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:18:50 +0300</lastBuildDate>
+    <item>
+      <title>DDR5 belleklerde 1:2 UCLK moduna geçiş, bant genişliğini artırırken 85 ns üzerine çıkan nanosaniye gecikmesiyle %1 Low FPS değerlerinde gizli mikro takılmalar yaratır.</title>
+      <description>DDR5 belleklerde 1:2 UCLK moduna geçiş, bant genişliğini artırırken 85 ns üzerine çıkan nanosaniye gecikmesiyle %1 Low FPS değerlerinde gizli mikro takılmalar yaratır.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797409130</guid>
+      <pubDate>Wed, 16 Dec 2026 11:18:50 +0300</pubDate>
+    </item>
     <item>
       <title>RTINGS, TV üreticilerinin testleri algılayıp paneli manipüle ettiğini yakaladı.
 
@@ -230,20 +236,6 @@ Piksel başına düşen termal yük %40 azalınca ABL agresifliği kırılır ve
 Piksel başına düşen termal yük %40 azalınca ABL agresifliği kırılır ve hızla aşınan mavi emisyon katmanının yanma ömrü 4 kata kadar uzar.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797142030</guid>
       <pubDate>Sun, 13 Dec 2026 09:07:10 +0300</pubDate>
-    </item>
-    <item>
-      <title>Monitörlerde HDMI 2.1 etiketi büyük bir F/P tuzağıdır.
-
-HDMI Forum kuralı gereği HDMI 2.0 portlar da 2.1 adıyla satılabiliyor.
-
-Kutuda FRL (48 Gbps) yazmıyorsa TMDS ile 18 Gbps&#x27;e kilitlenirsiniz. 4K 120Hz yerine 4K 60Hz ve 4:2:0 renk sıkıştırmasına mahkum kalırsınız.</title>
-      <description>Monitörlerde HDMI 2.1 etiketi büyük bir F/P tuzağıdır.
-
-HDMI Forum kuralı gereği HDMI 2.0 portlar da 2.1 adıyla satılabiliyor.
-
-Kutuda FRL (48 Gbps) yazmıyorsa TMDS ile 18 Gbps&#x27;e kilitlenirsiniz. 4K 120Hz yerine 4K 60Hz ve 4:2:0 renk sıkıştırmasına mahkum kalırsınız.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797135735</guid>
-      <pubDate>Sun, 13 Dec 2026 07:22:15 +0300</pubDate>
     </item>
   </channel>
 </rss>
