@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 16 Dec 2026 20:40:42 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:07:50 +0300</lastBuildDate>
+    <item>
+      <title>Ethernet kartınızda &#x27;Kesme Denetimi&#x27;ni (Interrupt Moderation) kapatın.
+
+Windows paketleri kuyrukta toplamak yerine anında işler; jitter ve anlık ping sıçraması kesilir.
+
+Yarın 09:30&#x27;da Zen 6 mimarisinin mobil güç verimliliği sıçramasını parçalayacağız.</title>
+      <description>Ethernet kartınızda &#x27;Kesme Denetimi&#x27;ni (Interrupt Moderation) kapatın.
+
+Windows paketleri kuyrukta toplamak yerine anında işler; jitter ve anlık ping sıçraması kesilir.
+
+Yarın 09:30&#x27;da Zen 6 mimarisinin mobil güç verimliliği sıçramasını parçalayacağız.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797448070</guid>
+      <pubDate>Wed, 16 Dec 2026 22:07:50 +0300</pubDate>
+    </item>
     <item>
       <title>1/ Oyun sistemlerinde 32 GB DDR5 bellek alırken yapılan en büyük hata, sadece MHz değerine bakıp gecikme sürelerini ve çip kalitesini es geçmektir. Saf frekans her zaman akıcı performans sunmaz.</title>
       <description>1/ Oyun sistemlerinde 32 GB DDR5 bellek alırken yapılan en büyük hata, sadece MHz değerine bakıp gecikme sürelerini ve çip kalitesini es geçmektir. Saf frekans her zaman akıcı performans sunmaz.</description>
@@ -214,20 +228,6 @@ GUNNIR, Arc Pro B70&#x27;i modüler MXM 3.1 kartına taşıdı. 14 Xe2 çekirde�
 GUNNIR, Arc Pro B70&#x27;i modüler MXM 3.1 kartına taşıdı. 14 Xe2 çekirdeği ve 160W masaüstü profilinin 80W TGP sınırına çekilmesi, termal kısma olmadan kompakt iş istasyonlarında nasıl çalışacak göreceğiz.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797200149</guid>
       <pubDate>Mon, 14 Dec 2026 01:15:49 +0300</pubDate>
-    </item>
-    <item>
-      <title>Pencereli oyunda anlık takılmanın gizli sebebi Windows MPO.
-
-Regedit&#x27;te Dwm altına &#x27;OverlayTestMode&#x27;=5 ekleyin; 16 ms frametime sıçramaları son bulur.
-
-Yarın 09:30&#x27;da spot çip düşerken perakende DDR5 fiyatlarının neden fırladığını inceliyoruz.</title>
-      <description>Pencereli oyunda anlık takılmanın gizli sebebi Windows MPO.
-
-Regedit&#x27;te Dwm altına &#x27;OverlayTestMode&#x27;=5 ekleyin; 16 ms frametime sıçramaları son bulur.
-
-Yarın 09:30&#x27;da spot çip düşerken perakende DDR5 fiyatlarının neden fırladığını inceliyoruz.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797192439</guid>
-      <pubDate>Sun, 13 Dec 2026 23:07:19 +0300</pubDate>
     </item>
   </channel>
 </rss>
