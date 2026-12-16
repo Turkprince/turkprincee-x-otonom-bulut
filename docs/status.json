@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-16T19:08:14+03:00",
-  "durum": "Aktif — Son yayın: 18:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-16T20:40:42+03:00",
+  "durum": "Aktif — Son yayın: 20:30 (flood)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -8,6 +8,25 @@
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-16T20:40:42+03:00",
+      "dilim": "20:30",
+      "aksiyon_tipi": "flood",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797442842"
+      ],
+      "ana_tweetler": [
+        "1/ Oyun sistemlerinde 32 GB DDR5 bellek alırken yapılan en büyük hata, sadece MHz değerine bakıp gecikme sürelerini ve çip kalitesini es geçmektir. Saf frekans her zaman akıcı performans sunmaz.",
+        "2/ 6400 MHz CL32 bir kit ile 6000 MHz CL30 bir kit kağıt üstünde yakın görünür, ancak gerçek nanosaniye gecikmesi hesaplandığında oyun içi %1 Low FPS değerleri tamamen değişir.",
+        "3/ AMD AM5 platformunda Infinity Fabric (FCLK) ve bellek denetleyicisi (UCLK) oranını 1:1 tutmak, bellek bant genişliğinden ziyade frametime dalgalanmalarını sıfırlayan kritik etkendir.",
+        "4/ X870E veya B650 anakartlarda EXPO profili açıldığında voltaj seçimine dikkat edilmelidir. Yüksek SoC voltajı hem bellek kontrolcüsünü ısınmaya zorlar hem de silikon ömrünü kısaltır.",
+        "5/ Piyasadaki hazır sistemlerde maliyeti düşürmek için CL46 JEDEC bellekler kullanılır. Bu ucuz modüller 85 ns gecikmeyle ağır sahnelerde mikro takılmalara ve kare düşüşlerine yol açar.",
+        "6/ Donanım yatırımınızın karşılığını almak istiyorsanız, sadece toplam RAM kapasitesine değil; çip üreticisine, alt zamanlamalara ve gerçek dünya gecikme testlerine mutlaka odaklanın."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "DDR5 bellek seçiminde MHz odaklı yanılgılar, nanosaniye gecikme süreleri, FCLK/UCLK 1:1 oranı ve %1 Low FPS üzerindeki teknik etkileri.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-16T19:08:14+03:00",
       "dilim": "18:30",
@@ -138,24 +157,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Oyun depolama gereksinimleri, 250 GB SSD alanı efsanesi, rastgele okuma IOPS değeri ve frametime üzerindeki teknik etkileri.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-15T13:05:03+03:00",
-      "dilim": "13:00",
-      "aksiyon_tipi": "anket",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797329103"
-      ],
-      "ana_tweetler": [
-        "220W tepe yükündeki modern bir CPU için sistem kuruyorsunuz.\n\nPompa arızası, sızıntı ve sıvı buharlaşması riskine rağmen 360mm AIO mu; 3-5°C daha sıcak çalışan sıfır riskli çift kule hava soğutma mı?\n\nHangisi daha rasyonel?"
-      ],
-      "anket_secenekleri": [
-        "360mm AIO Sıvı Soğutma",
-        "Çift Kule Hava Soğutma",
-        "Agresif Undervolt + Hava"
-      ],
-      "konu_ozeti": "Yüksek TDP'li modern işlemcilerde 360mm AIO sıvı soğutma risk/verim dengesi ile çift kule hava soğutma dayanıklılığı tercihi anketi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
