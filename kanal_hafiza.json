@@ -1291,6 +1291,25 @@
       "anket_secenekleri": [],
       "konu_ozeti": "DDR5 belleklerde 1:2 UCLK modu, nanosaniye gecikmesi ve %1 Low FPS frametime kararlılığı teknik analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-16T12:27:57+03:00",
+      "dilim": "13:00",
+      "aksiyon_tipi": "anket",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797413277"
+      ],
+      "ana_tweetler": [
+        "GDDR6 bellek maliyetlerinin %20 artmasıyla RX 9000 serisi ekran kartlarında beklenen zam dalgası bütçeleri sarsacak.\n\nSizce bu maliyet artışı doğrudan son kullanıcıya yansıtılmalı mı yoksa üreticiler kâr marjından mı feragat etmeli?"
+      ],
+      "anket_secenekleri": [
+        "Kullanıcıya yansısın",
+        "Kâr marjından kısılsın",
+        "Devlet sübvansiyonu",
+        "Fiyatlar sabit kalsın"
+      ],
+      "konu_ozeti": "GDDR6 bellek maliyet artışının RX 9000 ekran kartı fiyatlarına olası yansıması ve üretici kâr marjı politikaları odaklı anket çalışması.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
