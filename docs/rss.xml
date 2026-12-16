@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 16 Dec 2026 12:27:57 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:08:14 +0300</lastBuildDate>
+    <item>
+      <title>PS5 Pro&#x27;da 30 FPS oyun kilidi teknik bir fiyasko.
+
+VRR alt eşiği 48 Hz olduğundan LFC devreye girse de frametime 33.3 ms&#x27;de çakılı kalır.
+
+120 Hz kapsayıcıda 40 FPS modu gelmedikçe, GPU gücü artsa dahi 33 ms girdi gecikmesi ve hareket bulanıklığı çözülmez.</title>
+      <description>PS5 Pro&#x27;da 30 FPS oyun kilidi teknik bir fiyasko.
+
+VRR alt eşiği 48 Hz olduğundan LFC devreye girse de frametime 33.3 ms&#x27;de çakılı kalır.
+
+120 Hz kapsayıcıda 40 FPS modu gelmedikçe, GPU gücü artsa dahi 33 ms girdi gecikmesi ve hareket bulanıklığı çözülmez.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797437294</guid>
+      <pubDate>Wed, 16 Dec 2026 19:08:14 +0300</pubDate>
+    </item>
     <item>
       <title>GDDR6 bellek maliyetlerinin %20 artmasıyla RX 9000 serisi ekran kartlarında beklenen zam dalgası bütçeleri sarsacak.
 
@@ -222,20 +236,6 @@ Yarın 09:30&#x27;da spot çip düşerken perakende DDR5 fiyatlarının neden f�
 240Hz OLED: 4.16 ms kare penceresi ama 0.03 ms anlık piksel yanıtı, sıfır hareket bulanıklığı ve kusursuz netlik.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797155420</guid>
       <pubDate>Sun, 13 Dec 2026 12:50:20 +0300</pubDate>
-    </item>
-    <item>
-      <title>1 Gbps fiber alsanız bile oyunda ani ping sıçramasının sebebi hız değil, Bufferbloat.
-
-Ağ yüke bindiğinde router&#x27;ın ilkel FIFO kuyruğu şişer; gecikme 4 ms&#x27;den 180 ms&#x27;ye fırlar.
-
-Çözüm paket büyütmek değil, SQM (CAKE/FQ-CoDel) açarak kuyruk gecikmesini sıfırlamaktır.</title>
-      <description>1 Gbps fiber alsanız bile oyunda ani ping sıçramasının sebebi hız değil, Bufferbloat.
-
-Ağ yüke bindiğinde router&#x27;ın ilkel FIFO kuyruğu şişer; gecikme 4 ms&#x27;den 180 ms&#x27;ye fırlar.
-
-Çözüm paket büyütmek değil, SQM (CAKE/FQ-CoDel) açarak kuyruk gecikmesini sıfırlamaktır.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797151646</guid>
-      <pubDate>Sun, 13 Dec 2026 11:47:26 +0300</pubDate>
     </item>
   </channel>
 </rss>
