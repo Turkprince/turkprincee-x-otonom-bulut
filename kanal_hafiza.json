@@ -1276,6 +1276,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "Snapdragon 8 Elite Extreme 350 dolar yonga maliyeti sızıntısı, 16W anlık güç çekimi, buhar odası yetersizliğinde 45 saniyede termal throttling ve 22 ms frametime dalgalanması teknik analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-16T05:48:25+03:00",
+      "dilim": "08:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797389305"
+      ],
+      "ana_tweetler": [
+        "Aynı GPU etiketine aldanmayın.\n\n140W ile 45W RTX 4060 arasında %35 saf FPS farkı var. Kırpılmış 45W GPU'lar 0.85V altına kilitlenir, frekans 1500 MHz'e çakılır ve %1 Low FPS çöker.\n\nLaptop seçerken GPU adına değil, paneline ve net TGP değerine bakın."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Laptoplarda aynı GPU modelinde TGP (45W vs 140W) farkının voltaj, 1500 MHz frekans kilidi ve %1 Low FPS üzerindeki olumsuz etkisi analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
