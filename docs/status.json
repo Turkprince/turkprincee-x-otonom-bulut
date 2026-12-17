@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-17T18:27:58+03:00",
-  "durum": "Aktif — Son yayın: 18:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-17T21:46:03+03:00",
+  "durum": "Aktif — Son yayın: 20:30 (flood)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -16,6 +16,24 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-17T21:46:03+03:00",
+      "dilim": "20:30",
+      "aksiyon_tipi": "flood",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797533163"
+      ],
+      "ana_tweetler": [
+        "1/ 14.000 MB/s Gen5 SSD alarak oyunların iki kat hızlı yükleneceğini sanıyorsanız yanılıyorsunuz.\n\nPCIe 4.0 ile 5.0 arasındaki fark pratikte 0.2 saniyeden az. Çünkü oyun motorları ardışık okumayı değil, bambaşka bir metriği zorlar.",
+        "2/ Oyun açılışında veya doku yüklemesinde GPU ve motorlar 4K Rastgele QD1 (Queue Depth 1) okuma yapar.\n\nEn pahalı PCIe 5.0 sürücüler bile 4K QD1 tarafında 85-95 MB/s bandında sıkışır. 3.500 MB/s Gen3 sürücüyle aralarındaki tek çekirdek okuma farkı sadece %15-20.",
+        "3/ DirectStorage mimarisi bile bu açığı kapatmıyor.\n\nGDeflate sıkıştırma algoritması veriyi GPU Compute Shader hattında açarken tavan veri aktarımı PCIe 4.0 x4 sınırına (7.8 GB/s) nadiren yaklaşır. 14 GB/s teorik bant genişliği GPU hattında tamamen atıl kalır.",
+        "4/ Sorun sadece hız değil, termal tüketim.\n\nPCIe 5.0 Phison E26 kontrolcüler yükte 11-14W güç çeker. 75-80°C eşiğinde agresif termal kısmaya girip veri aktarımını kilitler. Üzerindeki küçük fan ise kasanızda en tiz ses kaynağına dönüşür.",
+        "5/ 8K ham video kurgusu (ProRes RAW) yapmıyorsanız Gen5 SSD saf pazarlama bütçesi tüketimidir.\n\nOyun ve genel kullanımda 7.000 MB/s, yüksek TLC dayanıklılığı ve DRAM tamponu bulunan PCIe 4.0 bir sürücü hem daha serin hem de yarı fiyatına aynı deneyimi verir."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "PCIe 5.0 NVMe SSD'lerin oyun yükleme sürelerine etkisi, 14 GB/s ardışık hız yanılgısı, 4K QD1 okuma darboğazı, DirectStorage limitleri ve 12W Phison E26 termal kısma analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-17T18:27:58+03:00",
       "dilim": "18:30",
@@ -150,21 +168,6 @@
         "Fiyatlar sabit kalsın"
       ],
       "konu_ozeti": "GDDR6 bellek maliyet artışının RX 9000 ekran kartı fiyatlarına olası yansıması ve üretici kâr marjı politikaları odaklı anket çalışması.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-16T11:18:50+03:00",
-      "dilim": "11:20",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797409130"
-      ],
-      "ana_tweetler": [
-        "DDR5 belleklerde 1:2 UCLK moduna geçiş, bant genişliğini artırırken 85 ns üzerine çıkan nanosaniye gecikmesiyle %1 Low FPS değerlerinde gizli mikro takılmalar yaratır.",
-        "Saf MHz yarışından ziyade tCL ve tRFC alt zamanlama optimizasyonu, frametime kararlılığı ve akıcı oyun deneyimi için çok daha kritik bir rol oynamaktadır."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "DDR5 belleklerde 1:2 UCLK modu, nanosaniye gecikmesi ve %1 Low FPS frametime kararlılığı teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Thu, 17 Dec 2026 18:27:58 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:46:03 +0300</lastBuildDate>
+    <item>
+      <title>1/ 14.000 MB/s Gen5 SSD alarak oyunların iki kat hızlı yükleneceğini sanıyorsanız yanılıyorsunuz.
+
+PCIe 4.0 ile 5.0 arasındaki fark pratikte 0.2 saniyeden az. Çünkü oyun motorları ardışık okumayı değil, bambaşka bir metriği zorlar.</title>
+      <description>1/ 14.000 MB/s Gen5 SSD alarak oyunların iki kat hızlı yükleneceğini sanıyorsanız yanılıyorsunuz.
+
+PCIe 4.0 ile 5.0 arasındaki fark pratikte 0.2 saniyeden az. Çünkü oyun motorları ardışık okumayı değil, bambaşka bir metriği zorlar.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797533163</guid>
+      <pubDate>Thu, 17 Dec 2026 21:46:03 +0300</pubDate>
+    </item>
     <item>
       <title>G-Sync monitörde kare hızını panelin 3 FPS altına sabitlememek akıcılığı yıkar.
 
@@ -214,16 +224,6 @@ DRAM barındırmayan QLC NAND disklerde SLC önbellek dolduğu an yazma hızı 5
 İşletim sistemi ve oyun için minimum kural: TLC NAND ve yerleşik DRAM önbellek.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797302582</guid>
       <pubDate>Tue, 15 Dec 2026 05:43:02 +0300</pubDate>
-    </item>
-    <item>
-      <title>Gece sızan Lenovo Legion Go sürümünde sürpriz Intel Arc G3 (Xe3) ve TMR joystickler var.
-
-TMR sensörler, Hall Effect&#x27;e göre 10 kat az güç harcayıp 0.05 mm hassasiyet sunuyor. Asıl soru: 15-28W TDP bandında Arc G3, Z2 Extreme&#x27;in %1 Low FPS değerini yakalayabilecek mi?</title>
-      <description>Gece sızan Lenovo Legion Go sürümünde sürpriz Intel Arc G3 (Xe3) ve TMR joystickler var.
-
-TMR sensörler, Hall Effect&#x27;e göre 10 kat az güç harcayıp 0.05 mm hassasiyet sunuyor. Asıl soru: 15-28W TDP bandında Arc G3, Z2 Extreme&#x27;in %1 Low FPS değerini yakalayabilecek mi?</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797287934</guid>
-      <pubDate>Tue, 15 Dec 2026 01:38:54 +0300</pubDate>
     </item>
   </channel>
 </rss>
