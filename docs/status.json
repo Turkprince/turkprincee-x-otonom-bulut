@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-17T23:11:14+03:00",
-  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-18T00:34:00+03:00",
+  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -23,6 +23,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-18T00:34:00+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797543240"
+      ],
+      "ana_tweetler": [
+        "NVIDIA PhysX'in 15 yıllık tek çekirdek darboğazı açık kaynak UnhobbleX ile kırıldı.\n\nCPU'ya saplanan tek thread yükü modern çoklu çekirdeğe dağıtılıyor.\n\nArkham ve Mafia 2 gibi oyunlarda 40 ms frametime takılması ile %1 Low FPS çöküşü harici GPU olmadan da çözülüyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "NVIDIA PhysX tek çekirdek darboğazını çoklu iş parçacığına dağıtan açık kaynak UnhobbleX modu, 40 ms frametime takılması ve %1 Low FPS analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-17T23:11:14+03:00",
       "dilim": "23:15",
@@ -156,20 +170,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "DDR5 bellek seçiminde MHz odaklı yanılgılar, nanosaniye gecikme süreleri, FCLK/UCLK 1:1 oranı ve %1 Low FPS üzerindeki teknik etkileri.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-16T19:08:14+03:00",
-      "dilim": "18:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797437294"
-      ],
-      "ana_tweetler": [
-        "PS5 Pro'da 30 FPS oyun kilidi teknik bir fiyasko.\n\nVRR alt eşiği 48 Hz olduğundan LFC devreye girse de frametime 33.3 ms'de çakılı kalır.\n\n120 Hz kapsayıcıda 40 FPS modu gelmedikçe, GPU gücü artsa dahi 33 ms girdi gecikmesi ve hareket bulanıklığı çözülmez."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "PS5 Pro ve konsollarda 30 FPS kilidi, HDMI VRR 48 Hz alt sınırı, LFC yetersizliği, 33.3 ms frametime gecikmesi ve 40 FPS / 120 Hz modunun teknik gerekliliği analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

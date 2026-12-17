@@ -1335,6 +1335,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "Windows 11 Bellek Bütünlüğü (HVCI/VBS) kapatılarak %1 Low FPS düşüşünün önlenmesi mikro ipucu; yarın 09:30 sızan 3+4+1 Snapdragon Coast mimarisi IPC ve termal analiz açık döngüsü.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-18T00:34:00+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797543240"
+      ],
+      "ana_tweetler": [
+        "NVIDIA PhysX'in 15 yıllık tek çekirdek darboğazı açık kaynak UnhobbleX ile kırıldı.\n\nCPU'ya saplanan tek thread yükü modern çoklu çekirdeğe dağıtılıyor.\n\nArkham ve Mafia 2 gibi oyunlarda 40 ms frametime takılması ile %1 Low FPS çöküşü harici GPU olmadan da çözülüyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "NVIDIA PhysX tek çekirdek darboğazını çoklu iş parçacığına dağıtan açık kaynak UnhobbleX modu, 40 ms frametime takılması ve %1 Low FPS analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
