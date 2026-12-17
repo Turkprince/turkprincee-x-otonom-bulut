@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-17T00:57:10+03:00",
-  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-17T05:53:01+03:00",
+  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -16,6 +16,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-17T05:53:01+03:00",
+      "dilim": "08:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797475981"
+      ],
+      "ana_tweetler": [
+        "Anakart kutusundaki '10 Faz' etiketine aldanmayın.\n\nUcuz kartlardaki ayrık MOSFET'ler 95°C'ye ulaşınca işlemciyi anında 65W güç sınırına kilitler.\n\nF/P sistem toplarken sadece faza değil; entegre DrMOS yapısına ve soğutucu blok kütlesine bakın."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Anakartlarda pazarlanan faz sayısı yanılgısı; ucuz ayrık MOSFET yapısının 95°C sıcaklıkta VRM throttling ile CPU'yu 65W'a kilitlemesi ve DrMOS gereksinimi analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-17T00:57:10+03:00",
       "dilim": "01:30",
@@ -151,20 +165,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Snapdragon 8 Elite Extreme 350 dolar yonga maliyeti sızıntısı, 16W anlık güç çekimi, buhar odası yetersizliğinde 45 saniyede termal throttling ve 22 ms frametime dalgalanması teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-15T18:14:50+03:00",
-      "dilim": "18:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797347690"
-      ],
-      "ana_tweetler": [
-        "Oyunlarda 250GB depolama alanı gereksinimi sadece veri boyutu değil, asset streaming darboğazıdır. Düşük IOPS değerli SSD'ler, open-world sahnelerinde 100ms+ frametime sıçramaları ve %1 Low FPS çöküşü yaratır. NVMe Gen4 şart, SATA ve HDD artık milat."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Oyunlarda 250GB+ depolama gereksiniminin sadece alan değil, IOPS ve frametime stutters üzerindeki teknik etkisi analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
