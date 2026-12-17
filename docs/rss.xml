@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Thu, 17 Dec 2026 05:53:01 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:46:41 +0300</lastBuildDate>
+    <item>
+      <title>80 Plus Gold etiketi kalite göstergesi değildir; sadece şebeke verimliliğidir.
+
+Ucuz Gold PSU&#x27;larda 12V ripple 100 mV üstüne çıkar, ani transient yükte voltaj sarkar.
+
+GPU ömrünü logo değil; düşük ripple, sıkı voltaj regülasyonu ve OCP koruması belirler.</title>
+      <description>80 Plus Gold etiketi kalite göstergesi değildir; sadece şebeke verimliliğidir.
+
+Ucuz Gold PSU&#x27;larda 12V ripple 100 mV üstüne çıkar, ani transient yükte voltaj sarkar.
+
+GPU ömrünü logo değil; düşük ripple, sıkı voltaj regülasyonu ve OCP koruması belirler.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797508001</guid>
+      <pubDate>Thu, 17 Dec 2026 14:46:41 +0300</pubDate>
+    </item>
     <item>
       <title>Anakart kutusundaki &#x27;10 Faz&#x27; etiketine aldanmayın.
 
@@ -218,16 +232,6 @@ ClearType sadece standart RGB tanır. QD-OLED üçgen veya WOLED dizilimi harf k
 0.03 ms oyunda kusursuzken, uzun metin okumada gözü yorar.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797239047</guid>
       <pubDate>Mon, 14 Dec 2026 12:04:07 +0300</pubDate>
-    </item>
-    <item>
-      <title>DRAMeXchange verisine göre 16 Gb DDR5 spot çip fiyatı %10 düştü ama perakende 64 GB kitler 120$ zamlandı.
-
-Çip ucuzlarken kitlerin pahalanma sebebi: Fabrikaların silikon kapasitesini HBM3E hatlarına kaydırması ve modül üreticilerinin yapay stok marjı tutması.</title>
-      <description>DRAMeXchange verisine göre 16 Gb DDR5 spot çip fiyatı %10 düştü ama perakende 64 GB kitler 120$ zamlandı.
-
-Çip ucuzlarken kitlerin pahalanma sebebi: Fabrikaların silikon kapasitesini HBM3E hatlarına kaydırması ve modül üreticilerinin yapay stok marjı tutması.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797232561</guid>
-      <pubDate>Mon, 14 Dec 2026 10:16:01 +0300</pubDate>
     </item>
   </channel>
 </rss>

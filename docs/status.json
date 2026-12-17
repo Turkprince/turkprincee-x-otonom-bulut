@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-17T05:53:01+03:00",
-  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-17T14:46:41+03:00",
+  "durum": "Aktif — Son yayın: 15:00 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -16,6 +16,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-17T14:46:41+03:00",
+      "dilim": "15:00",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797508001"
+      ],
+      "ana_tweetler": [
+        "80 Plus Gold etiketi kalite göstergesi değildir; sadece şebeke verimliliğidir.\n\nUcuz Gold PSU'larda 12V ripple 100 mV üstüne çıkar, ani transient yükte voltaj sarkar.\n\nGPU ömrünü logo değil; düşük ripple, sıkı voltaj regülasyonu ve OCP koruması belirler."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Güç kaynaklarında 80 Plus Gold etiketinin sadece verimlilik olduğu, ucuz modellerde 12V ripple ve zayıf transient tepkisiyle GPU kararlılığını bozduğu mağaza tuzağı analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-17T05:53:01+03:00",
       "dilim": "08:15",
@@ -151,20 +165,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Laptoplarda aynı GPU modelinde TGP (45W vs 140W) farkının voltaj, 1500 MHz frekans kilidi ve %1 Low FPS üzerindeki olumsuz etkisi analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-16T04:14:45+03:00",
-      "dilim": "01:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797383685"
-      ],
-      "ana_tweetler": [
-        "Snapdragon 8 Elite Extreme sızıntısı: Yonga maliyeti 350 dolara dayandı.\n\n4.6 GHz saat hızı kağıt üzerinde canavar görünse de 16W anlık güç tüketimi, buhar odası yetersiz cihazlarda 45 saniye içinde %40 termal throttling ve 22 ms frametime dalgalanması demek."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Snapdragon 8 Elite Extreme 350 dolar yonga maliyeti sızıntısı, 16W anlık güç çekimi, buhar odası yetersizliğinde 45 saniyede termal throttling ve 22 ms frametime dalgalanması teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
