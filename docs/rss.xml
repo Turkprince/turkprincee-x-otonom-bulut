@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Thu, 17 Dec 2026 16:47:41 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:27:58 +0300</lastBuildDate>
+    <item>
+      <title>G-Sync monitörde kare hızını panelin 3 FPS altına sabitlememek akıcılığı yıkar.
+
+144 Hz&#x27;de FPS 144&#x27;e ulaştığında VRR devreden çıkar, V-Sync kuyruğu şişer ve frametime 6.9 ms&#x27;den 22 ms&#x27;ye fırlar.
+
+Sürücüden 141 FPS sınırı ve Reflex açmak %1 Low stabilitesini korur.</title>
+      <description>G-Sync monitörde kare hızını panelin 3 FPS altına sabitlememek akıcılığı yıkar.
+
+144 Hz&#x27;de FPS 144&#x27;e ulaştığında VRR devreden çıkar, V-Sync kuyruğu şişer ve frametime 6.9 ms&#x27;den 22 ms&#x27;ye fırlar.
+
+Sürücüden 141 FPS sınırı ve Reflex açmak %1 Low stabilitesini korur.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797521278</guid>
+      <pubDate>Thu, 17 Dec 2026 18:27:58 +0300</pubDate>
+    </item>
     <item>
       <title>Intel Nova Lake sızıntısındaki 144 MB BFC cache mimarisi AMD X3D üstünlüğünü kırmak için tasarlanıyor. Fakat ring bus gecikmesi düşmezse yüksek L3 boyutu %1 Low FPS değerlerinde beklenen sıçramayı yaratamayabilir.</title>
       <description>Intel Nova Lake sızıntısındaki 144 MB BFC cache mimarisi AMD X3D üstünlüğünü kırmak için tasarlanıyor. Fakat ring bus gecikmesi düşmezse yüksek L3 boyutu %1 Low FPS değerlerinde beklenen sıçramayı yaratamayabilir.</description>
@@ -210,20 +224,6 @@ TMR sensörler, Hall Effect&#x27;e göre 10 kat az güç harcayıp 0.05 mm hassa
 TMR sensörler, Hall Effect&#x27;e göre 10 kat az güç harcayıp 0.05 mm hassasiyet sunuyor. Asıl soru: 15-28W TDP bandında Arc G3, Z2 Extreme&#x27;in %1 Low FPS değerini yakalayabilecek mi?</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797287934</guid>
       <pubDate>Tue, 15 Dec 2026 01:38:54 +0300</pubDate>
-    </item>
-    <item>
-      <title>Colorful X870E ile DDR5-10600 desteği gelse de AM5 mimarisinde asıl sınır bellek denetleyicisi.
-
-6000 MHz CL30 ile 1:1 UCLK (62 ns) mi, yoksa 8000+ MHz ile 1:2 modda 120 GB/s bant genişliği ama 74 ns gecikme mi?
-
-Oyunlarda kararlı %1 Low FPS için tercihiniz hangisi?</title>
-      <description>Colorful X870E ile DDR5-10600 desteği gelse de AM5 mimarisinde asıl sınır bellek denetleyicisi.
-
-6000 MHz CL30 ile 1:1 UCLK (62 ns) mi, yoksa 8000+ MHz ile 1:2 modda 120 GB/s bant genişliği ama 74 ns gecikme mi?
-
-Oyunlarda kararlı %1 Low FPS için tercihiniz hangisi?</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797243241</guid>
-      <pubDate>Mon, 14 Dec 2026 13:14:01 +0300</pubDate>
     </item>
   </channel>
 </rss>
