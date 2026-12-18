@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Fri, 18 Dec 2026 16:31:10 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:13:13 +0300</lastBuildDate>
+    <item>
+      <title>VRAM sınırına dayandığınız an oyun çökmez; GPU, dokuları PCIe üzerinden sistem RAM&#x27;ine taşır.
+
+Sonuç: 14 GB/s veri yolu darboğazı, 14 ms olan frametime değerinin anlık 95 ms&#x27;ye fırlaması ve %1 Low FPS&#x27;in çöküşü.
+
+Doku kalitesini bir kademe kısmak akıcılığı kurtarır.</title>
+      <description>VRAM sınırına dayandığınız an oyun çökmez; GPU, dokuları PCIe üzerinden sistem RAM&#x27;ine taşır.
+
+Sonuç: 14 GB/s veri yolu darboğazı, 14 ms olan frametime değerinin anlık 95 ms&#x27;ye fırlaması ve %1 Low FPS&#x27;in çöküşü.
+
+Doku kalitesini bir kademe kısmak akıcılığı kurtarır.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797606793</guid>
+      <pubDate>Fri, 18 Dec 2026 18:13:13 +0300</pubDate>
+    </item>
     <item>
       <title>Piyasaya yeni sürülen Triple Mode QD-OLED monitörlerde çözünürlük düşürerek Hz artırma pazarlaması, piksel yoğunluğu ve ölçekleme kusurlarını beraberinde getiriyor.</title>
       <description>Piyasaya yeni sürülen Triple Mode QD-OLED monitörlerde çözünürlük düşürerek Hz artırma pazarlaması, piksel yoğunluğu ve ölçekleme kusurlarını beraberinde getiriyor.</description>
@@ -210,20 +224,6 @@ Laptop seçerken GPU adına değil, paneline ve net TGP değerine bakın.</descr
       <description>Oyunlarda 250GB depolama alanı gereksinimi sadece veri boyutu değil, asset streaming darboğazıdır. Düşük IOPS değerli SSD&#x27;ler, open-world sahnelerinde 100ms+ frametime sıçramaları ve %1 Low FPS çöküşü yaratır. NVMe Gen4 şart, SATA ve HDD artık milat.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797347690</guid>
       <pubDate>Tue, 15 Dec 2026 18:14:50 +0300</pubDate>
-    </item>
-    <item>
-      <title>8000 Hz donanım pazarlaması büyük bir illüzyon.
-
-0.125 ms tepki için gelen 8000 USB kesintisi tek çekirdeğe biner. Bu yük frametime çizgisini bozup %1 Low FPS değerini %12 düşürür.
-
-Rekabetçi tarafta 1000 Hz (1 ms) hâlâ en kararlı eşik.</title>
-      <description>8000 Hz donanım pazarlaması büyük bir illüzyon.
-
-0.125 ms tepki için gelen 8000 USB kesintisi tek çekirdeğe biner. Bu yük frametime çizgisini bozup %1 Low FPS değerini %12 düşürür.
-
-Rekabetçi tarafta 1000 Hz (1 ms) hâlâ en kararlı eşik.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797342183</guid>
-      <pubDate>Tue, 15 Dec 2026 16:43:03 +0300</pubDate>
     </item>
   </channel>
 </rss>

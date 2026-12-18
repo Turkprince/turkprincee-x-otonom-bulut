@@ -1349,6 +1349,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "MSI tarafindan duyurulan Triple Mode QD-OLED monitorlerin cozunurluk degisimi ve piksel olcekleme kusurlarinin teknik analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-18T18:13:13+03:00",
+      "dilim": "18:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797606793"
+      ],
+      "ana_tweetler": [
+        "VRAM sınırına dayandığınız an oyun çökmez; GPU, dokuları PCIe üzerinden sistem RAM'ine taşır.\n\nSonuç: 14 GB/s veri yolu darboğazı, 14 ms olan frametime değerinin anlık 95 ms'ye fırlaması ve %1 Low FPS'in çöküşü.\n\nDoku kalitesini bir kademe kısmak akıcılığı kurtarır."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Oyunlarda VRAM aşımı durumunda PCIe üzerinden sistem belleğine doku taşması (paging), 95 ms frametime sıçraması ve %1 Low FPS çöküşünün teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-18T16:31:10+03:00",
-  "durum": "Aktif — Son yayın: 16:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-18T18:13:13+03:00",
+  "durum": "Aktif — Son yayın: 18:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -23,6 +23,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-18T18:13:13+03:00",
+      "dilim": "18:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797606793"
+      ],
+      "ana_tweetler": [
+        "VRAM sınırına dayandığınız an oyun çökmez; GPU, dokuları PCIe üzerinden sistem RAM'ine taşır.\n\nSonuç: 14 GB/s veri yolu darboğazı, 14 ms olan frametime değerinin anlık 95 ms'ye fırlaması ve %1 Low FPS'in çöküşü.\n\nDoku kalitesini bir kademe kısmak akıcılığı kurtarır."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Oyunlarda VRAM aşımı durumunda PCIe üzerinden sistem belleğine doku taşması (paging), 95 ms frametime sıçraması ve %1 Low FPS çöküşünün teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-18T16:31:10+03:00",
       "dilim": "16:30",
@@ -151,20 +165,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Anakartlarda pazarlanan faz sayısı yanılgısı; ucuz ayrık MOSFET yapısının 95°C sıcaklıkta VRM throttling ile CPU'yu 65W'a kilitlemesi ve DrMOS gereksinimi analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-17T00:57:10+03:00",
-      "dilim": "01:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797458230"
-      ],
-      "ana_tweetler": [
-        "RTX 5090 güç krizinde yeni perde: Bu kez GPU tarafı değil, doğrudan PSU tarafındaki çift 8-pin soket eridi.\n\n600W tepe yükünde terminal başına 9.2A akım ve mikron düzeyindeki gevşeklik, kontak direncini artırarak Joule ısınmasıyla konnektörü plastiğe kaynaklıyor."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "RTX 5090 güç tüketiminde GPU soketi yerine PSU tarafındaki modüler çift 8-pin konnektörün erimesi; 600W yük altında 9.2A terminal akımı, kontak direnci ve Joule ısınması arızası teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
