@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-18T00:34:00+03:00",
-  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-18T14:26:25+03:00",
+  "durum": "Aktif — Son yayın: 15:00 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -23,6 +23,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-18T14:26:25+03:00",
+      "dilim": "15:00",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797593185"
+      ],
+      "ana_tweetler": [
+        "İndirimdeki TV'de '120 Motion Rate' yazması panelin 120Hz olduğu anlamına gelmez.\n\nPanel yerel 60Hz'dir; araya siyah kare (BFI) atar. VRR ve FRL olmadan 120 FPS alamazsınız; sisteme 16 ms giriş gecikmesi biner.\n\nYazılımsal hıza değil, yerel panel tazelemesine bakın."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "İndirimdeki TV modellerinde Motion Rate 120 etiketinin yerel 60Hz panel, BFI titremesi ve 16 ms ek giriş gecikmesi tuzağı teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-18T00:34:00+03:00",
       "dilim": "01:30",
@@ -151,25 +165,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Ağ bağdaştırıcısında Interrupt Moderation (Kesme Denetimi) kapatılarak paket kuyruğu ve ping jitterının önlenmesi mikro ipucu; yarın 09:30 Zen 6 mobil güç verimliliği analizi açık döngüsü.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-16T20:40:42+03:00",
-      "dilim": "20:30",
-      "aksiyon_tipi": "flood",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797442842"
-      ],
-      "ana_tweetler": [
-        "1/ Oyun sistemlerinde 32 GB DDR5 bellek alırken yapılan en büyük hata, sadece MHz değerine bakıp gecikme sürelerini ve çip kalitesini es geçmektir. Saf frekans her zaman akıcı performans sunmaz.",
-        "2/ 6400 MHz CL32 bir kit ile 6000 MHz CL30 bir kit kağıt üstünde yakın görünür, ancak gerçek nanosaniye gecikmesi hesaplandığında oyun içi %1 Low FPS değerleri tamamen değişir.",
-        "3/ AMD AM5 platformunda Infinity Fabric (FCLK) ve bellek denetleyicisi (UCLK) oranını 1:1 tutmak, bellek bant genişliğinden ziyade frametime dalgalanmalarını sıfırlayan kritik etkendir.",
-        "4/ X870E veya B650 anakartlarda EXPO profili açıldığında voltaj seçimine dikkat edilmelidir. Yüksek SoC voltajı hem bellek kontrolcüsünü ısınmaya zorlar hem de silikon ömrünü kısaltır.",
-        "5/ Piyasadaki hazır sistemlerde maliyeti düşürmek için CL46 JEDEC bellekler kullanılır. Bu ucuz modüller 85 ns gecikmeyle ağır sahnelerde mikro takılmalara ve kare düşüşlerine yol açar.",
-        "6/ Donanım yatırımınızın karşılığını almak istiyorsanız, sadece toplam RAM kapasitesine değil; çip üreticisine, alt zamanlamalara ve gerçek dünya gecikme testlerine mutlaka odaklanın."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "DDR5 bellek seçiminde MHz odaklı yanılgılar, nanosaniye gecikme süreleri, FCLK/UCLK 1:1 oranı ve %1 Low FPS üzerindeki teknik etkileri.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

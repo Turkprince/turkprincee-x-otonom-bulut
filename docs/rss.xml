@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Fri, 18 Dec 2026 00:34:00 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:26:25 +0300</lastBuildDate>
+    <item>
+      <title>İndirimdeki TV&#x27;de &#x27;120 Motion Rate&#x27; yazması panelin 120Hz olduğu anlamına gelmez.
+
+Panel yerel 60Hz&#x27;dir; araya siyah kare (BFI) atar. VRR ve FRL olmadan 120 FPS alamazsınız; sisteme 16 ms giriş gecikmesi biner.
+
+Yazılımsal hıza değil, yerel panel tazelemesine bakın.</title>
+      <description>İndirimdeki TV&#x27;de &#x27;120 Motion Rate&#x27; yazması panelin 120Hz olduğu anlamına gelmez.
+
+Panel yerel 60Hz&#x27;dir; araya siyah kare (BFI) atar. VRR ve FRL olmadan 120 FPS alamazsınız; sisteme 16 ms giriş gecikmesi biner.
+
+Yazılımsal hıza değil, yerel panel tazelemesine bakın.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797593185</guid>
+      <pubDate>Fri, 18 Dec 2026 14:26:25 +0300</pubDate>
+    </item>
     <item>
       <title>NVIDIA PhysX&#x27;in 15 yıllık tek çekirdek darboğazı açık kaynak UnhobbleX ile kırıldı.
 
@@ -214,20 +228,6 @@ Saniyede 7000 MB/s okuma diyen pazarlama etiketlerine kanmayın; 4K doku sıkı�
 Saniyede 7000 MB/s okuma diyen pazarlama etiketlerine kanmayın; 4K doku sıkıştırma algoritmaları ve zayıf rastgele okuma IOPS değerleri asıl takılma sebebidir.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797336961</guid>
       <pubDate>Tue, 15 Dec 2026 15:16:01 +0300</pubDate>
-    </item>
-    <item>
-      <title>220W tepe yükündeki modern bir CPU için sistem kuruyorsunuz.
-
-Pompa arızası, sızıntı ve sıvı buharlaşması riskine rağmen 360mm AIO mu; 3-5°C daha sıcak çalışan sıfır riskli çift kule hava soğutma mı?
-
-Hangisi daha rasyonel?</title>
-      <description>220W tepe yükündeki modern bir CPU için sistem kuruyorsunuz.
-
-Pompa arızası, sızıntı ve sıvı buharlaşması riskine rağmen 360mm AIO mu; 3-5°C daha sıcak çalışan sıfır riskli çift kule hava soğutma mı?
-
-Hangisi daha rasyonel?</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797329103</guid>
-      <pubDate>Tue, 15 Dec 2026 13:05:03 +0300</pubDate>
     </item>
   </channel>
 </rss>
