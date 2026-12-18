@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Fri, 18 Dec 2026 23:11:35 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:21:03 +0300</lastBuildDate>
+    <item>
+      <title>Çin&#x27;de sızan yeni RTX 3070 Ti kartlarda GA104 yerine devasa GA102 (3080 Ti) silikonu çıktı.
+
+Kusurlu 628 mm² kalıp 6144 CUDA ve 256-bit veri yoluna budanmış. Artan transistör alanı sızıntı akımı yaratsa da geniş die yüzeyi hotspot sıcaklığını 6-8°C aşağı çekiyor.</title>
+      <description>Çin&#x27;de sızan yeni RTX 3070 Ti kartlarda GA104 yerine devasa GA102 (3080 Ti) silikonu çıktı.
+
+Kusurlu 628 mm² kalıp 6144 CUDA ve 256-bit veri yoluna budanmış. Artan transistör alanı sızıntı akımı yaratsa da geniş die yüzeyi hotspot sıcaklığını 6-8°C aşağı çekiyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797628863</guid>
+      <pubDate>Sat, 19 Dec 2026 00:21:03 +0300</pubDate>
+    </item>
     <item>
       <title>NVIDIA Denetim Masası&#x27;nda Shader Cache boyutunu &#x27;Varsayılan&#x27; yerine &#x27;10 GB&#x27; yapın.
 
@@ -218,20 +228,6 @@ Yazılımda site adının geçmesi; test deseninde ABL limitini esnetip yüksek 
 Yazılımda site adının geçmesi; test deseninde ABL limitini esnetip yüksek nit verirken, normal yayında parlaklığı kısmak demek. TV&#x27;lerde de benchmark hilesi devri başladı.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797403920</guid>
       <pubDate>Wed, 16 Dec 2026 09:52:00 +0300</pubDate>
-    </item>
-    <item>
-      <title>Aynı GPU etiketine aldanmayın.
-
-140W ile 45W RTX 4060 arasında %35 saf FPS farkı var. Kırpılmış 45W GPU&#x27;lar 0.85V altına kilitlenir, frekans 1500 MHz&#x27;e çakılır ve %1 Low FPS çöker.
-
-Laptop seçerken GPU adına değil, paneline ve net TGP değerine bakın.</title>
-      <description>Aynı GPU etiketine aldanmayın.
-
-140W ile 45W RTX 4060 arasında %35 saf FPS farkı var. Kırpılmış 45W GPU&#x27;lar 0.85V altına kilitlenir, frekans 1500 MHz&#x27;e çakılır ve %1 Low FPS çöker.
-
-Laptop seçerken GPU adına değil, paneline ve net TGP değerine bakın.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797389305</guid>
-      <pubDate>Wed, 16 Dec 2026 05:48:25 +0300</pubDate>
     </item>
   </channel>
 </rss>

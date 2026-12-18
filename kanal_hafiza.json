@@ -1369,6 +1369,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "NVIDIA Shader Cache boyutunu 10 GB yaparak shader yeniden derleme kaynaklı frametime sıçramalarını ve %1 Low FPS düşüşünü önleme mikro ipucu; yarın 09:30 22 çekirdekli AMD Medusa Point Zen 6 APU mimarisi açık döngüsü.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-19T00:21:03+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797628863"
+      ],
+      "ana_tweetler": [
+        "Çin'de sızan yeni RTX 3070 Ti kartlarda GA104 yerine devasa GA102 (3080 Ti) silikonu çıktı.\n\nKusurlu 628 mm² kalıp 6144 CUDA ve 256-bit veri yoluna budanmış. Artan transistör alanı sızıntı akımı yaratsa da geniş die yüzeyi hotspot sıcaklığını 6-8°C aşağı çekiyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "RTX 3070 Ti modellerinde GA104 yerine devasa GA102 (RTX 3080 Ti) silikonu kullanılması, 628 mm² kalıbın 6144 CUDA ve 256-bit veri yoluna budanması, sızıntı akımı ve die yüzeyi kaynaklı hotspot termal düşüşü teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
