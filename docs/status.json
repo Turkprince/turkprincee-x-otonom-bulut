@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-18T14:26:25+03:00",
-  "durum": "Aktif — Son yayın: 15:00 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-18T16:31:10+03:00",
+  "durum": "Aktif — Son yayın: 16:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -23,6 +23,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-18T16:31:10+03:00",
+      "dilim": "16:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797600670"
+      ],
+      "ana_tweetler": [
+        "Piyasaya yeni sürülen Triple Mode QD-OLED monitörlerde çözünürlük düşürerek Hz artırma pazarlaması, piksel yoğunluğu ve ölçekleme kusurlarını beraberinde getiriyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "MSI tarafindan duyurulan Triple Mode QD-OLED monitorlerin cozunurluk degisimi ve piksel olcekleme kusurlarinin teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-18T14:26:25+03:00",
       "dilim": "15:00",
@@ -151,20 +165,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "RTX 5090 güç tüketiminde GPU soketi yerine PSU tarafındaki modüler çift 8-pin konnektörün erimesi; 600W yük altında 9.2A terminal akımı, kontak direnci ve Joule ısınması arızası teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-16T22:07:50+03:00",
-      "dilim": "23:15",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797448070"
-      ],
-      "ana_tweetler": [
-        "Ethernet kartınızda 'Kesme Denetimi'ni (Interrupt Moderation) kapatın.\n\nWindows paketleri kuyrukta toplamak yerine anında işler; jitter ve anlık ping sıçraması kesilir.\n\nYarın 09:30'da Zen 6 mimarisinin mobil güç verimliliği sıçramasını parçalayacağız."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Ağ bağdaştırıcısında Interrupt Moderation (Kesme Denetimi) kapatılarak paket kuyruğu ve ping jitterının önlenmesi mikro ipucu; yarın 09:30 Zen 6 mobil güç verimliliği analizi açık döngüsü.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
