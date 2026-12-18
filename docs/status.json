@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-18T20:49:46+03:00",
-  "durum": "Aktif — Son yayın: 20:30 (flood)",
+  "guncellenme_tsi": "2026-12-18T23:11:35+03:00",
+  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -20,9 +20,30 @@
       "soz_verilen_konu": "Windows 11 Bellek Bütünlüğü (HVCI/VBS) kapatılarak %1 Low FPS düşüşünün önlenmesi mikro ipucu; yarın 09:30 sızan 3+4+1 Snapdragon Coast mimarisi IPC ve termal analiz açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1797538274",
       "tamamlandi": false
+    },
+    {
+      "hedef_tarih": "2026-12-19",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "NVIDIA Shader Cache boyutunu 10 GB yaparak shader yeniden derleme kaynaklı frametime sıçramalarını ve %1 Low FPS düşüşünü önleme mikro ipucu; yarın 09:30 22 çekirdekli AMD Medusa Point Zen 6 APU mimarisi açık döngüsü.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1797624695",
+      "tamamlandi": false
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-18T23:11:35+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797624695"
+      ],
+      "ana_tweetler": [
+        "NVIDIA Denetim Masası'nda Shader Cache boyutunu 'Varsayılan' yerine '10 GB' yapın.\n\nÖnbellek dolunca shader'ların diskte yeniden derlenmesi frametime sıçraması ve %1 Low FPS çöküşü yaratır.\n\nYarın 09:30'da 22 çekirdekli AMD Medusa Point Zen 6 APU mimarisini inceliyoruz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "NVIDIA Shader Cache boyutunu 10 GB yaparak shader yeniden derleme kaynaklı frametime sıçramalarını ve %1 Low FPS düşüşünü önleme mikro ipucu; yarın 09:30 22 çekirdekli AMD Medusa Point Zen 6 APU mimarisi açık döngüsü.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-18T20:49:46+03:00",
       "dilim": "20:30",
@@ -156,20 +177,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Intel Nova Lake 144 MB BFC cache yapısı ve ring bus gecikmesinin %1 Low FPS üzerindeki teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-17T14:46:41+03:00",
-      "dilim": "15:00",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797508001"
-      ],
-      "ana_tweetler": [
-        "80 Plus Gold etiketi kalite göstergesi değildir; sadece şebeke verimliliğidir.\n\nUcuz Gold PSU'larda 12V ripple 100 mV üstüne çıkar, ani transient yükte voltaj sarkar.\n\nGPU ömrünü logo değil; düşük ripple, sıkı voltaj regülasyonu ve OCP koruması belirler."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Güç kaynaklarında 80 Plus Gold etiketinin sadece verimlilik olduğu, ucuz modellerde 12V ripple ve zayıf transient tepkisiyle GPU kararlılığını bozduğu mağaza tuzağı analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
