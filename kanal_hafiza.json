@@ -156,28 +156,16 @@
       "soz_verilen_konu": "NVIDIA Shader Cache boyutunu 10 GB yaparak shader yeniden derleme kaynaklı frametime sıçramalarını ve %1 Low FPS düşüşünü önleme mikro ipucu; yarın 09:30 22 çekirdekli AMD Medusa Point Zen 6 APU mimarisi açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1797624695",
       "tamamlandi": false
+    },
+    {
+      "hedef_tarih": "2026-12-20",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "Windows Hızlı Başlatma (Fast Startup) kaynaklı kernel uptime birikimi, DPC gecikmesi ve frametime dalgalanması mikro ipucu; yarın 09:30 Tandem WOLED panel 1.700 nit tepe parlaklığı ve ABL kısıtlaması analizi açık döngüsü.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1797708320",
+      "tamamlandi": false
     }
   ],
   "son_14_gun_konu_hafizasi": [
-    {
-      "tarih_tsi": "2026-12-05T20:27:32+03:00",
-      "dilim": "20:30",
-      "aksiyon_tipi": "flood",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796491652"
-      ],
-      "ana_tweetler": [
-        "1/ Dizüstü bilgisayar alırken 140W GPU etiketine aldanmak en büyük donanım tuzaklarından biri.\n\nÜreticiler kutuya 140W TGP yazsa da modern mobil GPU'lar silikon voltaj limiti (VRel) nedeniyle 100-105W üzerinde tek bir FPS bile kazandırmıyor.",
-        "2/ Mobil GPU mimarilerinde üretici voltajı 0.95V civarında kilitler.\n\nSaat frekansı eğrisi bu voltaj sınırına çarptığında, fazladan verilen her 35-40 Watt güç frekansa değil, yalnızca saf ısı enerjisine dönüşür. Frametime grafiği ise yerinde sayar.",
-        "3/ İşin daha vahim kısmı: Dynamic Boost mekanizması.\n\nGPU'ya 140W basabilmek için CPU'nun güç bütçesinden 25W çalınır. CPU 45W'tan 20W'a düştüğünde saat hızı 1.8 GHz'e çakılır; bu da oyunlarda %1 Low FPS değerinde %35 çöküş ve mikro takılma yaratır.",
-        "4/ Üstelik kasa içi termal doyum 15 dakika içinde 86°C GPU hotspot sıcaklığına ulaşır.\n\nKart frekansı koruyamaz, termal koruma devreye girer ve 140W olarak pazarlanan çip, 75W seviyesine kadar kısılır (thermal throttling).",
-        "5/ Gerçek optimizasyon: VBIOS üzerinden kartı 95W-100W aralığına limitleyip 0.875V civarında undervolt yapmak.\n\nSıcaklık 14°C düşer, fan gürültüsü yarıya iner, CPU güç bütçesini geri alır ve %1 Low FPS dip yapmak yerine taş gibi sabit kalır.",
-        "6/ Dizüstü oyun sistemi seçerken TGP tavanına değil, soğutma bloğunun buhar odası (vapor chamber) kalitesine ve CPU/GPU ortak güç paylaşım algoritmasına bakın.\n\n2000 MHz frekansı 100W'ta koruyan bir makine, 140W'ta throttling yaşayan cihazı ezer geçer."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Mobil GPU'larda 140W TGP pazarlaması, VRel voltaj sınırı, Dynamic Boost kaynaklı CPU darboğazı, termal throttling ve %1 Low FPS optimizasyonu analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
     {
       "tarih_tsi": "2026-12-05T23:25:34+03:00",
       "dilim": "23:15",
@@ -1406,6 +1394,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Sıvı soğutma montajında aşırı ve dengesiz vida torkunun soket PCB bükülmesi, bellek kanalı çöküşü, PCIe veri yolu şerit düşüşü ve macun pump-out termal sorunu teknik rehberi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-19T22:25:20+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797708320"
+      ],
+      "ana_tweetler": [
+        "Windows Hızlı Başlatma açıksa sistem tam kapanmaz, çekirdek uyutulur. Biriken uptime DPC gecikmesini artırıp frametime kararlılığını bozar. Denetim Masasından kapatın.\n\nYarın 09:30'da 1.700 nit vadeden Tandem WOLED panellerin agresif ABL gerçeğini inceliyoruz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Windows Hızlı Başlatma (Fast Startup) kaynaklı kernel uptime birikimi, DPC gecikmesi ve frametime dalgalanması mikro ipucu; yarın 09:30 Tandem WOLED panel 1.700 nit tepe parlaklığı ve ABL kısıtlaması analizi açık döngüsü.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
