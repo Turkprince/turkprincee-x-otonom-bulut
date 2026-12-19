@@ -1374,6 +1374,20 @@
       ],
       "konu_ozeti": "İkinci el amiral gemisi ekran kartlarında madencilik yıpranması, FurMark test manipülasyonu ve VRAM sıcaklık testleri odaklı anket çalışması.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-19T15:57:08+03:00",
+      "dilim": "15:00",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797685028"
+      ],
+      "ana_tweetler": [
+        "İndirimdeki monitörde DisplayHDR 400 logosu tam bir pazarlama tuzağıdır.\n\nSıfır yerel karartma (local dimming) ve edge-lit yapıyla 350 nit panel, HDR açınca siyahları griye (0.35 nit) boğar. Kontrast 1000:1 sınırına takılır; parlak sahneler patlar, dinamik aralık çöker."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Monitörlerde DisplayHDR 400 etiketinin sıfır yerel karartma (local dimming) ve edge-lit panel nedeniyle 0.35 nit gri siyahlar üretmesi, kontrastın 1000:1 seviyesinde kalarak dinamik aralığı çökertmesi mağaza tuzağı analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
