@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-19T22:25:20+03:00",
-  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-20T02:15:04+03:00",
+  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -37,6 +37,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-20T02:15:04+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797722104"
+      ],
+      "ana_tweetler": [
+        "Radeon RX 7000 serisinde Adrenalin 26.12.1 sürücüsü, donanım hızlandırmalı video oynatımda kare döngülerine ve %1 Low FPS çöküşlerine yol açıyor.\n\nSorun tarayıcı tabanlı video çözme kuyruğunu kilitliyor. Eski sürücüye dönün."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Radeon RX 7000 serisinde Adrenalin 26.12.1 sürücüsünün donanım hızlandırmalı video oynatmada yarattığı kare takılmaları ve %1 Low FPS teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-19T22:25:20+03:00",
       "dilim": "23:15",
@@ -176,20 +190,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Oyunlarda Frame Generation (DLSS 3 / FSR 3) mimarisi; yapay ara kare tampon kuyrugu, Reflex sinirlari, 35 FPS'ten 70 FPS'e cikarken olusan ~45 ms girdi gecikmesi (input lag) ve 60 FPS dogal taban kurali teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-18T18:13:13+03:00",
-      "dilim": "18:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797606793"
-      ],
-      "ana_tweetler": [
-        "VRAM sınırına dayandığınız an oyun çökmez; GPU, dokuları PCIe üzerinden sistem RAM'ine taşır.\n\nSonuç: 14 GB/s veri yolu darboğazı, 14 ms olan frametime değerinin anlık 95 ms'ye fırlaması ve %1 Low FPS'in çöküşü.\n\nDoku kalitesini bir kademe kısmak akıcılığı kurtarır."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Oyunlarda VRAM aşımı durumunda PCIe üzerinden sistem belleğine doku taşması (paging), 95 ms frametime sıçraması ve %1 Low FPS çöküşünün teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
