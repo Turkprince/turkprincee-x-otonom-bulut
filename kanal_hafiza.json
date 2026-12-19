@@ -160,20 +160,6 @@
   ],
   "son_14_gun_konu_hafizasi": [
     {
-      "tarih_tsi": "2026-12-05T18:58:33+03:00",
-      "dilim": "18:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796486313"
-      ],
-      "ana_tweetler": [
-        "144 FPS almak akıcı oynadığınız anlamına gelmez.\n\nHyper-Threading açıkken aynı fiziksel çekirdeği paylaşan mantıksal thread'ler, L3 önbellek çekişmesiyle frametime'ı 6.9 ms'den 22 ms'ye fırlatır.\n\nSMT'yi kapatmak ortalama FPS'i %3 düşürür ama %1 Low'u %18 toparlar."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Hyper-Threading ve SMT'nin L3 önbellek çekişmesi yaratarak frametime dalgalanmasını 22 ms'ye fırlatması, kapatıldığında %1 Low FPS değerini %18 toparlaması teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
       "tarih_tsi": "2026-12-05T20:27:32+03:00",
       "dilim": "20:30",
       "aksiyon_tipi": "flood",
@@ -1401,6 +1387,25 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Oyun içi motor FPS kısıtlamasında sleep döngüsünün 2-3 ms frametime jitter yaratması ve RTSS hibrit bekleme döngüsü ile CPU-GPU render senkronunun %1 Low FPS'i düzeltmesi teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-19T20:00:17+03:00",
+      "dilim": "20:30",
+      "aksiyon_tipi": "flood",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797699617"
+      ],
+      "ana_tweetler": [
+        "1/ Sıvı soğutma bloğunu anakarta aşırı sıkmak soğutmayı iyileştirmez; aksine PCIe şeritlerinizi ve bellek kanallarınızı felç edebilir.\n\nMontaj vidasını 0.6 Nm tork üzerine zorlamak, modern işlemci soketlerinde donanımsal felaketlere zemin hazırlar.",
+        "2/ LGA soketlerde işlemci zemininde 1700'den fazla hassas pin bulunur. Soğutucu bloğun vidalarını yay mekanizması olmadan dengesiz sıktığınızda, soket tabanına uygulanan asimetrik dikey yük CPU alt PCB tabakasını mikro ölçekte büker.",
+        "3/ Bu mikroskobik bükülme ilk olarak bellek kontrolcüsü (IMC) pinlerini vurur. Sistemin aniden çift kanaldan tek kanala düşmesi veya DDR5 XMP/EXPO profilinde rastgele mavi ekranlar vermesinin ardındaki gizli sebep çoğu zaman dengesiz blok torkudur.",
+        "4/ Baskının ikinci kurbanı doğrudan CPU'ya bağlı ilk PCIe x16 veri yoludur. Soket temas direncinin bozulmasıyla ekran kartı PCIe 4.0 x16 yerine x8 hatta x4 moduna geriler. Bu da yüksek veri trafiğinde frametime sıçramalarına yol açar.",
+        "5/ Termal tarafta ise aşırı yüzey basıncı, IHS ile soğutucu taban arasındaki termal macunu dışarı iter (pump-out etkisi). Merkezde macunsuz kalan mikroskobik hava boşlukları, 200W+ anlık yüklerde çekirdek sıcaklığını 100°C termal sınıra fırlatır.",
+        "6/ Çözüm: Çapraz vidalama kuralına uyun ve yaylı bağlantı vidalarını motor sıkar gibi değil, direnç hissettiğiniz anda parmak ucuyla yarım tur daha çevirip bırakın. Soğutmayı sağlayan aşırı tork değil, homojen dağılmış yüzey temasıdır."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Sıvı soğutma montajında aşırı ve dengesiz vida torkunun soket PCB bükülmesi, bellek kanalı çöküşü, PCIe veri yolu şerit düşüşü ve macun pump-out termal sorunu teknik rehberi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
