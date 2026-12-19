@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-19T17:27:51+03:00",
-  "durum": "Aktif — Son yayın: 16:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-19T18:26:48+03:00",
+  "durum": "Aktif — Son yayın: 18:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -30,6 +30,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-19T18:26:48+03:00",
+      "dilim": "18:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797694008"
+      ],
+      "ana_tweetler": [
+        "Oyun içi FPS limitleyiciler akıcılığı sanıldığı gibi düzeltmez.\n\nÇoğu motor CPU'da 'sleep' çağrısı kullanarak kare üretir; bu da 2-3 ms frametime jitter yaratır.\n\nRTSS hibrit bekleme döngüsüyle CPU-GPU kuyruğunu mikro saniyede senkronlar, %1 Low FPS'i doğrudan kurtarır."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Oyun içi motor FPS kısıtlamasında sleep döngüsünün 2-3 ms frametime jitter yaratması ve RTSS hibrit bekleme döngüsü ile CPU-GPU render senkronunun %1 Low FPS'i düzeltmesi teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-19T17:27:51+03:00",
       "dilim": "16:30",
@@ -164,20 +178,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "İndirimdeki TV modellerinde Motion Rate 120 etiketinin yerel 60Hz panel, BFI titremesi ve 16 ms ek giriş gecikmesi tuzağı teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-18T00:34:00+03:00",
-      "dilim": "01:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797543240"
-      ],
-      "ana_tweetler": [
-        "NVIDIA PhysX'in 15 yıllık tek çekirdek darboğazı açık kaynak UnhobbleX ile kırıldı.\n\nCPU'ya saplanan tek thread yükü modern çoklu çekirdeğe dağıtılıyor.\n\nArkham ve Mafia 2 gibi oyunlarda 40 ms frametime takılması ile %1 Low FPS çöküşü harici GPU olmadan da çözülüyor."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "NVIDIA PhysX tek çekirdek darboğazını çoklu iş parçacığına dağıtan açık kaynak UnhobbleX modu, 40 ms frametime takılması ve %1 Low FPS analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
