@@ -1388,6 +1388,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "Monitörlerde DisplayHDR 400 etiketinin sıfır yerel karartma (local dimming) ve edge-lit panel nedeniyle 0.35 nit gri siyahlar üretmesi, kontrastın 1000:1 seviyesinde kalarak dinamik aralığı çökertmesi mağaza tuzağı analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-19T17:27:51+03:00",
+      "dilim": "16:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797690471"
+      ],
+      "ana_tweetler": [
+        "Apple Silicon'da 200 FPS alsanız bile oyundaki hantallığın sebebi GPU değil.\n\nmacOS Metal yöneticisi zorunlu triple buffer ile 40-50 ms gecikme dayatır.\n\nDirect scanout bypass edilmedikçe Mac'te gerçek rekabetçi tepkisellik imkansız."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Apple Silicon ve macOS üzerinde oyun oynarken Metal pencere yöneticisinin zorunlu triple buffering dayatması nedeniyle oluşan 40-50 ms ek girdi gecikmesi ve direct scanout eksikliği analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }

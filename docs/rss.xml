@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sat, 19 Dec 2026 15:57:08 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:27:51 +0300</lastBuildDate>
+    <item>
+      <title>Apple Silicon&#x27;da 200 FPS alsanız bile oyundaki hantallığın sebebi GPU değil.
+
+macOS Metal yöneticisi zorunlu triple buffer ile 40-50 ms gecikme dayatır.
+
+Direct scanout bypass edilmedikçe Mac&#x27;te gerçek rekabetçi tepkisellik imkansız.</title>
+      <description>Apple Silicon&#x27;da 200 FPS alsanız bile oyundaki hantallığın sebebi GPU değil.
+
+macOS Metal yöneticisi zorunlu triple buffer ile 40-50 ms gecikme dayatır.
+
+Direct scanout bypass edilmedikçe Mac&#x27;te gerçek rekabetçi tepkisellik imkansız.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797690471</guid>
+      <pubDate>Sat, 19 Dec 2026 17:27:51 +0300</pubDate>
+    </item>
     <item>
       <title>İndirimdeki monitörde DisplayHDR 400 logosu tam bir pazarlama tuzağıdır.
 
@@ -218,16 +232,6 @@ VRR alt eşiği 48 Hz olduğundan LFC devreye girse de frametime 33.3 ms&#x27;de
 120 Hz kapsayıcıda 40 FPS modu gelmedikçe, GPU gücü artsa dahi 33 ms girdi gecikmesi ve hareket bulanıklığı çözülmez.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797437294</guid>
       <pubDate>Wed, 16 Dec 2026 19:08:14 +0300</pubDate>
-    </item>
-    <item>
-      <title>GDDR6 bellek maliyetlerinin %20 artmasıyla RX 9000 serisi ekran kartlarında beklenen zam dalgası bütçeleri sarsacak.
-
-Sizce bu maliyet artışı doğrudan son kullanıcıya yansıtılmalı mı yoksa üreticiler kâr marjından mı feragat etmeli?</title>
-      <description>GDDR6 bellek maliyetlerinin %20 artmasıyla RX 9000 serisi ekran kartlarında beklenen zam dalgası bütçeleri sarsacak.
-
-Sizce bu maliyet artışı doğrudan son kullanıcıya yansıtılmalı mı yoksa üreticiler kâr marjından mı feragat etmeli?</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797413277</guid>
-      <pubDate>Wed, 16 Dec 2026 12:27:57 +0300</pubDate>
     </item>
   </channel>
 </rss>
