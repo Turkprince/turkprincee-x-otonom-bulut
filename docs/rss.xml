@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sun, 20 Dec 2026 14:01:24 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:51:46 +0300</lastBuildDate>
+    <item>
+      <title>850 dolarlık hazır sistemlere 4 GB VRAM ve 8 GB RAM koyup &#x27;oyun bilgisayarı&#x27; diye satmak açık bir tuzak.
+
+Windows 11 boşta 4.8 GB bellek yerken oyun açıldığı an veri SSD pagefile kuyruğuna giriyor. Sonuç: %1 Low FPS 6&#x27;ya düşerken 90 ms frametime takılması kaçınılmaz.</title>
+      <description>850 dolarlık hazır sistemlere 4 GB VRAM ve 8 GB RAM koyup &#x27;oyun bilgisayarı&#x27; diye satmak açık bir tuzak.
+
+Windows 11 boşta 4.8 GB bellek yerken oyun açıldığı an veri SSD pagefile kuyruğuna giriyor. Sonuç: %1 Low FPS 6&#x27;ya düşerken 90 ms frametime takılması kaçınılmaz.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797771106</guid>
+      <pubDate>Sun, 20 Dec 2026 15:51:46 +0300</pubDate>
+    </item>
     <item>
       <title>540 Hz e-spor paneli seçerken hangisi asıl avantajı sağlıyor?
 
@@ -214,20 +224,6 @@ Sürücüden 141 FPS sınırı ve Reflex açmak %1 Low stabilitesini korur.</des
       <description>Intel Nova Lake sızıntısındaki 144 MB BFC cache mimarisi AMD X3D üstünlüğünü kırmak için tasarlanıyor. Fakat ring bus gecikmesi düşmezse yüksek L3 boyutu %1 Low FPS değerlerinde beklenen sıçramayı yaratamayabilir.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797515261</guid>
       <pubDate>Thu, 17 Dec 2026 16:47:41 +0300</pubDate>
-    </item>
-    <item>
-      <title>80 Plus Gold etiketi kalite göstergesi değildir; sadece şebeke verimliliğidir.
-
-Ucuz Gold PSU&#x27;larda 12V ripple 100 mV üstüne çıkar, ani transient yükte voltaj sarkar.
-
-GPU ömrünü logo değil; düşük ripple, sıkı voltaj regülasyonu ve OCP koruması belirler.</title>
-      <description>80 Plus Gold etiketi kalite göstergesi değildir; sadece şebeke verimliliğidir.
-
-Ucuz Gold PSU&#x27;larda 12V ripple 100 mV üstüne çıkar, ani transient yükte voltaj sarkar.
-
-GPU ömrünü logo değil; düşük ripple, sıkı voltaj regülasyonu ve OCP koruması belirler.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797508001</guid>
-      <pubDate>Thu, 17 Dec 2026 14:46:41 +0300</pubDate>
     </item>
   </channel>
 </rss>
