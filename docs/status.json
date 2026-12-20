@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-20T17:50:32+03:00",
-  "durum": "Aktif — Son yayın: 18:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-20T20:19:31+03:00",
+  "durum": "Aktif — Son yayın: 20:30 (flood)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -37,6 +37,25 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-20T20:19:31+03:00",
+      "dilim": "20:30",
+      "aksiyon_tipi": "flood",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797787171"
+      ],
+      "ana_tweetler": [
+        "1/ \"0.5 ms tepki süresi\" etiketi saf pazarlama aldatmacasıdır.\n\nMonitör menüsündeki \"En Hızlı\" ayarını açtığınız an piksellere aşırı voltaj basılır; hareketli nesnelerin arkasında parlak beyaz izler (inverse ghosting / overshoot) patlar.",
+        "2/ LCD panellerde piksellerin renk değiştirmesi zaman alır.\n\nÜreticiler bu süreyi kısmak için piksele normalden yüksek voltaj şoku veren Overdrive (RTC - Response Time Compensation) devresini kullanır. Amaç piksel geçiş süresini zorla düşürmektir.",
+        "3/ Doz aşılınca piksel hedeflediği gri tonunu geçer; örneğin 100 parlaklık yerine anlık 160 değerine fırlar.\n\nBuna piksel aşımı (overshoot) denir. Kağıt üstünde 1 ms GtG elde edilir ancak ekranda nesneleri takip eden rahatsız edici çift görüntüler oluşur.",
+        "4/ Hareket netliğinde kritik eşik %15 overshoot sınırıdır.\n\nBu değer aşıldığında panel kağıt üstünde hızlı olsa da gözünüz netlik değil, yüksek kontrastlı iz görür. Üreticinin kutuya yazdığı 0.5 ms metriği yalnızca bu bozuk modda ölçülür.",
+        "5/ VRR (G-Sync/FreeSync) devredeyken risk katlanır.\n\nSabit 165 Hz için optimize edilmiş agresif voltaj, oyun 70 FPS'e gerilediğinde piksellere aşırı gelmeye başlar ve ghosting artar. Çözüm: Yenileme hızına göre voltajı dinamik kısan Variable Overdrive desteğidir.",
+        "6/ Rehber: Monitör OSD menüsünden \"Ultra Fast / En Hızlı\" modunu kapatın.\n\nPaneli daima \"Fast / Normal\" (orta kademe) seviyesinde tutun. 2.5 ms temiz GtG geçişi, overshoot ile bozulmuş sahte 0.5 ms'den her zaman daha yüksek hareket netliği sağlar."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Monitörlerde pazarlanan 0.5 ms / 1 ms tepki süresi aldatmacası, RTC Overdrive voltaj aşımı (overshoot), inverse ghosting kusuru, VRR Variable Overdrive ihtiyacı ve ideal OSD profil seçimi rehberi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-20T17:50:32+03:00",
       "dilim": "18:30",
@@ -171,25 +190,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Monitörlerde DisplayHDR 400 etiketinin sıfır yerel karartma (local dimming) ve edge-lit panel nedeniyle 0.35 nit gri siyahlar üretmesi, kontrastın 1000:1 seviyesinde kalarak dinamik aralığı çökertmesi mağaza tuzağı analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-19T13:59:41+03:00",
-      "dilim": "13:00",
-      "aksiyon_tipi": "anket",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797677981"
-      ],
-      "ana_tweetler": [
-        "İkinci el ekran kartı pazarında madencilikte yıpratılmış ve BIOS modlanarak FurMark testini geçen kartlar risk olmaya devam ediyor. 24 GB VRAM kapasiteli amiral gemisi alırken termal pad aşınması ve VRAM junction sıcaklığı nasıl test edilmeli?"
-      ],
-      "anket_secenekleri": [
-        "Termal kamera kontrolü",
-        "Özel stres testleri",
-        "Sadece sıfır alırım",
-        "Risk almam"
-      ],
-      "konu_ozeti": "İkinci el amiral gemisi ekran kartlarında madencilik yıpranması, FurMark test manipülasyonu ve VRAM sıcaklık testleri odaklı anket çalışması.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

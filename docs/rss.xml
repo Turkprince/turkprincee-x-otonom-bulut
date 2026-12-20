@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sun, 20 Dec 2026 17:50:32 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:19:31 +0300</lastBuildDate>
+    <item>
+      <title>1/ &quot;0.5 ms tepki süresi&quot; etiketi saf pazarlama aldatmacasıdır.
+
+Monitör menüsündeki &quot;En Hızlı&quot; ayarını açtığınız an piksellere aşırı voltaj basılır; hareketli nesnelerin arkasında parlak beyaz izler (inverse ghosting / overshoot) patlar.</title>
+      <description>1/ &quot;0.5 ms tepki süresi&quot; etiketi saf pazarlama aldatmacasıdır.
+
+Monitör menüsündeki &quot;En Hızlı&quot; ayarını açtığınız an piksellere aşırı voltaj basılır; hareketli nesnelerin arkasında parlak beyaz izler (inverse ghosting / overshoot) patlar.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797787171</guid>
+      <pubDate>Sun, 20 Dec 2026 20:19:31 +0300</pubDate>
+    </item>
     <item>
       <title>DirectX 12&#x27;de ReBAR kapalıysa GPU, VRAM&#x27;e 256 MB&#x27;lık dar pencerelerle erişir.
 
@@ -218,20 +228,6 @@ PCIe 4.0 ile 5.0 arasındaki fark pratikte 0.2 saniyeden az. Çünkü oyun motor
 PCIe 4.0 ile 5.0 arasındaki fark pratikte 0.2 saniyeden az. Çünkü oyun motorları ardışık okumayı değil, bambaşka bir metriği zorlar.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797533163</guid>
       <pubDate>Thu, 17 Dec 2026 21:46:03 +0300</pubDate>
-    </item>
-    <item>
-      <title>G-Sync monitörde kare hızını panelin 3 FPS altına sabitlememek akıcılığı yıkar.
-
-144 Hz&#x27;de FPS 144&#x27;e ulaştığında VRR devreden çıkar, V-Sync kuyruğu şişer ve frametime 6.9 ms&#x27;den 22 ms&#x27;ye fırlar.
-
-Sürücüden 141 FPS sınırı ve Reflex açmak %1 Low stabilitesini korur.</title>
-      <description>G-Sync monitörde kare hızını panelin 3 FPS altına sabitlememek akıcılığı yıkar.
-
-144 Hz&#x27;de FPS 144&#x27;e ulaştığında VRR devreden çıkar, V-Sync kuyruğu şişer ve frametime 6.9 ms&#x27;den 22 ms&#x27;ye fırlar.
-
-Sürücüden 141 FPS sınırı ve Reflex açmak %1 Low stabilitesini korur.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797521278</guid>
-      <pubDate>Thu, 17 Dec 2026 18:27:58 +0300</pubDate>
     </item>
   </channel>
 </rss>
