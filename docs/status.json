@@ -1,9 +1,9 @@
 {
-  "guncellenme_tsi": "2026-12-20T22:33:10+03:00",
-  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-21T02:35:18+03:00",
+  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
-  "takipci": 21,
+  "takipci": 22,
   "aktif_faz": 1,
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [
@@ -44,6 +44,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-21T02:35:18+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797809718"
+      ],
+      "ana_tweetler": [
+        "NVIDIA sürücülerinin arka planda SSD üzerine GB'larca gereksiz log yazması, NVMe NAND Flash ömrünü doğrudan tüketiyor.\n\nBoşta duran sistemde bile binlerce IOPS yükü yaratan bu telemetri döngüsü, yazma döngülerini (TBW) hızla harcıyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "NVIDIA sürücülerinin arka planda NVMe SSD'lere aşırı yazma yapması ve TBW ömrünü tüketmesi teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-20T22:33:10+03:00",
       "dilim": "23:15",
@@ -183,20 +197,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Oyun içi motor FPS kısıtlamasında sleep döngüsünün 2-3 ms frametime jitter yaratması ve RTSS hibrit bekleme döngüsü ile CPU-GPU render senkronunun %1 Low FPS'i düzeltmesi teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-19T17:27:51+03:00",
-      "dilim": "16:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797690471"
-      ],
-      "ana_tweetler": [
-        "Apple Silicon'da 200 FPS alsanız bile oyundaki hantallığın sebebi GPU değil.\n\nmacOS Metal yöneticisi zorunlu triple buffer ile 40-50 ms gecikme dayatır.\n\nDirect scanout bypass edilmedikçe Mac'te gerçek rekabetçi tepkisellik imkansız."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Apple Silicon ve macOS üzerinde oyun oynarken Metal pencere yöneticisinin zorunlu triple buffering dayatması nedeniyle oluşan 40-50 ms ek girdi gecikmesi ve direct scanout eksikliği analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

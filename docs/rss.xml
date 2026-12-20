@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sun, 20 Dec 2026 22:33:10 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:35:18 +0300</lastBuildDate>
+    <item>
+      <title>NVIDIA sürücülerinin arka planda SSD üzerine GB&#x27;larca gereksiz log yazması, NVMe NAND Flash ömrünü doğrudan tüketiyor.
+
+Boşta duran sistemde bile binlerce IOPS yükü yaratan bu telemetri döngüsü, yazma döngülerini (TBW) hızla harcıyor.</title>
+      <description>NVIDIA sürücülerinin arka planda SSD üzerine GB&#x27;larca gereksiz log yazması, NVMe NAND Flash ömrünü doğrudan tüketiyor.
+
+Boşta duran sistemde bile binlerce IOPS yükü yaratan bu telemetri döngüsü, yazma döngülerini (TBW) hızla harcıyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797809718</guid>
+      <pubDate>Mon, 21 Dec 2026 02:35:18 +0300</pubDate>
+    </item>
     <item>
       <title>Windows Ayarlar &gt; Oyun &gt; Yakalamalar: &#x27;Arka planda kaydet&#x27;i kapatın. NVMe SSD&#x27;ye sürekli 60 Mbps video tamponu yazılmasını durdurarak IOPS darboğazını ve anlık takılmaları keser.
 
@@ -214,20 +224,6 @@ CPU&#x27;ya saplanan tek thread yükü modern çoklu çekirdeğe dağıtılıyor
 Arkham ve Mafia 2 gibi oyunlarda 40 ms frametime takılması ile %1 Low FPS çöküşü harici GPU olmadan da çözülüyor.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797543240</guid>
       <pubDate>Fri, 18 Dec 2026 00:34:00 +0300</pubDate>
-    </item>
-    <item>
-      <title>Windows 11&#x27;deki Bellek Bütünlüğü (HVCI), sanallaştırma ek yüküyle %1 Low FPS&#x27;i %8&#x27;e kadar budar.
-
-Windows Güvenliği &gt; Çekirdek Yalıtım&#x27;dan kapatın.
-
-Yarın 09:30&#x27;da sızan 3+4+1 Snapdragon mimarisinin IPC ve termal sınırlarını inceliyoruz.</title>
-      <description>Windows 11&#x27;deki Bellek Bütünlüğü (HVCI), sanallaştırma ek yüküyle %1 Low FPS&#x27;i %8&#x27;e kadar budar.
-
-Windows Güvenliği &gt; Çekirdek Yalıtım&#x27;dan kapatın.
-
-Yarın 09:30&#x27;da sızan 3+4+1 Snapdragon mimarisinin IPC ve termal sınırlarını inceliyoruz.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797538274</guid>
-      <pubDate>Thu, 17 Dec 2026 23:11:14 +0300</pubDate>
     </item>
   </channel>
 </rss>
