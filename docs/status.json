@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-20T02:15:04+03:00",
-  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-20T14:01:24+03:00",
+  "durum": "Aktif — Son yayın: 13:00 (anket)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -37,6 +37,25 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-20T14:01:24+03:00",
+      "dilim": "13:00",
+      "aksiyon_tipi": "anket",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797764484"
+      ],
+      "ana_tweetler": [
+        "540 Hz e-spor paneli seçerken hangisi asıl avantajı sağlıyor?\n\n0.03 ms GtG tepki süresiyle sıfır piksel kuyruğu sunan OLED mi, yoksa ULMB/DyAc strobing ile sıfır hareket bulanıklığı (MPRT) ve 500 nit sabit parlaklık sağlayan Fast IPS/TN mi?"
+      ],
+      "anket_secenekleri": [
+        "540Hz OLED (0.03ms GtG)",
+        "Fast IPS/TN + DyAc/ULMB",
+        "1440p 240Hz OLED tercih",
+        "Sonuçları göster"
+      ],
+      "konu_ozeti": "540 Hz e-spor monitörlerinde 0.03 ms GtG OLED piksel yanıt hızı ile DyAc/ULMB arka aydınlatma strobing (MPRT) ve parlaklık dengesi odaklı panel tercihi anketi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-20T02:15:04+03:00",
       "dilim": "01:30",
@@ -171,25 +190,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "NVIDIA Shader Cache boyutunu 10 GB yaparak shader yeniden derleme kaynaklı frametime sıçramalarını ve %1 Low FPS düşüşünü önleme mikro ipucu; yarın 09:30 22 çekirdekli AMD Medusa Point Zen 6 APU mimarisi açık döngüsü.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-18T20:49:46+03:00",
-      "dilim": "20:30",
-      "aksiyon_tipi": "flood",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797616186"
-      ],
-      "ana_tweetler": [
-        "1/ Ekran kartınızda Frame Generation açıp 40 FPS'ten 80 FPS'e çıktığınızda oyunun akıcı değil, aksine hantal hissettirmesi tesadüf değil.\n\nGördüğünüz kare sayısı ikiye katlansa da girdi gecikmeniz (input lag) düşmez; tam tersine artar. Mekanizma nasıl çalışıyor?",
-        "2/ Frame Gen (DLSS 3/FSR 3), GPU'ya yeni bir oyun karesi çizdirmez.\n\nOptik Akış Hızlandırıcısı (OFA), önceden işlenmiş iki kare arasındaki piksel vektörlerini analiz edip araya yapay bir ara kare yerleştirir. Motor seviyesinde yeni bir girdi veya fizik işlenmez.",
-        "3/ Asıl gecikme tuzağı sunum kuyruğunda (presentation queue) başlar.\n\nAraya sahte kare sokmak için GPU, üretilen gerçek kareyi hemen ekrana veremez. Aradaki yapay kare hesaplanana kadar gerçek kare tamponda bekletilir. Bu da sisteme doğrudan 1 tam karelik gecikme ekler.",
-        "4/ Örnek matematik:\nTaban hızınız 35 FPS ise kare süresi (frametime) 28.5 ms'dir.\n\nFrame Gen açtığınızda FPS sayacı 70 gösterir. Ancak fare girdiniz 70 FPS (14.2 ms) hızında değil; 28.5 ms taban gecikmesi artı tampon bekleme süresiyle ~45 ms gecikmeyle oyuna yansır.",
-        "5/ NVIDIA Reflex veya Radeon Anti-Lag bu yüzden zorunludur.\n\nReflex, CPU render kuyruğunu boşaltarak eklenen tampon gecikmesini törpülemeye çalışır. Fakat Reflex bile fiziksel ara kare hesaplama süresini yok edemez; yalnızca hasarı sınırlar.",
-        "6/ Altın kural: Frame Gen bir performans kurtarıcısı değil, hareket netliği (motion clarity) cilasıdır.\n\nTemel kural: Doğal (native) taban hızınız en az 60 FPS vermiyorsa FG açmayın. 60 FPS taban olmadan açılan her yapay kare, nişan almayı çamura batırır."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Oyunlarda Frame Generation (DLSS 3 / FSR 3) mimarisi; yapay ara kare tampon kuyrugu, Reflex sinirlari, 35 FPS'ten 70 FPS'e cikarken olusan ~45 ms girdi gecikmesi (input lag) ve 60 FPS dogal taban kurali teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
