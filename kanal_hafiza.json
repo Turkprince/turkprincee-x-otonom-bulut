@@ -170,6 +170,13 @@
       "soz_verilen_konu": "Windows Game DVR arka plan video kaydının NVMe SSD IOPS yükü ve frametime takılmalarına etkisi mikro ipucu; yarın 09:30 GDDR6 maliyet artışı ve yeni nesil GPU mimarisi analizi açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1797795190",
       "tamamlandi": false
+    },
+    {
+      "hedef_tarih": "2026-12-22",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "Windows Pencereli Oyunlar İyileştirmesi ile Flip Model aktivasyonu ve DWM kaynaklı 16 ms girdi gecikmesinin önlenmesi mikro ipucu; yarın 09:30 donanımsal modlu GA100 silikonu analizi açık döngüsü.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1797882063",
+      "tamamlandi": false
     }
   ],
   "son_14_gun_konu_hafizasi": [
@@ -1406,6 +1413,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "DDR5 bellek fiyatlarının rekor düzeyde artması, tüketici bütçelerine etkisi, IMC voltaj yükü ve %1 Low FPS üzerindeki teknik yansımaları analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-21T22:41:03+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797882063"
+      ],
+      "ana_tweetler": [
+        "Windows Ayarlar > Oyun > Grafik: 'Pencereli oyunlar için iyileştirmeler'i açın. DWM gecikmesini kesip Flip Model'e zorlar, borderless modda 16 ms girdi gecikmesini siler.\n\nYarın 09:30'da $5 Pi ile 112 SM'e açılan GA100 silikonunun voltaj sınırlarını inceliyoruz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Windows Pencereli Oyunlar İyileştirmesi ile Flip Model aktivasyonu ve DWM kaynaklı 16 ms girdi gecikmesinin önlenmesi mikro ipucu; yarın 09:30 donanımsal modlu GA100 silikonu analizi açık döngüsü.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

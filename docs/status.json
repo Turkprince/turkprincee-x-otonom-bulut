@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-21T21:12:13+03:00",
-  "durum": "Aktif — Son yayın: 20:30 (flood)",
+  "guncellenme_tsi": "2026-12-21T22:41:03+03:00",
+  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -41,9 +41,30 @@
       "soz_verilen_konu": "Windows Game DVR arka plan video kaydının NVMe SSD IOPS yükü ve frametime takılmalarına etkisi mikro ipucu; yarın 09:30 GDDR6 maliyet artışı ve yeni nesil GPU mimarisi analizi açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1797795190",
       "tamamlandi": false
+    },
+    {
+      "hedef_tarih": "2026-12-22",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "Windows Pencereli Oyunlar İyileştirmesi ile Flip Model aktivasyonu ve DWM kaynaklı 16 ms girdi gecikmesinin önlenmesi mikro ipucu; yarın 09:30 donanımsal modlu GA100 silikonu analizi açık döngüsü.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1797882063",
+      "tamamlandi": false
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-21T22:41:03+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797882063"
+      ],
+      "ana_tweetler": [
+        "Windows Ayarlar > Oyun > Grafik: 'Pencereli oyunlar için iyileştirmeler'i açın. DWM gecikmesini kesip Flip Model'e zorlar, borderless modda 16 ms girdi gecikmesini siler.\n\nYarın 09:30'da $5 Pi ile 112 SM'e açılan GA100 silikonunun voltaj sınırlarını inceliyoruz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Windows Pencereli Oyunlar İyileştirmesi ile Flip Model aktivasyonu ve DWM kaynaklı 16 ms girdi gecikmesinin önlenmesi mikro ipucu; yarın 09:30 donanımsal modlu GA100 silikonu analizi açık döngüsü.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-21T21:12:13+03:00",
       "dilim": "20:30",
@@ -183,20 +204,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Radeon RX 7000 serisinde Adrenalin 26.12.1 sürücüsünün donanım hızlandırmalı video oynatmada yarattığı kare takılmaları ve %1 Low FPS teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-19T22:25:20+03:00",
-      "dilim": "23:15",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797708320"
-      ],
-      "ana_tweetler": [
-        "Windows Hızlı Başlatma açıksa sistem tam kapanmaz, çekirdek uyutulur. Biriken uptime DPC gecikmesini artırıp frametime kararlılığını bozar. Denetim Masasından kapatın.\n\nYarın 09:30'da 1.700 nit vadeden Tandem WOLED panellerin agresif ABL gerçeğini inceliyoruz."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Windows Hızlı Başlatma (Fast Startup) kaynaklı kernel uptime birikimi, DPC gecikmesi ve frametime dalgalanması mikro ipucu; yarın 09:30 Tandem WOLED panel 1.700 nit tepe parlaklığı ve ABL kısıtlaması analizi açık döngüsü.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
