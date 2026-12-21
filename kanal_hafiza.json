@@ -7,7 +7,7 @@
     "konum": "Türkiye",
     "korumali_hesap_kilidi_acildi": true,
     "katilim_tarihi": "2015-09",
-    "son_takipci_sayisi": 22,
+    "son_takipci_sayisi": 21,
     "aktif_faz": 1,
     "faz_kurallari": {
       "1": "0-2999 takipçi: Saf Büyüme ve Merak. Sıfır satış linki/reklam. Yer imi, RT, yorum, profil ziyareti ve büyük hesaplara değer katan yanıt/alıntı odaklı.",
@@ -173,25 +173,6 @@
     }
   ],
   "son_14_gun_konu_hafizasi": [
-    {
-      "tarih_tsi": "2026-12-07T20:04:38+03:00",
-      "dilim": "20:30",
-      "aksiyon_tipi": "flood",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796663078"
-      ],
-      "ana_tweetler": [
-        "1/ Bellek fiyatları %20 zamlanırken SSD tabanlı KV cache sistemleri konuşuluyor. Donanım pazarındaki bu maliyet dalgası oyun sistemlerini doğrudan vuruyor.",
-        "2/ Samsung'un DRAM fiyat artışları HBM ve DDR5 modüllerini doğrudan etkiliyor. Üreticiler maliyetleri son kullanıcıya yansıtmak için hazırlık yapıyor.",
-        "3/ NVMe SSD üzerine KV cache depolayan yeni altyapılar, HBM bant genişliği darboğazını aşmayı hedefliyor ancak okuma/yazma ömrünü tüketiyor.",
-        "4/ 32 TBW üzeri veri yazma döngüleri, standart tüketici SSD'lerinin NAND flash hücre ömrünü hızla tüketiyor ve TBW sınırını erkenden dolduruyor.",
-        "5/ Sistem toplarken veya yükseltme yaparken DRAM ve SSD seçimi artık sadece performans değil, doğrudan bütçe sürdürülebilirliği meselesidir.",
-        "6/ Önümüzdeki dönemde yüksek kapasiteli RAM almak hayal olabilir. Donanım bütçenizi optimize etmek için mevcut bileşenlerin ömrünü uzatın."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Samsung DRAM fiyat artışları, HBM maliyetleri ve NVMe SSD tabanlı KV cache sistemlerinin NAND flash hücre ömrü ve TBW tüketimi üzerindeki teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
     {
       "tarih_tsi": "2026-12-08T01:13:40+03:00",
       "dilim": "01:30",
@@ -1406,6 +1387,25 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Konsol donanımında doğrudan Windows çalıştırma projelerinin sürücü optimizasyonu eksikliği ve frametime kayıpları üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-21T21:12:13+03:00",
+      "dilim": "20:30",
+      "aksiyon_tipi": "flood",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797876733"
+      ],
+      "ana_tweetler": [
+        "1/ DDR5 bellek fiyatları Almanya pazarında Temmuz 2025 seviyesinin %614 katına ulaşarak tarihi bir eşik atlarken, bu devasa maliyet artışının yeni sistem toplamak isteyen oyuncular üzerindeki yıkıcı etkisini teknik ve ekonomik olarak masaya yatırıyoruz.",
+        "2/ Üreticilerin silikon kalıp üretim maliyetleri ve hammadde darboğazları, bellek kitlerini lüks tüketim malzemesi haline getirdi. 6000 MHz CL30 gibi standart profiller bile bütçeleri zorlarken, DDR5 kapasite artırımı artık ulaşılamaz bir lüks oldu.",
+        "3/ Sadece fiyatlar değil, işlemci bellek denetçilerinin (IMC) bu aşırı maliyetli kitlerle kararlı çalışabilmesi için çektiği voltaj yükü de arttı. 1.45V ve üzeri VDD/VDDQ voltajları, anakart üzerindeki VRM bileşenlerinde ekstra termal ısı birikimine yol açıyor.",
+        "4/ Yüksek bellek maliyeti yüzünden oyuncular hala 16 GB veya tek kanal 8 GB kapasitelere mahkum ediliyor. Bu durum, modern oyun motorlarının talep ettiği VRAM ve sistem belleği taşmalarında %1 Low FPS değerlerini yerle bir eden takılmalara neden oluyor.",
+        "5/ PCIe 5.0 veri yolları ve DirectStorage teknolojileri hızlı depolama sunsa da, sistem belleği darboğazı aşılamadığında frametime grafikleri tamamen bozuluyor. Dar bütçeli sistemlerde bellek maliyeti ekran kartı bütçesini bile geçmeye başladı.",
+        "6/ Sonuç olarak, bellek pazarındaki bu spekülatif fiyat artışları kısa vadede inmeyecek. Sistem toplarken sadece GPU ve CPU odaklı bütçe yapmak yerine, bellek maliyetini ana denklem olarak hesaba katmak artık hayati bir zorunluluk haline geldi."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "DDR5 bellek fiyatlarının rekor düzeyde artması, tüketici bütçelerine etkisi, IMC voltaj yükü ve %1 Low FPS üzerindeki teknik yansımaları analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

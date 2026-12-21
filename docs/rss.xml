@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Mon, 21 Dec 2026 16:13:09 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:12:13 +0300</lastBuildDate>
+    <item>
+      <title>1/ DDR5 bellek fiyatları Almanya pazarında Temmuz 2025 seviyesinin %614 katına ulaşarak tarihi bir eşik atlarken, bu devasa maliyet artışının yeni sistem toplamak isteyen oyuncular üzerindeki yıkıcı etkisini teknik ve ekonomik olarak masaya yatırıyoruz.</title>
+      <description>1/ DDR5 bellek fiyatları Almanya pazarında Temmuz 2025 seviyesinin %614 katına ulaşarak tarihi bir eşik atlarken, bu devasa maliyet artışının yeni sistem toplamak isteyen oyuncular üzerindeki yıkıcı etkisini teknik ve ekonomik olarak masaya yatırıyoruz.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797876733</guid>
+      <pubDate>Mon, 21 Dec 2026 21:12:13 +0300</pubDate>
+    </item>
     <item>
       <title>Konsol donanımını PC&#x27;ye dönüştürme projeleri popülerleşiyor ancak x86 mimarisinde sanallaştırma katmanı olmadan doğrudan Windows çalıştırmak %1 Low FPS değerlerinde devasa kayıplar yaratıyor. Özel sürücü optimizasyonları eksikken frametime dalgalanmaları kaçınılmazdır.</title>
       <description>Konsol donanımını PC&#x27;ye dönüştürme projeleri popülerleşiyor ancak x86 mimarisinde sanallaştırma katmanı olmadan doğrudan Windows çalıştırmak %1 Low FPS değerlerinde devasa kayıplar yaratıyor. Özel sürücü optimizasyonları eksikken frametime dalgalanmaları kaçınılmazdır.</description>
@@ -202,20 +208,6 @@ Doku kalitesini bir kademe kısmak akıcılığı kurtarır.</description>
       <description>Piyasaya yeni sürülen Triple Mode QD-OLED monitörlerde çözünürlük düşürerek Hz artırma pazarlaması, piksel yoğunluğu ve ölçekleme kusurlarını beraberinde getiriyor.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797600670</guid>
       <pubDate>Fri, 18 Dec 2026 16:31:10 +0300</pubDate>
-    </item>
-    <item>
-      <title>İndirimdeki TV&#x27;de &#x27;120 Motion Rate&#x27; yazması panelin 120Hz olduğu anlamına gelmez.
-
-Panel yerel 60Hz&#x27;dir; araya siyah kare (BFI) atar. VRR ve FRL olmadan 120 FPS alamazsınız; sisteme 16 ms giriş gecikmesi biner.
-
-Yazılımsal hıza değil, yerel panel tazelemesine bakın.</title>
-      <description>İndirimdeki TV&#x27;de &#x27;120 Motion Rate&#x27; yazması panelin 120Hz olduğu anlamına gelmez.
-
-Panel yerel 60Hz&#x27;dir; araya siyah kare (BFI) atar. VRR ve FRL olmadan 120 FPS alamazsınız; sisteme 16 ms giriş gecikmesi biner.
-
-Yazılımsal hıza değil, yerel panel tazelemesine bakın.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797593185</guid>
-      <pubDate>Fri, 18 Dec 2026 14:26:25 +0300</pubDate>
     </item>
   </channel>
 </rss>
