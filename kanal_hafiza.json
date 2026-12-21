@@ -174,20 +174,6 @@
   ],
   "son_14_gun_konu_hafizasi": [
     {
-      "tarih_tsi": "2026-12-07T06:51:18+03:00",
-      "dilim": "08:15",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796615478"
-      ],
-      "ana_tweetler": [
-        "Ucuz PCIe 4.0 SSD'lerde 5000 MB/s vaadi pazarlama illüzyonudur.\n\nDRAM önbelleği olmayan disklerde HMB tükenip SLC önbellek dolduğunda yazma hızı 180 MB/s'ye çakılır.\n\nBütçe sistem kurarken salt tepe hızlara değil, TLC NAND ve yerleşik DRAM önbellek varlığına bakın."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "DRAM-less PCIe 4.0 NVMe SSD'lerde HMB ve SLC önbellek dolması sonrası yazma hızının 180 MB/s seviyesine çökmesi ve TLC + yerleşik DRAM önbellek seçimi F/P analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
       "tarih_tsi": "2026-12-07T20:04:38+03:00",
       "dilim": "20:30",
       "aksiyon_tipi": "flood",
@@ -1406,6 +1392,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "NVIDIA sürücülerinin arka planda NVMe SSD'lere aşırı yazma yapması ve TBW ömrünü tüketmesi teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-21T16:13:09+03:00",
+      "dilim": "16:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797858789"
+      ],
+      "ana_tweetler": [
+        "Konsol donanımını PC'ye dönüştürme projeleri popülerleşiyor ancak x86 mimarisinde sanallaştırma katmanı olmadan doğrudan Windows çalıştırmak %1 Low FPS değerlerinde devasa kayıplar yaratıyor. Özel sürücü optimizasyonları eksikken frametime dalgalanmaları kaçınılmazdır."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Konsol donanımında doğrudan Windows çalıştırma projelerinin sürücü optimizasyonu eksikliği ve frametime kayıpları üzerindeki teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
