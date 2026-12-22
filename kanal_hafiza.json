@@ -177,27 +177,16 @@
       "soz_verilen_konu": "Windows Pencereli Oyunlar İyileştirmesi ile Flip Model aktivasyonu ve DWM kaynaklı 16 ms girdi gecikmesinin önlenmesi mikro ipucu; yarın 09:30 donanımsal modlu GA100 silikonu analizi açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1797882063",
       "tamamlandi": false
+    },
+    {
+      "hedef_tarih": "2026-12-23",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "Ağ kartı Energy Efficient Ethernet (EEE) kapatılarak PHY uyku kaynaklı 12 ms ping jitterının önlenmesi mikro ipucu; yarın 09:30 680 Hz Tandem RGB QD-OLED analizi açık döngüsü.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1797966696",
+      "tamamlandi": false
     }
   ],
   "son_14_gun_konu_hafizasi": [
-    {
-      "tarih_tsi": "2026-12-08T19:53:17+03:00",
-      "dilim": "20:30",
-      "aksiyon_tipi": "flood",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796748797"
-      ],
-      "ana_tweetler": [
-        "1/ Donanım dünyasında yeni nesil anakartlar ve işlemciler duyurulurken, soğutucu ve soket uyumluluğu ezberleri bozuyor. Intel Core Ultra 9 4950K ve Z990 platformu masada.",
-        "2/ 8 performans ve 20 verimlilik çekirdeğinden oluşan 28 çekirdekli bu yeni mimari, yüksek termal yoğunluk ve güç tüketimini beraberinde getiriyor. Z990 anakart veri yolu hatları genişliyor.",
-        "3/ LGA 1954 soket yapısına geçişle birlikte VRM aşırı yüklenme senaryoları ve 12V ripple dalgalanmaları, işlemci kararlılığını doğrudan test eden kritik eşikler haline geliyor.",
-        "4/ Önceki nesil soğutucuların Z-stack montaj yüksekliği ve termal blok temas yüzeyi, bu yüksek ısı yayılımını tolere edemeyebilir. Montaj kiti uyumsuzlukları sıkça yaşanacak.",
-        "5/ %1 Low FPS ve frametime kararlılığını korumak için, yeni nesil platformlara geçerken sadece işlemciye değil, VRM faz yapısına ve bellek kontrolcüsü jitter değerine de odaklanın."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Intel Core Ultra 9 4950K ve Z990 anakart platformunun LGA 1954 soket geçişi, VRM faz yapısı ve termal yoğunluk teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
     {
       "tarih_tsi": "2026-12-08T23:38:17+03:00",
       "dilim": "23:15",
@@ -1443,6 +1432,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Universal MFG Unlocker 1.8.0 6X Multi Frame Generation modunun kare tampon kuyruğu, girdi gecikmesi ve %1 Low FPS üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-22T22:11:36+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1797966696"
+      ],
+      "ana_tweetler": [
+        "Aygıt Yöneticisi > Ağ Kartı > Gelişmiş'ten 'Energy Efficient Ethernet' (EEE) kapatın. Boşta PHY çipini uyku moduna alıp ilk veri paketinde 12 ms ping jitterı üretir.\n\nYarın 09:30'da: 680 Hz Tandem RGB QD-OLED panellerin 0.03 ms sınırını inceliyoruz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Ağ kartı Energy Efficient Ethernet (EEE) kapatılarak PHY uyku kaynaklı 12 ms ping jitterının önlenmesi mikro ipucu; yarın 09:30 680 Hz Tandem RGB QD-OLED analizi açık döngüsü.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

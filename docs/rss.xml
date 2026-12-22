@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Tue, 22 Dec 2026 19:07:00 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:11:36 +0300</lastBuildDate>
+    <item>
+      <title>Aygıt Yöneticisi &gt; Ağ Kartı &gt; Gelişmiş&#x27;ten &#x27;Energy Efficient Ethernet&#x27; (EEE) kapatın. Boşta PHY çipini uyku moduna alıp ilk veri paketinde 12 ms ping jitterı üretir.
+
+Yarın 09:30&#x27;da: 680 Hz Tandem RGB QD-OLED panellerin 0.03 ms sınırını inceliyoruz.</title>
+      <description>Aygıt Yöneticisi &gt; Ağ Kartı &gt; Gelişmiş&#x27;ten &#x27;Energy Efficient Ethernet&#x27; (EEE) kapatın. Boşta PHY çipini uyku moduna alıp ilk veri paketinde 12 ms ping jitterı üretir.
+
+Yarın 09:30&#x27;da: 680 Hz Tandem RGB QD-OLED panellerin 0.03 ms sınırını inceliyoruz.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797966696</guid>
+      <pubDate>Tue, 22 Dec 2026 22:11:36 +0300</pubDate>
+    </item>
     <item>
       <title>Universal MFG Unlocker 1.8.0 sürümüyle gelen 6X Multi Frame Generation modu, desteklenmeyen oyunlarda saf kare hızını sunarken kare tampon kuyruğunu şişiriyor.</title>
       <description>Universal MFG Unlocker 1.8.0 sürümüyle gelen 6X Multi Frame Generation modu, desteklenmeyen oyunlarda saf kare hızını sunarken kare tampon kuyruğunu şişiriyor.</description>
@@ -190,12 +200,6 @@ Sıfır yerel karartma (local dimming) ve edge-lit yapıyla 350 nit panel, HDR a
 Sıfır yerel karartma (local dimming) ve edge-lit yapıyla 350 nit panel, HDR açınca siyahları griye (0.35 nit) boğar. Kontrast 1000:1 sınırına takılır; parlak sahneler patlar, dinamik aralık çöker.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797685028</guid>
       <pubDate>Sat, 19 Dec 2026 15:57:08 +0300</pubDate>
-    </item>
-    <item>
-      <title>İkinci el ekran kartı pazarında madencilikte yıpratılmış ve BIOS modlanarak FurMark testini geçen kartlar risk olmaya devam ediyor. 24 GB VRAM kapasiteli amiral gemisi alırken termal pad aşınması ve VRAM junction sıcaklığı nasıl test edilmeli?</title>
-      <description>İkinci el ekran kartı pazarında madencilikte yıpratılmış ve BIOS modlanarak FurMark testini geçen kartlar risk olmaya devam ediyor. 24 GB VRAM kapasiteli amiral gemisi alırken termal pad aşınması ve VRAM junction sıcaklığı nasıl test edilmeli?</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797677981</guid>
-      <pubDate>Sat, 19 Dec 2026 13:59:41 +0300</pubDate>
     </item>
   </channel>
 </rss>
