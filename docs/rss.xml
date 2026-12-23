@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 23 Dec 2026 17:19:02 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:59:33 +0300</lastBuildDate>
+    <item>
+      <title>Ekran kartı sürücülerinde kare hızı sınırını oyun içi motor yerine her zaman RTSS ile sabitleyin.
+
+Oyun içi sleep döngüleri 3 ms frametime jitter üretirken RTSS hibrit bekleme döngüsü %1 Low FPS değerini %14 oranında iyileştirir.</title>
+      <description>Ekran kartı sürücülerinde kare hızı sınırını oyun içi motor yerine her zaman RTSS ile sabitleyin.
+
+Oyun içi sleep döngüleri 3 ms frametime jitter üretirken RTSS hibrit bekleme döngüsü %1 Low FPS değerini %14 oranında iyileştirir.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798041573</guid>
+      <pubDate>Wed, 23 Dec 2026 18:59:33 +0300</pubDate>
+    </item>
     <item>
       <title>Bellek üreticilerinin 7 yıllık uzun vadeli LTA sözleşmeleri yapması arz güvenliği gibi sunuluyor.
 
@@ -186,16 +196,6 @@ Sorun tarayıcı tabanlı video çözme kuyruğunu kilitliyor. Eski sürücüye 
 Sorun tarayıcı tabanlı video çözme kuyruğunu kilitliyor. Eski sürücüye dönün.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797722104</guid>
       <pubDate>Sun, 20 Dec 2026 02:15:04 +0300</pubDate>
-    </item>
-    <item>
-      <title>Windows Hızlı Başlatma açıksa sistem tam kapanmaz, çekirdek uyutulur. Biriken uptime DPC gecikmesini artırıp frametime kararlılığını bozar. Denetim Masasından kapatın.
-
-Yarın 09:30&#x27;da 1.700 nit vadeden Tandem WOLED panellerin agresif ABL gerçeğini inceliyoruz.</title>
-      <description>Windows Hızlı Başlatma açıksa sistem tam kapanmaz, çekirdek uyutulur. Biriken uptime DPC gecikmesini artırıp frametime kararlılığını bozar. Denetim Masasından kapatın.
-
-Yarın 09:30&#x27;da 1.700 nit vadeden Tandem WOLED panellerin agresif ABL gerçeğini inceliyoruz.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797708320</guid>
-      <pubDate>Sat, 19 Dec 2026 22:25:20 +0300</pubDate>
     </item>
   </channel>
 </rss>
