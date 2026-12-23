@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 23 Dec 2026 01:18:56 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:52:47 +0300</lastBuildDate>
+    <item>
+      <title>Laptop alırken SODIMM slotu arayanların kaçırdığı detay:
+
+Standart DDR5 SODIMM 5600 MT/s sınırındayken, lehimli LPDDR5X 7500-8533 MT/s sunar.
+
+Bu bant genişliği farkı, paylaşımlı belleği kullanan dahili GPU ve %1 Low FPS tarafında %25&#x27;e varan performans uçurumu yaratır.</title>
+      <description>Laptop alırken SODIMM slotu arayanların kaçırdığı detay:
+
+Standart DDR5 SODIMM 5600 MT/s sınırındayken, lehimli LPDDR5X 7500-8533 MT/s sunar.
+
+Bu bant genişliği farkı, paylaşımlı belleği kullanan dahili GPU ve %1 Low FPS tarafında %25&#x27;e varan performans uçurumu yaratır.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1797994367</guid>
+      <pubDate>Wed, 23 Dec 2026 05:52:47 +0300</pubDate>
+    </item>
     <item>
       <title>MSI, harici ekran kartını çıkarıp doğrudan Intel Arc B390 iGPU ile çalışan oyuncu laptopunu sessizce çıkardı.
 
@@ -186,20 +200,6 @@ RTSS hibrit bekleme döngüsüyle CPU-GPU kuyruğunu mikro saniyede senkronlar, 
 RTSS hibrit bekleme döngüsüyle CPU-GPU kuyruğunu mikro saniyede senkronlar, %1 Low FPS&#x27;i doğrudan kurtarır.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797694008</guid>
       <pubDate>Sat, 19 Dec 2026 18:26:48 +0300</pubDate>
-    </item>
-    <item>
-      <title>Apple Silicon&#x27;da 200 FPS alsanız bile oyundaki hantallığın sebebi GPU değil.
-
-macOS Metal yöneticisi zorunlu triple buffer ile 40-50 ms gecikme dayatır.
-
-Direct scanout bypass edilmedikçe Mac&#x27;te gerçek rekabetçi tepkisellik imkansız.</title>
-      <description>Apple Silicon&#x27;da 200 FPS alsanız bile oyundaki hantallığın sebebi GPU değil.
-
-macOS Metal yöneticisi zorunlu triple buffer ile 40-50 ms gecikme dayatır.
-
-Direct scanout bypass edilmedikçe Mac&#x27;te gerçek rekabetçi tepkisellik imkansız.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797690471</guid>
-      <pubDate>Sat, 19 Dec 2026 17:27:51 +0300</pubDate>
     </item>
   </channel>
 </rss>
