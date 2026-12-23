@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-23T05:52:47+03:00",
-  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-23T15:30:56+03:00",
+  "durum": "Aktif — Son yayın: 15:00 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -58,6 +58,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-23T15:30:56+03:00",
+      "dilim": "15:00",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798029056"
+      ],
+      "ana_tweetler": [
+        "Giriş seviyesi laptoplarda pazarlanan 4 GB RAM ve 128 GB eMMC/SSD kombinasyonu, Windows 11 sayfalama dosyasını (pagefile) kilitler.\n\n45 ms frametime sıçraması ve %1 Low FPS çöküşü kaçınılmazdır."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Giriş seviyesi dizüstü bilgisayarlarda yetersiz bellek ve depolama birimlerinin Windows 11 pagefile darboğazı, frametime sıçraması ve %1 Low FPS üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-23T05:52:47+03:00",
       "dilim": "08:15",
@@ -189,20 +203,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "DDR5 bellek fiyatlarının rekor düzeyde artması, tüketici bütçelerine etkisi, IMC voltaj yükü ve %1 Low FPS üzerindeki teknik yansımaları analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-21T16:13:09+03:00",
-      "dilim": "16:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797858789"
-      ],
-      "ana_tweetler": [
-        "Konsol donanımını PC'ye dönüştürme projeleri popülerleşiyor ancak x86 mimarisinde sanallaştırma katmanı olmadan doğrudan Windows çalıştırmak %1 Low FPS değerlerinde devasa kayıplar yaratıyor. Özel sürücü optimizasyonları eksikken frametime dalgalanmaları kaçınılmazdır."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Konsol donanımında doğrudan Windows çalıştırma projelerinin sürücü optimizasyonu eksikliği ve frametime kayıpları üzerindeki teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

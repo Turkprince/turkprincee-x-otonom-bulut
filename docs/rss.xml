@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 23 Dec 2026 05:52:47 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:30:56 +0300</lastBuildDate>
+    <item>
+      <title>Giriş seviyesi laptoplarda pazarlanan 4 GB RAM ve 128 GB eMMC/SSD kombinasyonu, Windows 11 sayfalama dosyasını (pagefile) kilitler.
+
+45 ms frametime sıçraması ve %1 Low FPS çöküşü kaçınılmazdır.</title>
+      <description>Giriş seviyesi laptoplarda pazarlanan 4 GB RAM ve 128 GB eMMC/SSD kombinasyonu, Windows 11 sayfalama dosyasını (pagefile) kilitler.
+
+45 ms frametime sıçraması ve %1 Low FPS çöküşü kaçınılmazdır.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798029056</guid>
+      <pubDate>Wed, 23 Dec 2026 15:30:56 +0300</pubDate>
+    </item>
     <item>
       <title>Laptop alırken SODIMM slotu arayanların kaçırdığı detay:
 
@@ -186,20 +196,6 @@ Montaj vidasını 0.6 Nm tork üzerine zorlamak, modern işlemci soketlerinde do
 Montaj vidasını 0.6 Nm tork üzerine zorlamak, modern işlemci soketlerinde donanımsal felaketlere zemin hazırlar.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797699617</guid>
       <pubDate>Sat, 19 Dec 2026 20:00:17 +0300</pubDate>
-    </item>
-    <item>
-      <title>Oyun içi FPS limitleyiciler akıcılığı sanıldığı gibi düzeltmez.
-
-Çoğu motor CPU&#x27;da &#x27;sleep&#x27; çağrısı kullanarak kare üretir; bu da 2-3 ms frametime jitter yaratır.
-
-RTSS hibrit bekleme döngüsüyle CPU-GPU kuyruğunu mikro saniyede senkronlar, %1 Low FPS&#x27;i doğrudan kurtarır.</title>
-      <description>Oyun içi FPS limitleyiciler akıcılığı sanıldığı gibi düzeltmez.
-
-Çoğu motor CPU&#x27;da &#x27;sleep&#x27; çağrısı kullanarak kare üretir; bu da 2-3 ms frametime jitter yaratır.
-
-RTSS hibrit bekleme döngüsüyle CPU-GPU kuyruğunu mikro saniyede senkronlar, %1 Low FPS&#x27;i doğrudan kurtarır.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797694008</guid>
-      <pubDate>Sat, 19 Dec 2026 18:26:48 +0300</pubDate>
     </item>
   </channel>
 </rss>
