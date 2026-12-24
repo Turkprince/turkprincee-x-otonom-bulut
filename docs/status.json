@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-24T15:29:03+03:00",
-  "durum": "Aktif — Son yayın: 15:00 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-24T18:51:33+03:00",
+  "durum": "Aktif — Son yayın: 18:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -58,6 +58,21 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-24T18:51:33+03:00",
+      "dilim": "18:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798127493"
+      ],
+      "ana_tweetler": [
+        "Piyasada 221 dolara satılan sahte WD_Black SN850X SSD'ler DRAM yongası barındırmaz ve SLC önbelleği dolunca yazma hızı 110 MB/s seviyesine çakılır.",
+        "4K rastgele erişimde 180 ms gecikme üreten bu merdiven altı modeller, oyun yükleme sürelerini uzatır ve %1 Low FPS değerini taban ettirir."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Sahte NVMe SSD'lerde DRAM eksikliği, SLC cache çöküşü, 110 MB/s yazma sınırı ve %1 Low FPS üzerindeki yıkıcı etkisi analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-24T15:29:03+03:00",
       "dilim": "15:00",
@@ -184,20 +199,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Modern Standby uyku modunda fanların kapalı kalması ve PBT tuş başlıklarının erimesi, S3 sleep eksikliği ile termal eşik aşımı teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-22T15:59:37+03:00",
-      "dilim": "15:00",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797944377"
-      ],
-      "ana_tweetler": [
-        "Mağazalarda 32 GB DDR5 bellekli ve RTX 5060 ekran kartlı sistemler ucuz diye pazarlanıyor ama 4800 MHz CL42 çöp RAM'ler ile 1TB yavaş QLC NVMe SSD kullanılıyor.\n\n%1 Low FPS çöküşü yaşamamak için bellek latansına ve SSD IOPS değerine mutlaka bakın."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Hazır sistemlerde ucuz 4800 MHz CL42 DDR5 bellek ve yavaş QLC NVMe SSD kullanılarak yapılan mağaza tuzakları ve %1 Low FPS etkisinin teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

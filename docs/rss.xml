@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Thu, 24 Dec 2026 15:29:03 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:51:33 +0300</lastBuildDate>
+    <item>
+      <title>Piyasada 221 dolara satılan sahte WD_Black SN850X SSD&#x27;ler DRAM yongası barındırmaz ve SLC önbelleği dolunca yazma hızı 110 MB/s seviyesine çakılır.</title>
+      <description>Piyasada 221 dolara satılan sahte WD_Black SN850X SSD&#x27;ler DRAM yongası barındırmaz ve SLC önbelleği dolunca yazma hızı 110 MB/s seviyesine çakılır.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798127493</guid>
+      <pubDate>Thu, 24 Dec 2026 18:51:33 +0300</pubDate>
+    </item>
     <item>
       <title>5.000 MB/s etiketli ucuz NVMe SSD indirimlerindeki büyük tuzak:
 
@@ -190,16 +196,6 @@ Windows 11 boşta 4.8 GB bellek yerken oyun açıldığı an veri SSD pagefile k
 Windows 11 boşta 4.8 GB bellek yerken oyun açıldığı an veri SSD pagefile kuyruğuna giriyor. Sonuç: %1 Low FPS 6&#x27;ya düşerken 90 ms frametime takılması kaçınılmaz.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797771106</guid>
       <pubDate>Sun, 20 Dec 2026 15:51:46 +0300</pubDate>
-    </item>
-    <item>
-      <title>540 Hz e-spor paneli seçerken hangisi asıl avantajı sağlıyor?
-
-0.03 ms GtG tepki süresiyle sıfır piksel kuyruğu sunan OLED mi, yoksa ULMB/DyAc strobing ile sıfır hareket bulanıklığı (MPRT) ve 500 nit sabit parlaklık sağlayan Fast IPS/TN mi?</title>
-      <description>540 Hz e-spor paneli seçerken hangisi asıl avantajı sağlıyor?
-
-0.03 ms GtG tepki süresiyle sıfır piksel kuyruğu sunan OLED mi, yoksa ULMB/DyAc strobing ile sıfır hareket bulanıklığı (MPRT) ve 500 nit sabit parlaklık sağlayan Fast IPS/TN mi?</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797764484</guid>
-      <pubDate>Sun, 20 Dec 2026 14:01:24 +0300</pubDate>
     </item>
   </channel>
 </rss>
