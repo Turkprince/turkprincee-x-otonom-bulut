@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Thu, 24 Dec 2026 20:03:51 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:49:10 +0300</lastBuildDate>
+    <item>
+      <title>Aygıt Yöneticisi&#x27;nde HPET açık kaldığında CPU&#x27;ya sürekli kesme yollayıp DPC gecikmesini 800 µs üstüne fırlatır.
+
+HPET&#x27;i kapatıp donanımsal TSC sayacına geçmek %1 Low FPS dalgalanmasını keser.
+
+Yarın 09:30&#x27;da açık kaynak NVDRIVER sürücüsünün gerçek gücü masada.</title>
+      <description>Aygıt Yöneticisi&#x27;nde HPET açık kaldığında CPU&#x27;ya sürekli kesme yollayıp DPC gecikmesini 800 µs üstüne fırlatır.
+
+HPET&#x27;i kapatıp donanımsal TSC sayacına geçmek %1 Low FPS dalgalanmasını keser.
+
+Yarın 09:30&#x27;da açık kaynak NVDRIVER sürücüsünün gerçek gücü masada.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798141750</guid>
+      <pubDate>Thu, 24 Dec 2026 22:49:10 +0300</pubDate>
+    </item>
     <item>
       <title>1/ 14 GB/s vadine kanıp aldığınız PCIe 5.0 SSD, 4K QD1 rastgele okuma testinde 75 MB/s seviyesine çakılıyor. Sürücü ve NVMe mimarisi ezber bozacak.</title>
       <description>1/ 14 GB/s vadine kanıp aldığınız PCIe 5.0 SSD, 4K QD1 rastgele okuma testinde 75 MB/s seviyesine çakılıyor. Sürücü ve NVMe mimarisi ezber bozacak.</description>
@@ -178,20 +192,6 @@ Monitör menüsündeki &quot;En Hızlı&quot; ayarını açtığınız an piksel
 Monitör menüsündeki &quot;En Hızlı&quot; ayarını açtığınız an piksellere aşırı voltaj basılır; hareketli nesnelerin arkasında parlak beyaz izler (inverse ghosting / overshoot) patlar.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797787171</guid>
       <pubDate>Sun, 20 Dec 2026 20:19:31 +0300</pubDate>
-    </item>
-    <item>
-      <title>DirectX 12&#x27;de ReBAR kapalıysa GPU, VRAM&#x27;e 256 MB&#x27;lık dar pencerelerle erişir.
-
-Bu darboğaz doku akışında frametime&#x27;ı 16 ms&#x27;den 40 ms&#x27;e zıplatıp %1 Low FPS&#x27;i çökertir.
-
-BIOS&#x27;tan ReBAR açmak PCIe veri yolu kuyruğunu boşaltıp telemetrideki mikro takılmaları keser.</title>
-      <description>DirectX 12&#x27;de ReBAR kapalıysa GPU, VRAM&#x27;e 256 MB&#x27;lık dar pencerelerle erişir.
-
-Bu darboğaz doku akışında frametime&#x27;ı 16 ms&#x27;den 40 ms&#x27;e zıplatıp %1 Low FPS&#x27;i çökertir.
-
-BIOS&#x27;tan ReBAR açmak PCIe veri yolu kuyruğunu boşaltıp telemetrideki mikro takılmaları keser.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797778232</guid>
-      <pubDate>Sun, 20 Dec 2026 17:50:32 +0300</pubDate>
     </item>
   </channel>
 </rss>

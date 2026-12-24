@@ -184,6 +184,13 @@
       "soz_verilen_konu": "Ağ kartı Energy Efficient Ethernet (EEE) kapatılarak PHY uyku kaynaklı 12 ms ping jitterının önlenmesi mikro ipucu; yarın 09:30 680 Hz Tandem RGB QD-OLED analizi açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1797966696",
       "tamamlandi": false
+    },
+    {
+      "hedef_tarih": "2026-12-25",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "Aygıt Yöneticisi'nde HPET (Yüksek Duyarlıklı Olay Süreölçeri) kapatılarak TSC sayacıyla DPC gecikmesi ve %1 Low FPS dalgalanmasının önlenmesi mikro ipucu; yarın 09:30 açık kaynak NVDRIVER sürücüsü analizi açık döngüsü.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1798141750",
+      "tamamlandi": false
     }
   ],
   "son_14_gun_konu_hafizasi": [
@@ -1419,6 +1426,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Windows 11 yerel NVMe sürücüsü optimizasyonları ve sahte NVMe SSD tuzaklarının IOPS, frametime ve %1 Low FPS üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-24T22:49:10+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798141750"
+      ],
+      "ana_tweetler": [
+        "Aygıt Yöneticisi'nde HPET açık kaldığında CPU'ya sürekli kesme yollayıp DPC gecikmesini 800 µs üstüne fırlatır.\n\nHPET'i kapatıp donanımsal TSC sayacına geçmek %1 Low FPS dalgalanmasını keser.\n\nYarın 09:30'da açık kaynak NVDRIVER sürücüsünün gerçek gücü masada."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Aygıt Yöneticisi'nde HPET (Yüksek Duyarlıklı Olay Süreölçeri) kapatılarak TSC sayacıyla DPC gecikmesi ve %1 Low FPS dalgalanmasının önlenmesi mikro ipucu; yarın 09:30 açık kaynak NVDRIVER sürücüsü analizi açık döngüsü.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
