@@ -195,20 +195,6 @@
   ],
   "son_14_gun_konu_hafizasi": [
     {
-      "tarih_tsi": "2026-12-11T00:05:37+03:00",
-      "dilim": "23:15",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1796936737"
-      ],
-      "ana_tweetler": [
-        "Game DVR arka planda kayıt açıksa VRAM'inizde 1.5 GB gizli alan rezerve edilir ve D3D pipeline'ında 4 ms input lag oluşur.\n\nAyarlar > Oyun > Yakalamalar sekmesinden arka plan kaydını kapatın.\n\nYarın 09:30'da: AMD RDNA 5 mimarisinde Infinity Cache neden çöpe atılıyor?"
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Windows Game DVR arka plan kaydının 1.5 GB VRAM rezerve etmesi ve 4 ms gecikme yaratması mikro ipucu; yarın 09:30 RDNA 5 mimarisinde Infinity Cache iptali analizi açık döngüsü.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
       "tarih_tsi": "2026-12-11T02:33:16+03:00",
       "dilim": "01:30",
       "aksiyon_tipi": "tek_tweet",
@@ -1440,6 +1426,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Aygıt Yöneticisi'nde HPET (Yüksek Duyarlıklı Olay Süreölçeri) kapatılarak TSC sayacıyla DPC gecikmesi ve %1 Low FPS dalgalanmasının önlenmesi mikro ipucu; yarın 09:30 açık kaynak NVDRIVER sürücüsü analizi açık döngüsü.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-25T01:12:02+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798150322"
+      ],
+      "ana_tweetler": [
+        "Sıfır aldığınız el konsolunun içi 4 yıllık hurda olabilir.\n\nYeni taşınabilir cihazlarda %60 aşınmış 2021 üretimi çıkma UFS flash saptandı.\n\nTükenen pSLC yazma önbelleği 4K IOPS'u çökertiyor; doku yüklenirken frametime 180 ms'ye fırlayıp %1 Low FPS'i sıfırlıyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Sıfır Android el konsollarında 2021 üretimi %60 yıpranmış çıkma UFS flash yongaların kullanılması, tükenen pSLC tamponu, 4K IOPS çöküşü ve 180 ms frametime sıçraması teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

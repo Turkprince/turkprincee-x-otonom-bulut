@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Thu, 24 Dec 2026 22:49:10 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:12:02 +0300</lastBuildDate>
+    <item>
+      <title>Sıfır aldığınız el konsolunun içi 4 yıllık hurda olabilir.
+
+Yeni taşınabilir cihazlarda %60 aşınmış 2021 üretimi çıkma UFS flash saptandı.
+
+Tükenen pSLC yazma önbelleği 4K IOPS&#x27;u çökertiyor; doku yüklenirken frametime 180 ms&#x27;ye fırlayıp %1 Low FPS&#x27;i sıfırlıyor.</title>
+      <description>Sıfır aldığınız el konsolunun içi 4 yıllık hurda olabilir.
+
+Yeni taşınabilir cihazlarda %60 aşınmış 2021 üretimi çıkma UFS flash saptandı.
+
+Tükenen pSLC yazma önbelleği 4K IOPS&#x27;u çökertiyor; doku yüklenirken frametime 180 ms&#x27;ye fırlayıp %1 Low FPS&#x27;i sıfırlıyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798150322</guid>
+      <pubDate>Fri, 25 Dec 2026 01:12:02 +0300</pubDate>
+    </item>
     <item>
       <title>Aygıt Yöneticisi&#x27;nde HPET açık kaldığında CPU&#x27;ya sürekli kesme yollayıp DPC gecikmesini 800 µs üstüne fırlatır.
 
@@ -182,16 +196,6 @@ Yarın 09:30&#x27;da: GDDR6 maliyet artışının yeni nesil GPU mimarilerine et
 Yarın 09:30&#x27;da: GDDR6 maliyet artışının yeni nesil GPU mimarilerine etkisini parçalıyoruz.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797795190</guid>
       <pubDate>Sun, 20 Dec 2026 22:33:10 +0300</pubDate>
-    </item>
-    <item>
-      <title>1/ &quot;0.5 ms tepki süresi&quot; etiketi saf pazarlama aldatmacasıdır.
-
-Monitör menüsündeki &quot;En Hızlı&quot; ayarını açtığınız an piksellere aşırı voltaj basılır; hareketli nesnelerin arkasında parlak beyaz izler (inverse ghosting / overshoot) patlar.</title>
-      <description>1/ &quot;0.5 ms tepki süresi&quot; etiketi saf pazarlama aldatmacasıdır.
-
-Monitör menüsündeki &quot;En Hızlı&quot; ayarını açtığınız an piksellere aşırı voltaj basılır; hareketli nesnelerin arkasında parlak beyaz izler (inverse ghosting / overshoot) patlar.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797787171</guid>
-      <pubDate>Sun, 20 Dec 2026 20:19:31 +0300</pubDate>
     </item>
   </channel>
 </rss>
