@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Thu, 24 Dec 2026 18:51:33 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:03:51 +0300</lastBuildDate>
+    <item>
+      <title>1/ 14 GB/s vadine kanıp aldığınız PCIe 5.0 SSD, 4K QD1 rastgele okuma testinde 75 MB/s seviyesine çakılıyor. Sürücü ve NVMe mimarisi ezber bozacak.</title>
+      <description>1/ 14 GB/s vadine kanıp aldığınız PCIe 5.0 SSD, 4K QD1 rastgele okuma testinde 75 MB/s seviyesine çakılıyor. Sürücü ve NVMe mimarisi ezber bozacak.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798131831</guid>
+      <pubDate>Thu, 24 Dec 2026 20:03:51 +0300</pubDate>
+    </item>
     <item>
       <title>Piyasada 221 dolara satılan sahte WD_Black SN850X SSD&#x27;ler DRAM yongası barındırmaz ve SLC önbelleği dolunca yazma hızı 110 MB/s seviyesine çakılır.</title>
       <description>Piyasada 221 dolara satılan sahte WD_Black SN850X SSD&#x27;ler DRAM yongası barındırmaz ve SLC önbelleği dolunca yazma hızı 110 MB/s seviyesine çakılır.</description>
@@ -186,16 +192,6 @@ Bu darboğaz doku akışında frametime&#x27;ı 16 ms&#x27;den 40 ms&#x27;e zıp
 BIOS&#x27;tan ReBAR açmak PCIe veri yolu kuyruğunu boşaltıp telemetrideki mikro takılmaları keser.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797778232</guid>
       <pubDate>Sun, 20 Dec 2026 17:50:32 +0300</pubDate>
-    </item>
-    <item>
-      <title>850 dolarlık hazır sistemlere 4 GB VRAM ve 8 GB RAM koyup &#x27;oyun bilgisayarı&#x27; diye satmak açık bir tuzak.
-
-Windows 11 boşta 4.8 GB bellek yerken oyun açıldığı an veri SSD pagefile kuyruğuna giriyor. Sonuç: %1 Low FPS 6&#x27;ya düşerken 90 ms frametime takılması kaçınılmaz.</title>
-      <description>850 dolarlık hazır sistemlere 4 GB VRAM ve 8 GB RAM koyup &#x27;oyun bilgisayarı&#x27; diye satmak açık bir tuzak.
-
-Windows 11 boşta 4.8 GB bellek yerken oyun açıldığı an veri SSD pagefile kuyruğuna giriyor. Sonuç: %1 Low FPS 6&#x27;ya düşerken 90 ms frametime takılması kaçınılmaz.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797771106</guid>
-      <pubDate>Sun, 20 Dec 2026 15:51:46 +0300</pubDate>
     </item>
   </channel>
 </rss>

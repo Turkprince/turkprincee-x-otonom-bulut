@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-24T18:51:33+03:00",
-  "durum": "Aktif — Son yayın: 18:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-24T20:03:51+03:00",
+  "durum": "Aktif — Son yayın: 20:30 (flood)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -58,6 +58,25 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-24T20:03:51+03:00",
+      "dilim": "20:30",
+      "aksiyon_tipi": "flood",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798131831"
+      ],
+      "ana_tweetler": [
+        "1/ 14 GB/s vadine kanıp aldığınız PCIe 5.0 SSD, 4K QD1 rastgele okuma testinde 75 MB/s seviyesine çakılıyor. Sürücü ve NVMe mimarisi ezber bozacak.",
+        "2/ Windows 11 eski StorNVMe sürücüsü, IO işlemlerinde CPU çekirdeklerini %18 oranında meşgul ediyor. Bu durum DPC gecikmesini tırmandırıyor.",
+        "3/ Microsoft'un geliştirdiği yerel NVMe sürücüsü, kuyruk yönetimini modernize ederek çekirdek yükünü %12 düşürüyor ve frametime dalgalanmasını siliyor.",
+        "4/ Ancak piyasada 4TB kapasiteli sahte WD_BLACK SN850X tuzaklarına dikkat edin. DRAM yongası olmayan sahte çipler SLC cache dolunca 90 MB/s yazıyor.",
+        "5/ 150 ms rastgele erişim gecikmesi, oyun yükleme sürelerini uzatmakla kalmıyor, %1 Low FPS değerlerini doğrudan yarı yarıya çökertiyor.",
+        "6/ Donanım alırken sadece ardışık okuma hızına odaklanmayın; TBW ömrü, DRAM varlığı ve sürücü mimarisi sistemin gerçek kalbidir."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Windows 11 yerel NVMe sürücüsü optimizasyonları ve sahte NVMe SSD tuzaklarının IOPS, frametime ve %1 Low FPS üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-24T18:51:33+03:00",
       "dilim": "18:30",
@@ -184,21 +203,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Universal MFG Unlocker 1.8.0 6X Multi Frame Generation modunun kare tampon kuyruğu, girdi gecikmesi ve %1 Low FPS üzerindeki teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-22T17:44:33+03:00",
-      "dilim": "16:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797950673"
-      ],
-      "ana_tweetler": [
-        "Modern Standby modunda kalan laptopların uyku esnasında fanları kapatıp 95°C sıcaklıkta PBT tuş başlıklarını eritmesi, yazılım tabanlı güç yönetiminin iflasıdır.",
-        "S3 Sleep desteğinin kaldırılması, NVMe SSD ve CPU'nun arka planda işlem yapmaya devam ederek termal eşiği aşmasına neden oluyor. Donanımınızı tamamen kapatın."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Modern Standby uyku modunda fanların kapalı kalması ve PBT tuş başlıklarının erimesi, S3 sleep eksikliği ile termal eşik aşımı teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
