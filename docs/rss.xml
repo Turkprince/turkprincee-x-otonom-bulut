@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 23 Dec 2026 18:59:33 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:29:03 +0300</lastBuildDate>
+    <item>
+      <title>5.000 MB/s etiketli ucuz NVMe SSD indirimlerindeki büyük tuzak:
+
+Yerleşik DRAM önbelleği bulunmayan HMB modellerde SLC yazma tamponu dolduğu an hız 120 MB/s seviyesine (HDD hızına) çakılır.
+
+4K rastgele gecikme 150 ms üzerine fırlar; oyun yükleme ve Windows anlık donar.</title>
+      <description>5.000 MB/s etiketli ucuz NVMe SSD indirimlerindeki büyük tuzak:
+
+Yerleşik DRAM önbelleği bulunmayan HMB modellerde SLC yazma tamponu dolduğu an hız 120 MB/s seviyesine (HDD hızına) çakılır.
+
+4K rastgele gecikme 150 ms üzerine fırlar; oyun yükleme ve Windows anlık donar.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798115343</guid>
+      <pubDate>Thu, 24 Dec 2026 15:29:03 +0300</pubDate>
+    </item>
     <item>
       <title>Ekran kartı sürücülerinde kare hızı sınırını oyun içi motor yerine her zaman RTSS ile sabitleyin.
 
@@ -186,16 +200,6 @@ Windows 11 boşta 4.8 GB bellek yerken oyun açıldığı an veri SSD pagefile k
 0.03 ms GtG tepki süresiyle sıfır piksel kuyruğu sunan OLED mi, yoksa ULMB/DyAc strobing ile sıfır hareket bulanıklığı (MPRT) ve 500 nit sabit parlaklık sağlayan Fast IPS/TN mi?</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797764484</guid>
       <pubDate>Sun, 20 Dec 2026 14:01:24 +0300</pubDate>
-    </item>
-    <item>
-      <title>Radeon RX 7000 serisinde Adrenalin 26.12.1 sürücüsü, donanım hızlandırmalı video oynatımda kare döngülerine ve %1 Low FPS çöküşlerine yol açıyor.
-
-Sorun tarayıcı tabanlı video çözme kuyruğunu kilitliyor. Eski sürücüye dönün.</title>
-      <description>Radeon RX 7000 serisinde Adrenalin 26.12.1 sürücüsü, donanım hızlandırmalı video oynatımda kare döngülerine ve %1 Low FPS çöküşlerine yol açıyor.
-
-Sorun tarayıcı tabanlı video çözme kuyruğunu kilitliyor. Eski sürücüye dönün.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797722104</guid>
-      <pubDate>Sun, 20 Dec 2026 02:15:04 +0300</pubDate>
     </item>
   </channel>
 </rss>
