@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-25T01:12:02+03:00",
-  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-25T15:22:00+03:00",
+  "durum": "Aktif — Son yayın: 15:00 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -65,6 +65,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-25T15:22:00+03:00",
+      "dilim": "15:00",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798201320"
+      ],
+      "ana_tweetler": [
+        "Mağazalarda 1700 nit tepe parlaklığı diye pazarlanan OLED paneller, ABL kısıtlaması devreye girdiğinde tam beyaz sahnelerde 180 nite kadar düşüyor. HDR pazarlaması altındaki statik tepe parlaklığı aldatmacasına karşı %10 pencere testlerine odaklanın."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "OLED monitörlerde ABL kısıtlaması ve 1700 nit tepe parlaklığı pazarlama yanılgısı teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-25T01:12:02+03:00",
       "dilim": "01:30",
@@ -195,20 +209,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Laptoplarda DDR5 SODIMM (5600 MT/s) ile lehimli LPDDR5X (8533 MT/s) bellek bant genişliği farkı; iGPU ve %1 Low FPS üzerindeki %25 performans etkisi analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-23T01:18:56+03:00",
-      "dilim": "01:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797977936"
-      ],
-      "ana_tweetler": [
-        "MSI, harici ekran kartını çıkarıp doğrudan Intel Arc B390 iGPU ile çalışan oyuncu laptopunu sessizce çıkardı.\n\nXe2 mimarisi 80W dGPU yükünü ve sıcaklığını bitiriyor fakat VRAM yerine sistem belleğine mahkûm. 1080p'de %1 Low FPS kaderini bellek bant genişliği çizecek."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "MSI Cyborg 15 modelinde harici GPU yerine Intel Arc B390 (Xe2) iGPU kullanımı, sistem belleği bant genişliği bağımlılığı ve 1080p %1 Low FPS üzerindeki teknik yansıması analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
