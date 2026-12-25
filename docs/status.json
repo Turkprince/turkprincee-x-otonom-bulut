@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-25T20:09:11+03:00",
-  "durum": "Aktif — Son yayın: 20:30 (flood)",
+  "guncellenme_tsi": "2026-12-25T22:40:01+03:00",
+  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -62,9 +62,30 @@
       "soz_verilen_konu": "Aygıt Yöneticisi'nde HPET (Yüksek Duyarlıklı Olay Süreölçeri) kapatılarak TSC sayacıyla DPC gecikmesi ve %1 Low FPS dalgalanmasının önlenmesi mikro ipucu; yarın 09:30 açık kaynak NVDRIVER sürücüsü analizi açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1798141750",
       "tamamlandi": false
+    },
+    {
+      "hedef_tarih": "2026-12-26",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "Ağ bağdaştırıcısında Large Send Offload (LSO) kapatılarak paket kuyruğu ve 25 ms ping jitterının önlenmesi mikro ipucu; yarın 09:30 Switch 2 T239 çip frekans analizi açık döngüsü.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1798227601",
+      "tamamlandi": false
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-25T22:40:01+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798227601"
+      ],
+      "ana_tweetler": [
+        "Ağ kartınızda 'Large Send Offload' (LSO) ayarını kapatın.\n\nLSO, paketleri tamponlayarak rekabetçi oyunlarda 25 ms ping jitterı üretir. Kapatmak paket akışını anlık kılar.\n\nYarın 09:30'da: Switch 2 ve sızan T239 silikonunun ham frekans sınırlarını inceliyoruz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Ağ bağdaştırıcısında Large Send Offload (LSO) kapatılarak paket kuyruğu ve 25 ms ping jitterının önlenmesi mikro ipucu; yarın 09:30 Switch 2 T239 çip frekans analizi açık döngüsü.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-25T20:09:11+03:00",
       "dilim": "20:30",
@@ -201,20 +222,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "DRAM-less HMB NVMe SSD modellerinde SLC tamponu dolunca yazma hızının 120 MB/s seviyesine çökmesi ve 150 ms 4K rastgele erişim gecikmesi mağaza tuzağı teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-23T18:59:33+03:00",
-      "dilim": "18:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1798041573"
-      ],
-      "ana_tweetler": [
-        "Ekran kartı sürücülerinde kare hızı sınırını oyun içi motor yerine her zaman RTSS ile sabitleyin.\n\nOyun içi sleep döngüleri 3 ms frametime jitter üretirken RTSS hibrit bekleme döngüsü %1 Low FPS değerini %14 oranında iyileştirir."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Oyun içi motor FPS kısıtlamasının yarattığı frametime jitter sorunu ve RTSS hibrit bekleme döngüsünün %1 Low FPS üzerindeki teknik üstünlüğü.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

@@ -191,6 +191,13 @@
       "soz_verilen_konu": "Aygıt Yöneticisi'nde HPET (Yüksek Duyarlıklı Olay Süreölçeri) kapatılarak TSC sayacıyla DPC gecikmesi ve %1 Low FPS dalgalanmasının önlenmesi mikro ipucu; yarın 09:30 açık kaynak NVDRIVER sürücüsü analizi açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1798141750",
       "tamamlandi": false
+    },
+    {
+      "hedef_tarih": "2026-12-26",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "Ağ bağdaştırıcısında Large Send Offload (LSO) kapatılarak paket kuyruğu ve 25 ms ping jitterının önlenmesi mikro ipucu; yarın 09:30 Switch 2 T239 çip frekans analizi açık döngüsü.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1798227601",
+      "tamamlandi": false
     }
   ],
   "son_14_gun_konu_hafizasi": [
@@ -1414,6 +1421,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Geleneksel Path Tracing'in BVH yapısı ve VRAM bant genişliği darboğazına karşı, RTX 4070 üzerinde 60 FPS sunan Tiny Neural Networks tabanlı Neural Path Tracing mimarisi ve Tensor çekirdeği optimizasyonu teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-25T22:40:01+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798227601"
+      ],
+      "ana_tweetler": [
+        "Ağ kartınızda 'Large Send Offload' (LSO) ayarını kapatın.\n\nLSO, paketleri tamponlayarak rekabetçi oyunlarda 25 ms ping jitterı üretir. Kapatmak paket akışını anlık kılar.\n\nYarın 09:30'da: Switch 2 ve sızan T239 silikonunun ham frekans sınırlarını inceliyoruz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Ağ bağdaştırıcısında Large Send Offload (LSO) kapatılarak paket kuyruğu ve 25 ms ping jitterının önlenmesi mikro ipucu; yarın 09:30 Switch 2 T239 çip frekans analizi açık döngüsü.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

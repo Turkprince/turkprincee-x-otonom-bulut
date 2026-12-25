@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Fri, 25 Dec 2026 20:09:11 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:40:01 +0300</lastBuildDate>
+    <item>
+      <title>Ağ kartınızda &#x27;Large Send Offload&#x27; (LSO) ayarını kapatın.
+
+LSO, paketleri tamponlayarak rekabetçi oyunlarda 25 ms ping jitterı üretir. Kapatmak paket akışını anlık kılar.
+
+Yarın 09:30&#x27;da: Switch 2 ve sızan T239 silikonunun ham frekans sınırlarını inceliyoruz.</title>
+      <description>Ağ kartınızda &#x27;Large Send Offload&#x27; (LSO) ayarını kapatın.
+
+LSO, paketleri tamponlayarak rekabetçi oyunlarda 25 ms ping jitterı üretir. Kapatmak paket akışını anlık kılar.
+
+Yarın 09:30&#x27;da: Switch 2 ve sızan T239 silikonunun ham frekans sınırlarını inceliyoruz.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798227601</guid>
+      <pubDate>Fri, 25 Dec 2026 22:40:01 +0300</pubDate>
+    </item>
     <item>
       <title>1/ Geleneksel Path Tracing donanımın en acımasız yüküdür. 4K&#x27;da piksel başına sekme hesaplamak BVH ağacını kilitler, RTX 4080&#x27;de bile frametime değerini 35 ms üzerine fırlatıp akıcılığı öldürür.</title>
       <description>1/ Geleneksel Path Tracing donanımın en acımasız yüküdür. 4K&#x27;da piksel başına sekme hesaplamak BVH ağacını kilitler, RTX 4080&#x27;de bile frametime değerini 35 ms üzerine fırlatıp akıcılığı öldürür.</description>
@@ -192,16 +206,6 @@ Yarın 09:30&#x27;da: 680 Hz Tandem RGB QD-OLED panellerin 0.03 ms sınırını 
 3.584&#x27;ten 7.168 CUDA çekirdeğine çıkan GA100 kalıbı, 230W güç limitinde voltaj daralmasıyla 1100 MHz altına çakılıyor.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797890198</guid>
       <pubDate>Tue, 22 Dec 2026 00:56:38 +0300</pubDate>
-    </item>
-    <item>
-      <title>Windows Ayarlar &gt; Oyun &gt; Grafik: &#x27;Pencereli oyunlar için iyileştirmeler&#x27;i açın. DWM gecikmesini kesip Flip Model&#x27;e zorlar, borderless modda 16 ms girdi gecikmesini siler.
-
-Yarın 09:30&#x27;da $5 Pi ile 112 SM&#x27;e açılan GA100 silikonunun voltaj sınırlarını inceliyoruz.</title>
-      <description>Windows Ayarlar &gt; Oyun &gt; Grafik: &#x27;Pencereli oyunlar için iyileştirmeler&#x27;i açın. DWM gecikmesini kesip Flip Model&#x27;e zorlar, borderless modda 16 ms girdi gecikmesini siler.
-
-Yarın 09:30&#x27;da $5 Pi ile 112 SM&#x27;e açılan GA100 silikonunun voltaj sınırlarını inceliyoruz.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797882063</guid>
-      <pubDate>Mon, 21 Dec 2026 22:41:03 +0300</pubDate>
     </item>
   </channel>
 </rss>
