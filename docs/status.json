@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-25T22:40:01+03:00",
-  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-26T01:13:41+03:00",
+  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -72,6 +72,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-26T01:13:41+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798236821"
+      ],
+      "ana_tweetler": [
+        "Samsung 980 PRO modelinde 129 TB yazma sonrasında sürücü sağlığının %0'a düşmesi NAND flash ömrü algısını yıkıyor. 1 TB kapasite için taahhüt edilen TBW sınırının çok gerisinde yaşanan bu ani veri kaybı, eski nesil kontrolcü bellenimi kaynaklı dramatik bir aşınma krizi."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Samsung 980 PRO SSD modelinde düşük TBW eşiğinde sürücü sağlığının %0'a düşmesi ve erken NAND aşınması teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-25T22:40:01+03:00",
       "dilim": "23:15",
@@ -208,20 +222,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Sahte NVMe SSD'lerde DRAM eksikliği, SLC cache çöküşü, 110 MB/s yazma sınırı ve %1 Low FPS üzerindeki yıkıcı etkisi analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-24T15:29:03+03:00",
-      "dilim": "15:00",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1798115343"
-      ],
-      "ana_tweetler": [
-        "5.000 MB/s etiketli ucuz NVMe SSD indirimlerindeki büyük tuzak:\n\nYerleşik DRAM önbelleği bulunmayan HMB modellerde SLC yazma tamponu dolduğu an hız 120 MB/s seviyesine (HDD hızına) çakılır.\n\n4K rastgele gecikme 150 ms üzerine fırlar; oyun yükleme ve Windows anlık donar."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "DRAM-less HMB NVMe SSD modellerinde SLC tamponu dolunca yazma hızının 120 MB/s seviyesine çökmesi ve 150 ms 4K rastgele erişim gecikmesi mağaza tuzağı teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

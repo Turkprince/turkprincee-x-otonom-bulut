@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Fri, 25 Dec 2026 22:40:01 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:13:41 +0300</lastBuildDate>
+    <item>
+      <title>Samsung 980 PRO modelinde 129 TB yazma sonrasında sürücü sağlığının %0&#x27;a düşmesi NAND flash ömrü algısını yıkıyor. 1 TB kapasite için taahhüt edilen TBW sınırının çok gerisinde yaşanan bu ani veri kaybı, eski nesil kontrolcü bellenimi kaynaklı dramatik bir aşınma krizi.</title>
+      <description>Samsung 980 PRO modelinde 129 TB yazma sonrasında sürücü sağlığının %0&#x27;a düşmesi NAND flash ömrü algısını yıkıyor. 1 TB kapasite için taahhüt edilen TBW sınırının çok gerisinde yaşanan bu ani veri kaybı, eski nesil kontrolcü bellenimi kaynaklı dramatik bir aşınma krizi.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798236821</guid>
+      <pubDate>Sat, 26 Dec 2026 01:13:41 +0300</pubDate>
+    </item>
     <item>
       <title>Ağ kartınızda &#x27;Large Send Offload&#x27; (LSO) ayarını kapatın.
 
@@ -196,16 +202,6 @@ Yarın 09:30&#x27;da: 680 Hz Tandem RGB QD-OLED panellerin 0.03 ms sınırını 
 %1 Low FPS çöküşü yaşamamak için bellek latansına ve SSD IOPS değerine mutlaka bakın.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797944377</guid>
       <pubDate>Tue, 22 Dec 2026 15:59:37 +0300</pubDate>
-    </item>
-    <item>
-      <title>Donanım dünyasında gece yarısı şoku: 5 dolarlık Raspberry Pi ile NVIDIA A30X&#x27;in lazer sigortaları bypass edildi ve 50 ekstra SM uyandırıldı.
-
-3.584&#x27;ten 7.168 CUDA çekirdeğine çıkan GA100 kalıbı, 230W güç limitinde voltaj daralmasıyla 1100 MHz altına çakılıyor.</title>
-      <description>Donanım dünyasında gece yarısı şoku: 5 dolarlık Raspberry Pi ile NVIDIA A30X&#x27;in lazer sigortaları bypass edildi ve 50 ekstra SM uyandırıldı.
-
-3.584&#x27;ten 7.168 CUDA çekirdeğine çıkan GA100 kalıbı, 230W güç limitinde voltaj daralmasıyla 1100 MHz altına çakılıyor.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797890198</guid>
-      <pubDate>Tue, 22 Dec 2026 00:56:38 +0300</pubDate>
     </item>
   </channel>
 </rss>
