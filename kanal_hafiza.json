@@ -1381,6 +1381,21 @@
       "anket_secenekleri": [],
       "konu_ozeti": "FreeSync ve G-Sync VRR teknolojilerinde V-Sync'in açık tutulması ve FPS'in Hz değerinin 3-4 birim altına limitlenmesiyle yırtılma ve gecikmenin önlenmesi teknik analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-25T18:56:15+03:00",
+      "dilim": "18:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798214175"
+      ],
+      "ana_tweetler": [
+        "Dark Souls III oyununa eklenen DS3LE Path Tracing modu, 2016 yapımı motoru sıfırdan aydınlatma mimarisiyle yeniliyor.",
+        "BVH ışın izleme hesapları 64 binity tarama yaparken, %1 Low FPS değerlerinde 14 ms frametime dalgalanması ve ağır VRAM tüketimi yaratıyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Dark Souls III Path Tracing (DS3LE) modunun ışın izleme yükü, BVH hesaplamaları, %1 Low FPS frametime dalgalanması ve VRAM tüketimi teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
