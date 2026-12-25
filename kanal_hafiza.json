@@ -1396,6 +1396,25 @@
       "anket_secenekleri": [],
       "konu_ozeti": "Dark Souls III Path Tracing (DS3LE) modunun ışın izleme yükü, BVH hesaplamaları, %1 Low FPS frametime dalgalanması ve VRAM tüketimi teknik analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-25T20:09:11+03:00",
+      "dilim": "20:30",
+      "aksiyon_tipi": "flood",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798218551"
+      ],
+      "ana_tweetler": [
+        "1/ Geleneksel Path Tracing donanımın en acımasız yüküdür. 4K'da piksel başına sekme hesaplamak BVH ağacını kilitler, RTX 4080'de bile frametime değerini 35 ms üzerine fırlatıp akıcılığı öldürür.",
+        "2/ BVH (Bounding Volume Hierarchy) yapısı, sahnede hareket eden her poligonu GPU RT çekirdeklerine sürekli yeniden sorgulatır. Devasa veri trafiği hem VRAM bant genişliğini tüketir hem de %1 Low FPS çöküşüne yol açar.",
+        "3/ Yeni geliştirilen 'Neural Path Tracing' motorları bu döngüyü kırıyor. Işınları fiziksel olarak takip etmek yerine sahnenin ışık yayılımı hafif sinir ağlarına (tiny neural networks) öğretilerek tahmin ediliyor.",
+        "4/ Tensor çekirdekleri matris hesaplarını işlerken RT birimleri üzerindeki traversal yükü %70 hafifliyor. Ağır gürültü giderici (denoiser) tampon gecikmesi ortadan kalktığı için RTX 4070 ile 60 FPS kilitlenebiliyor.",
+        "5/ En büyük devrim VRAM tarafında. Onlarca gigabayt tutan hızlandırma yapıları ve ara bellek kuyrukları yerine bellekte sadece megabaytlık nöral ağırlıklar tutuluyor. PCIe veri yolu baskısı sıfırlanıyor.",
+        "6/ Sınır nerede? Dinamik sahnelerde ışık aniden değiştiğinde modelin milisaniyelik gecikmeyle çıkarım yapması gerekiyor. Yine de saf donanım kaba kuvveti yerine nöral çıkarımın geleceğin tek yolu olduğu kesin."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Geleneksel Path Tracing'in BVH yapısı ve VRAM bant genişliği darboğazına karşı, RTX 4070 üzerinde 60 FPS sunan Tiny Neural Networks tabanlı Neural Path Tracing mimarisi ve Tensor çekirdeği optimizasyonu teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }

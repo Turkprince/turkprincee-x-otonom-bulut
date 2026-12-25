@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Fri, 25 Dec 2026 18:56:15 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:09:11 +0300</lastBuildDate>
+    <item>
+      <title>1/ Geleneksel Path Tracing donanımın en acımasız yüküdür. 4K&#x27;da piksel başına sekme hesaplamak BVH ağacını kilitler, RTX 4080&#x27;de bile frametime değerini 35 ms üzerine fırlatıp akıcılığı öldürür.</title>
+      <description>1/ Geleneksel Path Tracing donanımın en acımasız yüküdür. 4K&#x27;da piksel başına sekme hesaplamak BVH ağacını kilitler, RTX 4080&#x27;de bile frametime değerini 35 ms üzerine fırlatıp akıcılığı öldürür.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798218551</guid>
+      <pubDate>Fri, 25 Dec 2026 20:09:11 +0300</pubDate>
+    </item>
     <item>
       <title>Dark Souls III oyununa eklenen DS3LE Path Tracing modu, 2016 yapımı motoru sıfırdan aydınlatma mimarisiyle yeniliyor.</title>
       <description>Dark Souls III oyununa eklenen DS3LE Path Tracing modu, 2016 yapımı motoru sıfırdan aydınlatma mimarisiyle yeniliyor.</description>
@@ -196,12 +202,6 @@ Yarın 09:30&#x27;da $5 Pi ile 112 SM&#x27;e açılan GA100 silikonunun voltaj s
 Yarın 09:30&#x27;da $5 Pi ile 112 SM&#x27;e açılan GA100 silikonunun voltaj sınırlarını inceliyoruz.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797882063</guid>
       <pubDate>Mon, 21 Dec 2026 22:41:03 +0300</pubDate>
-    </item>
-    <item>
-      <title>1/ DDR5 bellek fiyatları Almanya pazarında Temmuz 2025 seviyesinin %614 katına ulaşarak tarihi bir eşik atlarken, bu devasa maliyet artışının yeni sistem toplamak isteyen oyuncular üzerindeki yıkıcı etkisini teknik ve ekonomik olarak masaya yatırıyoruz.</title>
-      <description>1/ DDR5 bellek fiyatları Almanya pazarında Temmuz 2025 seviyesinin %614 katına ulaşarak tarihi bir eşik atlarken, bu devasa maliyet artışının yeni sistem toplamak isteyen oyuncular üzerindeki yıkıcı etkisini teknik ve ekonomik olarak masaya yatırıyoruz.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797876733</guid>
-      <pubDate>Mon, 21 Dec 2026 21:12:13 +0300</pubDate>
     </item>
   </channel>
 </rss>
