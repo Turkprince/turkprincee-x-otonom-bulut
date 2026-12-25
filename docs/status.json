@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-25T15:22:00+03:00",
-  "durum": "Aktif — Son yayın: 15:00 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-25T17:23:14+03:00",
+  "durum": "Aktif — Son yayın: 16:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -65,6 +65,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-25T17:23:14+03:00",
+      "dilim": "16:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798208594"
+      ],
+      "ana_tweetler": [
+        "Rehberlerin en büyük yanılgısı: 'FreeSync veya G-Sync açtıysanız V-Sync kapatın.'\n\nVRR tavanına (Hz sınırına) çarptığınız an yırtılma başlar, frametime dağılır.\n\nDoğru kurgu:\n• FreeSync/G-Sync: Açık\n• Sürücü V-Sync: Açık\n• FPS Limiti: Hz eksi 3 (144 Hz için 141 FPS)"
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "FreeSync ve G-Sync VRR teknolojilerinde V-Sync'in açık tutulması ve FPS'in Hz değerinin 3-4 birim altına limitlenmesiyle yırtılma ve gecikmenin önlenmesi teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-25T15:22:00+03:00",
       "dilim": "15:00",
@@ -195,20 +209,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Giriş seviyesi dizüstü bilgisayarlarda yetersiz bellek ve depolama birimlerinin Windows 11 pagefile darboğazı, frametime sıçraması ve %1 Low FPS üzerindeki teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-23T05:52:47+03:00",
-      "dilim": "08:15",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797994367"
-      ],
-      "ana_tweetler": [
-        "Laptop alırken SODIMM slotu arayanların kaçırdığı detay:\n\nStandart DDR5 SODIMM 5600 MT/s sınırındayken, lehimli LPDDR5X 7500-8533 MT/s sunar.\n\nBu bant genişliği farkı, paylaşımlı belleği kullanan dahili GPU ve %1 Low FPS tarafında %25'e varan performans uçurumu yaratır."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Laptoplarda DDR5 SODIMM (5600 MT/s) ile lehimli LPDDR5X (8533 MT/s) bellek bant genişliği farkı; iGPU ve %1 Low FPS üzerindeki %25 performans etkisi analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
