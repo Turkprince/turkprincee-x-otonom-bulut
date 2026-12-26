@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sat, 26 Dec 2026 01:13:41 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:52:09 +0300</lastBuildDate>
+    <item>
+      <title>Kutuda &#x27;HDMI 2.1&#x27; yazması 4K 120 Hz alacağınız anlamına gelmez.
+
+HDMI Forum kuralı gereği 18 Gbps TMDS eski HDMI 2.0 portları da &#x27;HDMI 2.1&#x27; adıyla satılabiliyor.
+
+Cihazda 48 Gbps FRL (Fixed Rate Link) desteği yoksa 4:2:0 renk sıkıştırmasına mahkumsunuz.</title>
+      <description>Kutuda &#x27;HDMI 2.1&#x27; yazması 4K 120 Hz alacağınız anlamına gelmez.
+
+HDMI Forum kuralı gereği 18 Gbps TMDS eski HDMI 2.0 portları da &#x27;HDMI 2.1&#x27; adıyla satılabiliyor.
+
+Cihazda 48 Gbps FRL (Fixed Rate Link) desteği yoksa 4:2:0 renk sıkıştırmasına mahkumsunuz.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798285929</guid>
+      <pubDate>Sat, 26 Dec 2026 14:52:09 +0300</pubDate>
+    </item>
     <item>
       <title>Samsung 980 PRO modelinde 129 TB yazma sonrasında sürücü sağlığının %0&#x27;a düşmesi NAND flash ömrü algısını yıkıyor. 1 TB kapasite için taahhüt edilen TBW sınırının çok gerisinde yaşanan bu ani veri kaybı, eski nesil kontrolcü bellenimi kaynaklı dramatik bir aşınma krizi.</title>
       <description>Samsung 980 PRO modelinde 129 TB yazma sonrasında sürücü sağlığının %0&#x27;a düşmesi NAND flash ömrü algısını yıkıyor. 1 TB kapasite için taahhüt edilen TBW sınırının çok gerisinde yaşanan bu ani veri kaybı, eski nesil kontrolcü bellenimi kaynaklı dramatik bir aşınma krizi.</description>
@@ -192,16 +206,6 @@ Yarın 09:30&#x27;da: 680 Hz Tandem RGB QD-OLED panellerin 0.03 ms sınırını 
       <description>Modern Standby modunda kalan laptopların uyku esnasında fanları kapatıp 95°C sıcaklıkta PBT tuş başlıklarını eritmesi, yazılım tabanlı güç yönetiminin iflasıdır.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1797950673</guid>
       <pubDate>Tue, 22 Dec 2026 17:44:33 +0300</pubDate>
-    </item>
-    <item>
-      <title>Mağazalarda 32 GB DDR5 bellekli ve RTX 5060 ekran kartlı sistemler ucuz diye pazarlanıyor ama 4800 MHz CL42 çöp RAM&#x27;ler ile 1TB yavaş QLC NVMe SSD kullanılıyor.
-
-%1 Low FPS çöküşü yaşamamak için bellek latansına ve SSD IOPS değerine mutlaka bakın.</title>
-      <description>Mağazalarda 32 GB DDR5 bellekli ve RTX 5060 ekran kartlı sistemler ucuz diye pazarlanıyor ama 4800 MHz CL42 çöp RAM&#x27;ler ile 1TB yavaş QLC NVMe SSD kullanılıyor.
-
-%1 Low FPS çöküşü yaşamamak için bellek latansına ve SSD IOPS değerine mutlaka bakın.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1797944377</guid>
-      <pubDate>Tue, 22 Dec 2026 15:59:37 +0300</pubDate>
     </item>
   </channel>
 </rss>

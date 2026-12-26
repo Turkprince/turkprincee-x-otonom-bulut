@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-26T01:13:41+03:00",
-  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-26T14:52:09+03:00",
+  "durum": "Aktif — Son yayın: 15:00 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -72,6 +72,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-26T14:52:09+03:00",
+      "dilim": "15:00",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798285929"
+      ],
+      "ana_tweetler": [
+        "Kutuda 'HDMI 2.1' yazması 4K 120 Hz alacağınız anlamına gelmez.\n\nHDMI Forum kuralı gereği 18 Gbps TMDS eski HDMI 2.0 portları da 'HDMI 2.1' adıyla satılabiliyor.\n\nCihazda 48 Gbps FRL (Fixed Rate Link) desteği yoksa 4:2:0 renk sıkıştırmasına mahkumsunuz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "HDMI Forum kuralları nedeniyle eski 18 Gbps TMDS HDMI 2.0 portlarının HDMI 2.1 etiketiyle satılması, 48 Gbps FRL eksikliği ve 4K 120 Hz'de 4:2:0 subsampling mağaza tuzağı deşifresi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-26T01:13:41+03:00",
       "dilim": "01:30",
@@ -207,21 +221,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Windows 11 yerel NVMe sürücüsü optimizasyonları ve sahte NVMe SSD tuzaklarının IOPS, frametime ve %1 Low FPS üzerindeki teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-24T18:51:33+03:00",
-      "dilim": "18:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1798127493"
-      ],
-      "ana_tweetler": [
-        "Piyasada 221 dolara satılan sahte WD_Black SN850X SSD'ler DRAM yongası barındırmaz ve SLC önbelleği dolunca yazma hızı 110 MB/s seviyesine çakılır.",
-        "4K rastgele erişimde 180 ms gecikme üreten bu merdiven altı modeller, oyun yükleme sürelerini uzatır ve %1 Low FPS değerini taban ettirir."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Sahte NVMe SSD'lerde DRAM eksikliği, SLC cache çöküşü, 110 MB/s yazma sınırı ve %1 Low FPS üzerindeki yıkıcı etkisi analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
