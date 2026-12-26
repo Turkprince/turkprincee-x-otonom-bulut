@@ -1403,6 +1403,25 @@
       "anket_secenekleri": [],
       "konu_ozeti": "PS5'te 48 Hz VRR taban sınırı, 60 Hz modunda LFC çalışmaması kaynaklı 33.3 ms frametime judder'ı ve 120 Hz çıkışıyla LFC kare çiftleme telemetrisi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-26T20:46:59+03:00",
+      "dilim": "20:30",
+      "aksiyon_tipi": "flood",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798307219"
+      ],
+      "ana_tweetler": [
+        "1/ Ryzen 7 7800X3D, 32GB V-Color DDR5-6000 ve Asus X870E anakart üçlüsünün 1.004 dolara düşmesi cazip gelebilir. Ancak bu bileşenin gerçek performans potansiyelini anlamak için bellek latansı ve VRM faz yapısını incelemek şart.",
+        "2/ 32GB DDR5-6000 bellekler, Infinity Fabric saat hızını (FCLK) 3000 MHz seviyesinde senkronize tutarak bellek gecikmesini 55 nanometre altına çeker. Bu da %1 Low FPS değerlerinde %14'e varan kararlılık sağlar.",
+        "3/ Asus X870E anakart üzerindeki PCIe 5.0 veri yolu ve çoklu M.2 yuvaları, yüksek hızlı NVMe SSD'lerin IOPS performansını kesintisiz sunar. Ancak 16+2+2 fazlı VRM yapısı aşırı overclock senaryolarında bile termal eşiği korur.",
+        "4/ 7800X3D işlemcinin 96MB L3 V-Cache önbelleği, bellek gecikmesine olan bağımlılığı azaltarak oyunlarda ortalama FPS'ten ziyade frametime dalgalanmalarını ve takılmaları ortadan kaldırır.",
+        "5/ Bu tip donanım demetlerini alırken dikkat edilmesi gereken en kritik detay, güç kaynağının (PSU) 12V ripple değerleri ve geçici (transient) yük tepkilerine karşı sunduğu koruma devreleridir.",
+        "6/ Bütçe dostu görünen bu paketler, yanlış kasa seçimi veya yetersiz hava akışı yüzünden termal darboğaza girebilir. Donanım yatırımınızın karşılığını almak için kasa içi basınç dengesini mutlaka optimize edin."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Ryzen 7 7800X3D, V-Color DDR5-6000 ve Asus X870E anakart donanım demetinin FCLK senkronizasyonu, bellek gecikmesi, VRM faz yapısı ve %1 Low FPS üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
