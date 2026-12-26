@@ -198,6 +198,13 @@
       "soz_verilen_konu": "Ağ bağdaştırıcısında Large Send Offload (LSO) kapatılarak paket kuyruğu ve 25 ms ping jitterının önlenmesi mikro ipucu; yarın 09:30 Switch 2 T239 çip frekans analizi açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1798227601",
       "tamamlandi": false
+    },
+    {
+      "hedef_tarih": "2026-12-27",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "Ağ bağdaştırıcısında Akış Denetimi (Flow Control) kapatılarak tampon taşması kaynaklı 40 ms ping gecikmesi sıçramasının önlenmesi mikro ipucu; yarın 09:30 Moore Threads 64 GB VRAM GPU mimarisi analizi açık döngüsü.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1798314179",
+      "tamamlandi": false
     }
   ],
   "son_14_gun_konu_hafizasi": [
@@ -1421,6 +1428,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Ryzen 7 7800X3D, V-Color DDR5-6000 ve Asus X870E anakart donanım demetinin FCLK senkronizasyonu, bellek gecikmesi, VRM faz yapısı ve %1 Low FPS üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-26T22:42:59+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798314179"
+      ],
+      "ana_tweetler": [
+        "Ağ kartınızda Akış Denetimi açıksa, paket tamponu dolduğunda iletilen duraklatma çerçeveleri 40 ms ping sıçraması yaratır. Aygıt Yöneticisi'nden kapatın.\n\nYarın 09:30'da Moore Threads'in 64 GB VRAM'li yeni GPU mimarisini telemetriyle inceliyoruz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Ağ bağdaştırıcısında Akış Denetimi (Flow Control) kapatılarak tampon taşması kaynaklı 40 ms ping gecikmesi sıçramasının önlenmesi mikro ipucu; yarın 09:30 Moore Threads 64 GB VRAM GPU mimarisi analizi açık döngüsü.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
