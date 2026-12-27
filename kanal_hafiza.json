@@ -7,7 +7,7 @@
     "konum": "Türkiye",
     "korumali_hesap_kilidi_acildi": true,
     "katilim_tarihi": "2015-09",
-    "son_takipci_sayisi": 21,
+    "son_takipci_sayisi": 22,
     "aktif_faz": 1,
     "faz_kurallari": {
       "1": "0-2999 takipçi: Saf Büyüme ve Merak. Sıfır satış linki/reklam. Yer imi, RT, yorum, profil ziyareti ve büyük hesaplara değer katan yanıt/alıntı odaklı.",
@@ -1412,6 +1412,24 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Fallout 4 oyununun decompilation süreci, DX12 ve DLSS entegrasyonu ile %1 Low FPS ve frametime üzerindeki teknik iyileştirme analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-27T19:58:32+03:00",
+      "dilim": "20:30",
+      "aksiyon_tipi": "flood",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798390712"
+      ],
+      "ana_tweetler": [
+        "1/ Samsung Display 1.100 Hz QD-OLED panelleri duyurdu. Asıl devrim çılgın tazeleme hızı değil; yıllardır metinleri bozan üçgen piksel diziliminin yerini V-Stripe standart RGB yapısına bırakması.",
+        "2/ Mevcut QD-OLED panellerde üçgen subpixel geometrisi kullanılır. Windows ClearType ise yatay RGB şeritlerine göre optimize edilmiştir. Sonuç: Harflerin kenarlarında yeşil ve macenta renk saçaklanması (fringing) oluşur.",
+        "3/ Yeni V-Stripe mimarisi alt pikselleri dikey ve sıralı yerleştirerek Windows'un alt piksel kenar yumuşatma motoruyla tam uyum sağlıyor. Böylece kod yazarken veya metin okurken oluşan font bulanıklığı donanımsal olarak bitiyor.",
+        "4/ 1.100 Hz tarafında ise fiziksel sınırlar zorlanıyor: Kare süresi tam 0.90 milisaniyeye iniyor. Bu veriyi aktarmak için DisplayPort 2.1 UHBR20 (80 Gbps) bile yetmiyor; 3:1 DSC sıkıştırma ve devasa GPU PCIe bant genişliği şart.",
+        "5/ Özetle 1.100 Hz saf bir e-spor pazarlaması olsa da, V-Stripe RGB dizilimi QD-OLED'i nihayet hem oyun hem iş için kusursuz kılan asıl teknik sıçramadır. Panel alırken piksel dizilimine dikkat edin."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Samsung 1100 Hz QD-OLED duyurusu, V-Stripe RGB subpixel dizilimi ile Windows ClearType metin saçaklanması (color fringing) çözümünün teknik analizi ve 0.90 ms kare süresinde DP 2.1 UHBR20 DSC bant genişliği gereksinimi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

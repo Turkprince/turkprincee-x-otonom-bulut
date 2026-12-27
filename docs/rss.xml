@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sun, 27 Dec 2026 18:44:32 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:58:32 +0300</lastBuildDate>
+    <item>
+      <title>1/ Samsung Display 1.100 Hz QD-OLED panelleri duyurdu. Asıl devrim çılgın tazeleme hızı değil; yıllardır metinleri bozan üçgen piksel diziliminin yerini V-Stripe standart RGB yapısına bırakması.</title>
+      <description>1/ Samsung Display 1.100 Hz QD-OLED panelleri duyurdu. Asıl devrim çılgın tazeleme hızı değil; yıllardır metinleri bozan üçgen piksel diziliminin yerini V-Stripe standart RGB yapısına bırakması.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798390712</guid>
+      <pubDate>Sun, 27 Dec 2026 19:58:32 +0300</pubDate>
+    </item>
     <item>
       <title>Fallout 4 motorunun günler önce tam kaynak kodunun decompile edilmesiyle DX12, yerel DLSS ve Ray Tracing entegrasyonu yapıldı. Modcular bu sayede %1 Low FPS değerini ikiye katlarken frametime sıçramalarını tamamen ortadan kaldıran yeni bir optimizasyon dönemi başlattı.</title>
       <description>Fallout 4 motorunun günler önce tam kaynak kodunun decompile edilmesiyle DX12, yerel DLSS ve Ray Tracing entegrasyonu yapıldı. Modcular bu sayede %1 Low FPS değerini ikiye katlarken frametime sıçramalarını tamamen ortadan kaldıran yeni bir optimizasyon dönemi başlattı.</description>
@@ -188,20 +194,6 @@ Yarın 09:30&#x27;da açık kaynak NVDRIVER sürücüsünün gerçek gücü masa
       <description>Piyasada 221 dolara satılan sahte WD_Black SN850X SSD&#x27;ler DRAM yongası barındırmaz ve SLC önbelleği dolunca yazma hızı 110 MB/s seviyesine çakılır.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1798127493</guid>
       <pubDate>Thu, 24 Dec 2026 18:51:33 +0300</pubDate>
-    </item>
-    <item>
-      <title>5.000 MB/s etiketli ucuz NVMe SSD indirimlerindeki büyük tuzak:
-
-Yerleşik DRAM önbelleği bulunmayan HMB modellerde SLC yazma tamponu dolduğu an hız 120 MB/s seviyesine (HDD hızına) çakılır.
-
-4K rastgele gecikme 150 ms üzerine fırlar; oyun yükleme ve Windows anlık donar.</title>
-      <description>5.000 MB/s etiketli ucuz NVMe SSD indirimlerindeki büyük tuzak:
-
-Yerleşik DRAM önbelleği bulunmayan HMB modellerde SLC yazma tamponu dolduğu an hız 120 MB/s seviyesine (HDD hızına) çakılır.
-
-4K rastgele gecikme 150 ms üzerine fırlar; oyun yükleme ve Windows anlık donar.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1798115343</guid>
-      <pubDate>Thu, 24 Dec 2026 15:29:03 +0300</pubDate>
     </item>
   </channel>
 </rss>
