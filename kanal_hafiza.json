@@ -209,65 +209,6 @@
   ],
   "son_14_gun_konu_hafizasi": [
     {
-      "tarih_tsi": "2026-12-13T07:22:15+03:00",
-      "dilim": "08:15",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797135735"
-      ],
-      "ana_tweetler": [
-        "Monitörlerde HDMI 2.1 etiketi büyük bir F/P tuzağıdır.\n\nHDMI Forum kuralı gereği HDMI 2.0 portlar da 2.1 adıyla satılabiliyor.\n\nKutuda FRL (48 Gbps) yazmıyorsa TMDS ile 18 Gbps'e kilitlenirsiniz. 4K 120Hz yerine 4K 60Hz ve 4:2:0 renk sıkıştırmasına mahkum kalırsınız."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "HDMI 2.1 etiketli monitörlerde FRL (48 Gbps) yerine TMDS (18 Gbps) bant genişliği tuzağı, 4K 120Hz yerine 4K 60Hz 4:2:0 renk sıkışması F/P analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-13T09:07:10+03:00",
-      "dilim": "09:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797142030"
-      ],
-      "ana_tweetler": [
-        "Tandem OLED paneller iki kat yüksek parlaklık değil, aynı 1000 nit tepe değerini yarı akım yoğunluğuyla üretir.\n\nPiksel başına düşen termal yük %40 azalınca ABL agresifliği kırılır ve hızla aşınan mavi emisyon katmanının yanma ömrü 4 kata kadar uzar."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Tandem OLED panellerde çift katmanlı yapı, akım yoğunluğu, ABL davranışı, termal stres ve mavi emisyon alt piksel ömrü teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-13T11:47:26+03:00",
-      "dilim": "11:20",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797151646"
-      ],
-      "ana_tweetler": [
-        "1 Gbps fiber alsanız bile oyunda ani ping sıçramasının sebebi hız değil, Bufferbloat.\n\nAğ yüke bindiğinde router'ın ilkel FIFO kuyruğu şişer; gecikme 4 ms'den 180 ms'ye fırlar.\n\nÇözüm paket büyütmek değil, SQM (CAKE/FQ-CoDel) açarak kuyruk gecikmesini sıfırlamaktır."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Ağ gecikmesinde bant genişliği yanılgısı, router FIFO kuyruk şişmesi (Bufferbloat) ve SQM (CAKE/FQ-CoDel) ile ping dalgalanmasını önleme teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-13T12:50:20+03:00",
-      "dilim": "13:00",
-      "aksiyon_tipi": "anket",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797155420"
-      ],
-      "ana_tweetler": [
-        "Rekabetçi FPS için hangisi?\n\n500Hz Fast-IPS: 2.0 ms kare penceresi, maksimum tarama hızı ama 1.5 ms GtG sınırında overshoot riski.\n\n240Hz OLED: 4.16 ms kare penceresi ama 0.03 ms anlık piksel yanıtı, sıfır hareket bulanıklığı ve kusursuz netlik."
-      ],
-      "anket_secenekleri": [
-        "500Hz Fast-IPS (Tarama)",
-        "240Hz OLED (0.03ms GtG)"
-      ],
-      "konu_ozeti": "500Hz Fast-IPS (2.0 ms yenileme penceresi, GtG sınırı) ile 240Hz OLED (0.03 ms piksel tepkisi, hareket netliği) rekabetçi monitör tercihi anketi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
       "tarih_tsi": "2026-12-13T23:07:19+03:00",
       "dilim": "23:15",
       "aksiyon_tipi": "tek_tweet",
@@ -1429,6 +1370,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "RTX 3090 üzerinde OS, Linux ve CUDA katmanları atlanarak Alibaba Qwen4 35B yapay zekâ modelinin saniyede 300 token hızla çalıştırılması ve llama.cpp'ye karşı 2.6x hız avantajı analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-27T14:54:01+03:00",
+      "dilim": "15:00",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798372441"
+      ],
+      "ana_tweetler": [
+        "Mağazalarda '80+ Gold' etiketine kanıp kaliteli PSU aldığınızı sanmayın.\n\n80 Plus sadece enerji verimliliğini ölçer; voltaj kalitesini değil. Grup regülasyonlu ucuz bir Gold PSU, 12V kanalında 110 mV ripple üretip GPU VRM'lerini yıpratırken DC-DC mimarisi 25 mV tutar."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "80 Plus Gold sertifikasının yalnızca verimlilik olduğu, grup regülasyonlu ucuz PSU'ların 12V kanalında 110 mV ripple üreterek GPU VRM'lerini yıpratması ve DC-DC bağımsız regülasyonun 25 mV ripple avantajı mağaza tuzağı analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
