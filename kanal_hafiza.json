@@ -1399,6 +1399,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "Oyuncu farelerinde 8.000 Hz polling rate donanım kesmesi (DPC/interrupt) yükünün CPU render iş parçacığını boğması, mikro takılmalar ve %1 Low FPS üzerindeki negatif etkisi teknik analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-27T18:44:32+03:00",
+      "dilim": "18:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798386272"
+      ],
+      "ana_tweetler": [
+        "Fallout 4 motorunun günler önce tam kaynak kodunun decompile edilmesiyle DX12, yerel DLSS ve Ray Tracing entegrasyonu yapıldı. Modcular bu sayede %1 Low FPS değerini ikiye katlarken frametime sıçramalarını tamamen ortadan kaldıran yeni bir optimizasyon dönemi başlattı."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Fallout 4 oyununun decompilation süreci, DX12 ve DLSS entegrasyonu ile %1 Low FPS ve frametime üzerindeki teknik iyileştirme analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
