@@ -1385,6 +1385,20 @@
       "anket_secenekleri": [],
       "konu_ozeti": "80 Plus Gold sertifikasının yalnızca verimlilik olduğu, grup regülasyonlu ucuz PSU'ların 12V kanalında 110 mV ripple üreterek GPU VRM'lerini yıpratması ve DC-DC bağımsız regülasyonun 25 mV ripple avantajı mağaza tuzağı analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-27T17:06:06+03:00",
+      "dilim": "16:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798380366"
+      ],
+      "ana_tweetler": [
+        "Farelerde 8.000 Hz polling rate pazarlaması saf bir tuzak.\n\nSaniyede 8.000 donanım kesmesi (DPC) CPU render iş parçacığını boğar. Ortalama FPS yüksek görünse de %1 Low FPS %30 çökerek mikro takılma üretir.\n\nSaf stabilite ve gecikme için ideal tavan hâlâ 1.000 Hz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Oyuncu farelerinde 8.000 Hz polling rate donanım kesmesi (DPC/interrupt) yükünün CPU render iş parçacığını boğması, mikro takılmalar ve %1 Low FPS üzerindeki negatif etkisi teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
