@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sun, 27 Dec 2026 19:58:32 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:18:24 +0300</lastBuildDate>
+    <item>
+      <title>Online oyunlarda ping sıçraması yaşıyorsanız Nagle algoritmasını kapatın.
+
+Regedit&#x27;te TcpAckFrequency ve TCPNoDelay değerini 1 yapmak ACK beklemesini bitirip 15 ms kazandırır.
+
+Yarın 09:30&#x27;da Linux 7.5 ile AMD Strix Halo mimarisinin oyun testlerini inceliyoruz.</title>
+      <description>Online oyunlarda ping sıçraması yaşıyorsanız Nagle algoritmasını kapatın.
+
+Regedit&#x27;te TcpAckFrequency ve TCPNoDelay değerini 1 yapmak ACK beklemesini bitirip 15 ms kazandırır.
+
+Yarın 09:30&#x27;da Linux 7.5 ile AMD Strix Halo mimarisinin oyun testlerini inceliyoruz.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798402704</guid>
+      <pubDate>Sun, 27 Dec 2026 23:18:24 +0300</pubDate>
+    </item>
     <item>
       <title>1/ Samsung Display 1.100 Hz QD-OLED panelleri duyurdu. Asıl devrim çılgın tazeleme hızı değil; yıllardır metinleri bozan üçgen piksel diziliminin yerini V-Stripe standart RGB yapısına bırakması.</title>
       <description>1/ Samsung Display 1.100 Hz QD-OLED panelleri duyurdu. Asıl devrim çılgın tazeleme hızı değil; yıllardır metinleri bozan üçgen piksel diziliminin yerini V-Stripe standart RGB yapısına bırakması.</description>
@@ -188,12 +202,6 @@ Yarın 09:30&#x27;da açık kaynak NVDRIVER sürücüsünün gerçek gücü masa
       <description>1/ 14 GB/s vadine kanıp aldığınız PCIe 5.0 SSD, 4K QD1 rastgele okuma testinde 75 MB/s seviyesine çakılıyor. Sürücü ve NVMe mimarisi ezber bozacak.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1798131831</guid>
       <pubDate>Thu, 24 Dec 2026 20:03:51 +0300</pubDate>
-    </item>
-    <item>
-      <title>Piyasada 221 dolara satılan sahte WD_Black SN850X SSD&#x27;ler DRAM yongası barındırmaz ve SLC önbelleği dolunca yazma hızı 110 MB/s seviyesine çakılır.</title>
-      <description>Piyasada 221 dolara satılan sahte WD_Black SN850X SSD&#x27;ler DRAM yongası barındırmaz ve SLC önbelleği dolunca yazma hızı 110 MB/s seviyesine çakılır.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1798127493</guid>
-      <pubDate>Thu, 24 Dec 2026 18:51:33 +0300</pubDate>
     </item>
   </channel>
 </rss>
