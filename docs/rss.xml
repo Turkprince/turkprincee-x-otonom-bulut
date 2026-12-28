@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Mon, 28 Dec 2026 03:07:38 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:18:32 +0300</lastBuildDate>
+    <item>
+      <title>HBM4E bellek yığınlarında EUV litografi kapasitesinin %58&#x27;i GPU kalıplarından ziyade bellek katmanlarına akıyor.
+
+SK hynix&#x27;in 8 katmanlı 32GB yığınları silisyum maliyetini ve veri yolu bant genişliğini 3.2 TB/sn seviyesine taşıyor.</title>
+      <description>HBM4E bellek yığınlarında EUV litografi kapasitesinin %58&#x27;i GPU kalıplarından ziyade bellek katmanlarına akıyor.
+
+SK hynix&#x27;in 8 katmanlı 32GB yığınları silisyum maliyetini ve veri yolu bant genişliğini 3.2 TB/sn seviyesine taşıyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798467512</guid>
+      <pubDate>Mon, 28 Dec 2026 17:18:32 +0300</pubDate>
+    </item>
     <item>
       <title>Xbox Series S donanımı el konsoluna dönüştürüldü: 1080p AMOLED panel ve özel buhar odası soğutması entegre edildi.
 
@@ -192,20 +202,6 @@ Yeni taşınabilir cihazlarda %60 aşınmış 2021 üretimi çıkma UFS flash sa
 Tükenen pSLC yazma önbelleği 4K IOPS&#x27;u çökertiyor; doku yüklenirken frametime 180 ms&#x27;ye fırlayıp %1 Low FPS&#x27;i sıfırlıyor.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1798150322</guid>
       <pubDate>Fri, 25 Dec 2026 01:12:02 +0300</pubDate>
-    </item>
-    <item>
-      <title>Aygıt Yöneticisi&#x27;nde HPET açık kaldığında CPU&#x27;ya sürekli kesme yollayıp DPC gecikmesini 800 µs üstüne fırlatır.
-
-HPET&#x27;i kapatıp donanımsal TSC sayacına geçmek %1 Low FPS dalgalanmasını keser.
-
-Yarın 09:30&#x27;da açık kaynak NVDRIVER sürücüsünün gerçek gücü masada.</title>
-      <description>Aygıt Yöneticisi&#x27;nde HPET açık kaldığında CPU&#x27;ya sürekli kesme yollayıp DPC gecikmesini 800 µs üstüne fırlatır.
-
-HPET&#x27;i kapatıp donanımsal TSC sayacına geçmek %1 Low FPS dalgalanmasını keser.
-
-Yarın 09:30&#x27;da açık kaynak NVDRIVER sürücüsünün gerçek gücü masada.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1798141750</guid>
-      <pubDate>Thu, 24 Dec 2026 22:49:10 +0300</pubDate>
     </item>
   </channel>
 </rss>
