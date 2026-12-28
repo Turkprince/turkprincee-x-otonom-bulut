@@ -212,6 +212,13 @@
       "soz_verilen_konu": "Kayıt Defteri'nde TcpAckFrequency ve TCPNoDelay ile Nagle algoritması kapatılarak ACK kuyruğu ve 15 ms ping jitterının önlenmesi mikro ipucu; yarın 09:30 Linux 7.5 çekirdeği ve AMD Strix Halo mimarisi analiz açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1798402704",
       "tamamlandi": false
+    },
+    {
+      "hedef_tarih": "2026-12-29",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "Windows Kayıt Defteri SystemResponsiveness ayarının 0 yapılarak arka plan CPU rezervasyonunun kaldırılması ve %1 Low FPS dalgalanmalarının önlenmesi mikro ipucu; yarın 09:30 KytyPS5 shader çevrim analizi açık döngüsü.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1798485646",
+      "tamamlandi": false
     }
   ],
   "son_14_gun_konu_hafizasi": [
@@ -1411,6 +1418,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "SK hynix sHBM dikey 3D DRAM istifleme teknolojisinin bant genişliği, gecikme ve termal eşik aşımı teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-28T22:20:46+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798485646"
+      ],
+      "ana_tweetler": [
+        "Kayıt Defteri SystemProfile altındaki SystemResponsiveness değerini 20'den 0 yapın. Windows'un arka plan servislerine ayırdığı %20 CPU payı kalkar, %1 Low FPS sıçramaları kesilir.\n\nYarın 09:30'da KytyPS5 katmanının PC shader çevrim darboğazı analizinde görüşürüz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Windows Kayıt Defteri SystemResponsiveness ayarının 0 yapılarak arka plan CPU rezervasyonunun kaldırılması ve %1 Low FPS dalgalanmalarının önlenmesi mikro ipucu; yarın 09:30 KytyPS5 shader çevrim analizi açık döngüsü.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
