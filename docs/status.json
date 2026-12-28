@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-27T23:18:24+03:00",
-  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-28T03:07:38+03:00",
+  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 22,
@@ -86,6 +86,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-28T03:07:38+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798416458"
+      ],
+      "ana_tweetler": [
+        "Xbox Series S donanımı el konsoluna dönüştürüldü: 1080p AMOLED panel ve özel buhar odası soğutması entegre edildi.\n\n74W çeken APU, 50 Wh bataryayla 45 dk dayanıyor. SoC 78°C altında tutularak 4 TFLOPS RDNA 2 gücüyle yerel 60 FPS el konsoluna taşındı."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Xbox Series S donanımının 1080p AMOLED ekran, 50 Wh batarya ve buhar odasıyla el konsoluna modlanması, 74W APU tüketimi ve termal sınır analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-27T23:18:24+03:00",
       "dilim": "23:15",
@@ -220,20 +234,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "PS5'te 48 Hz VRR taban sınırı, 60 Hz modunda LFC çalışmaması kaynaklı 33.3 ms frametime judder'ı ve 120 Hz çıkışıyla LFC kare çiftleme telemetrisi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-26T16:51:07+03:00",
-      "dilim": "16:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1798293067"
-      ],
-      "ana_tweetler": [
-        "GTX 1080 Ti ile Ray Tracing bypass edilip 60 FPS alındığı iddiası teknik bir yanılgı.\n\nRT Core ve Mesh Shader olmayan Pascal'da BVH hesabı ALU'ya biner. Ortalama 60 FPS çıksa bile %1 Low FPS 12'ye çakılır, 85 ms frametime spike kaçınılmazdır."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "GTX 1080 Ti Pascal mimarisinde DXR ve Ray Tracing bypass modlarının RT Core ve Mesh Shader eksikliği nedeniyle ALU darboğazı, 85 ms frametime spike ve 12 %1 Low FPS çöküşü analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
