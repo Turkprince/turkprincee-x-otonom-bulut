@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-28T22:20:46+03:00",
-  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-29T01:31:24+03:00",
+  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 22,
@@ -93,6 +93,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-29T01:31:24+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798497084"
+      ],
+      "ana_tweetler": [
+        "710 Hz IPS paneller fizik kurallarını bükemez. AOC'un yeni monitöründe 710 Hz, her kare için yalnızca 1.40 ms süre tanır.\n\nMevcut Fast IPS likit kristaller 1 ms GtG altına inemediği için piksel geçişi yetişemez; aşırı overdrive kaynaklı inverse ghosting kaçınılmazdır."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "AOC Q27G41SE6 710 Hz Fast IPS monitör analizi; 1.40 ms kare tarama penceresine karşın likit kristal piksel tepki süresinin (GtG) yetersizliği ve aşırı overdrive kaynaklı inverse ghosting sınırları.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-28T22:20:46+03:00",
       "dilim": "23:15",
@@ -226,21 +240,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "80 Plus Gold sertifikasının yalnızca verimlilik olduğu, grup regülasyonlu ucuz PSU'ların 12V kanalında 110 mV ripple üreterek GPU VRM'lerini yıpratması ve DC-DC bağımsız regülasyonun 25 mV ripple avantajı mağaza tuzağı analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-27T03:00:09+03:00",
-      "dilim": "01:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1798329609"
-      ],
-      "ana_tweetler": [
-        "Gece yarısı sızıntılarında esen RTX 3090 rüzgârı: Altı yıllık kart, OS ve CUDA katmanını tamamen atlayan özel bir yazılımla Alibaba Qwen4 35B modelinde saniyede 300 token barajını aştı.",
-        "Standart llama.cpp mimarisine kıyasla 2.6 kat daha hızlı çalışan bu ham donanım gücü, yerel yapay zekâ iş yüklerinde VRAM bant genişliği ve Tensor çekirdeklerinin ne kadar esnek kullanılabileceğini kanıtlıyor."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "RTX 3090 üzerinde OS, Linux ve CUDA katmanları atlanarak Alibaba Qwen4 35B yapay zekâ modelinin saniyede 300 token hızla çalıştırılması ve llama.cpp'ye karşı 2.6x hız avantajı analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
