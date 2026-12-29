@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-29T23:04:25+03:00",
-  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-30T01:00:39+03:00",
+  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 22,
@@ -100,6 +100,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-30T01:00:39+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798581639"
+      ],
+      "ana_tweetler": [
+        "Xbox 360 mimarisi nihayet emülatörsüz kırıldı: Gears of War: Judgment doğrudan yerel PC koduyla çalıştırıldı.\n\nXenia derleme katmanı atlandığı için CPU gecikmesi 0'a indi; native motora Path Tracing BVH ve kare üretimi entegre edildi. Konsol portlarında yeni çağ."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Gears of War: Judgment Xbox 360 kodunun PC'ye statik yeniden derlenmesi, Xenia emülatör katmanının kaldırılması, Path Tracing BVH ve yerel kare üretimi entegrasyonu teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-29T23:04:25+03:00",
       "dilim": "23:15",
@@ -235,20 +249,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "SK hynix HBM4E 8-high 32GB bellek yığınlarının EUV litografi ve bant genişliği telemetri analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-28T03:07:38+03:00",
-      "dilim": "01:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1798416458"
-      ],
-      "ana_tweetler": [
-        "Xbox Series S donanımı el konsoluna dönüştürüldü: 1080p AMOLED panel ve özel buhar odası soğutması entegre edildi.\n\n74W çeken APU, 50 Wh bataryayla 45 dk dayanıyor. SoC 78°C altında tutularak 4 TFLOPS RDNA 2 gücüyle yerel 60 FPS el konsoluna taşındı."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Xbox Series S donanımının 1080p AMOLED ekran, 50 Wh batarya ve buhar odasıyla el konsoluna modlanması, 74W APU tüketimi ve termal sınır analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

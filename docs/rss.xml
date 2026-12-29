@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Tue, 29 Dec 2026 23:04:25 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:00:39 +0300</lastBuildDate>
+    <item>
+      <title>Xbox 360 mimarisi nihayet emülatörsüz kırıldı: Gears of War: Judgment doğrudan yerel PC koduyla çalıştırıldı.
+
+Xenia derleme katmanı atlandığı için CPU gecikmesi 0&#x27;a indi; native motora Path Tracing BVH ve kare üretimi entegre edildi. Konsol portlarında yeni çağ.</title>
+      <description>Xbox 360 mimarisi nihayet emülatörsüz kırıldı: Gears of War: Judgment doğrudan yerel PC koduyla çalıştırıldı.
+
+Xenia derleme katmanı atlandığı için CPU gecikmesi 0&#x27;a indi; native motora Path Tracing BVH ve kare üretimi entegre edildi. Konsol portlarında yeni çağ.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798581639</guid>
+      <pubDate>Wed, 30 Dec 2026 01:00:39 +0300</pubDate>
+    </item>
     <item>
       <title>Ekran kartında Interrupt Moderation kapatılarak MSI yığın kuyruğu optimize edilir ve %1 Low FPS sıçramaları önlenir.
 Yarın 09:30&#x27;da GIGABYTE yeni nesil OLED panellerin mhz ve tarama penceresi sınırlarını inceleyeceğiz.</title>
@@ -172,16 +182,6 @@ Yarın 09:30&#x27;da Moore Threads&#x27;in 64 GB VRAM&#x27;li yeni GPU mimarisin
 Çözüm: TV çıkışını 120 Hz&#x27;e zorlamak. LFC aktifleşir, 40 FPS bile 80 Hz ile çift taranıp akıcı kalır.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1798301758</guid>
       <pubDate>Sat, 26 Dec 2026 19:15:58 +0300</pubDate>
-    </item>
-    <item>
-      <title>GTX 1080 Ti ile Ray Tracing bypass edilip 60 FPS alındığı iddiası teknik bir yanılgı.
-
-RT Core ve Mesh Shader olmayan Pascal&#x27;da BVH hesabı ALU&#x27;ya biner. Ortalama 60 FPS çıksa bile %1 Low FPS 12&#x27;ye çakılır, 85 ms frametime spike kaçınılmazdır.</title>
-      <description>GTX 1080 Ti ile Ray Tracing bypass edilip 60 FPS alındığı iddiası teknik bir yanılgı.
-
-RT Core ve Mesh Shader olmayan Pascal&#x27;da BVH hesabı ALU&#x27;ya biner. Ortalama 60 FPS çıksa bile %1 Low FPS 12&#x27;ye çakılır, 85 ms frametime spike kaçınılmazdır.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1798293067</guid>
-      <pubDate>Sat, 26 Dec 2026 16:51:07 +0300</pubDate>
     </item>
   </channel>
 </rss>
