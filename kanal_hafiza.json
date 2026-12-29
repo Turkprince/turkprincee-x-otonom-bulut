@@ -223,52 +223,6 @@
   ],
   "son_14_gun_konu_hafizasi": [
     {
-      "tarih_tsi": "2026-12-15T10:24:22+03:00",
-      "dilim": "09:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797319462"
-      ],
-      "ana_tweetler": [
-        "Intel Nova Lake ile yerel DDR5-8000 desteği geliyor ama 32 GB kitler 710 dolardan başlıyor.\n\nİşlemciden pahalı RAM dönemi: IMC Gear 2 modunda 128 GB/s teorik bant genişliği vadetse de oyunlarda %1 Low FPS farkı %4'ü aşmayacak donanıma bu parayı vermek mantık dışı."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Intel Nova Lake mimarisinde yerel DDR5-8000 bellek desteği, 710 dolarlık 32 GB kit maliyeti, Gear 2 IMC ve %1 Low FPS kazanımının dengesizliği analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-15T13:05:03+03:00",
-      "dilim": "13:00",
-      "aksiyon_tipi": "anket",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797329103"
-      ],
-      "ana_tweetler": [
-        "220W tepe yükündeki modern bir CPU için sistem kuruyorsunuz.\n\nPompa arızası, sızıntı ve sıvı buharlaşması riskine rağmen 360mm AIO mu; 3-5°C daha sıcak çalışan sıfır riskli çift kule hava soğutma mı?\n\nHangisi daha rasyonel?"
-      ],
-      "anket_secenekleri": [
-        "360mm AIO Sıvı Soğutma",
-        "Çift Kule Hava Soğutma",
-        "Agresif Undervolt + Hava"
-      ],
-      "konu_ozeti": "Yüksek TDP'li modern işlemcilerde 360mm AIO sıvı soğutma risk/verim dengesi ile çift kule hava soğutma dayanıklılığı tercihi anketi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-15T15:16:01+03:00",
-      "dilim": "15:00",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797336961"
-      ],
-      "ana_tweetler": [
-        "\"250 GB SSD alanı\" diye satılan oyun depolama zorunluluğu, %1 Low FPS ve frametime optimizasyonunu kurtarmaz.\n\nSaniyede 7000 MB/s okuma diyen pazarlama etiketlerine kanmayın; 4K doku sıkıştırma algoritmaları ve zayıf rastgele okuma IOPS değerleri asıl takılma sebebidir."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Oyun depolama gereksinimleri, 250 GB SSD alanı efsanesi, rastgele okuma IOPS değeri ve frametime üzerindeki teknik etkileri.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
       "tarih_tsi": "2026-12-15T16:43:03+03:00",
       "dilim": "16:30",
       "aksiyon_tipi": "tek_tweet",
@@ -1432,6 +1386,22 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "PCIe 3.0 anakartlarda PCIe 4.0 x8 arabirimli ekran kartı kullanımında VRAM taşması sonucu 8 GB/s bant genişliği darboğazı, frametime fırlaması ve %1 Low FPS çöküşü F/P analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-29T16:36:16+03:00",
+      "dilim": "16:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798551376"
+      ],
+      "ana_tweetler": [
+        "RTX 40 serisinde kilitli CUDA çekirdeklerinin VBIOS flahs gerekmeden açıldığı iddiaları tavan yaptı ama gerçeği atlıyorsunuz.",
+        "230W TGP sınırındaki bir silikona fazladan SM birimleri eklemek, VRM fazlarını doğrudan aşırı akım korumasına sokar.",
+        "Termal eşik aşımı ve Vdroop kaynaklı voltaj dalgalanması, kazanılan %5 hesaplama gücünü %15 frametime çöküşüyle cezalandırır."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "RTX 40 serisi kilitli CUDA çekirdeklerinin VBIOS'suz açılması aracının TGP, VRM ve frametime üzerindeki teknik riskleri analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
