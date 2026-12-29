@@ -219,6 +219,13 @@
       "soz_verilen_konu": "Windows Kayıt Defteri SystemResponsiveness ayarının 0 yapılarak arka plan CPU rezervasyonunun kaldırılması ve %1 Low FPS dalgalanmalarının önlenmesi mikro ipucu; yarın 09:30 KytyPS5 shader çevrim analizi açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1798485646",
       "tamamlandi": false
+    },
+    {
+      "hedef_tarih": "2026-12-30",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "Ağ bağdaştırıcısında Interrupt Moderation kapatılarak paket kuyruğu ve ping jitterının önlenmesi mikro ipucu; yarın 09:30 GIGABYTE 5. nesil OLED panellerin tarama penceresi analizi açık döngüsü.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1798574665",
+      "tamamlandi": false
     }
   ],
   "son_14_gun_konu_hafizasi": [
@@ -1406,6 +1413,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Intel Core Ultra 7 4850K Nova Lake işlemcisinin 144 MB L3 BFC önbellek mimarisi, AMD 3D V-Cache rekabeti, L3 gecikmesi, DDR5 bellek darboğazının önlenmesi ve %1 Low FPS üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-29T23:04:25+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798574665"
+      ],
+      "ana_tweetler": [
+        "Ekran kartında Interrupt Moderation kapatılarak MSI yığın kuyruğu optimize edilir ve %1 Low FPS sıçramaları önlenir.\nYarın 09:30'da GIGABYTE yeni nesil OLED panellerin mhz ve tarama penceresi sınırlarını inceleyeceğiz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Ağ bağdaştırıcısında Interrupt Moderation kapatılarak paket kuyruğu ve ping jitterının önlenmesi mikro ipucu; yarın 09:30 GIGABYTE 5. nesil OLED panellerin tarama penceresi analizi açık döngüsü.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

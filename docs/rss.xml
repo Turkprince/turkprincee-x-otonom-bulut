@@ -4,7 +4,15 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Tue, 29 Dec 2026 19:51:54 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:04:25 +0300</lastBuildDate>
+    <item>
+      <title>Ekran kartında Interrupt Moderation kapatılarak MSI yığın kuyruğu optimize edilir ve %1 Low FPS sıçramaları önlenir.
+Yarın 09:30&#x27;da GIGABYTE yeni nesil OLED panellerin mhz ve tarama penceresi sınırlarını inceleyeceğiz.</title>
+      <description>Ekran kartında Interrupt Moderation kapatılarak MSI yığın kuyruğu optimize edilir ve %1 Low FPS sıçramaları önlenir.
+Yarın 09:30&#x27;da GIGABYTE yeni nesil OLED panellerin mhz ve tarama penceresi sınırlarını inceleyeceğiz.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798574665</guid>
+      <pubDate>Tue, 29 Dec 2026 23:04:25 +0300</pubDate>
+    </item>
     <item>
       <title>1/ Intel, Nova Lake ile AMD&#x27;nin 3D V-Cache tahtına doğrudan saldırıyor. 144 MB L3 önbellekli Core Ultra 7 4850K sızdı.
 
@@ -174,20 +182,6 @@ RT Core ve Mesh Shader olmayan Pascal&#x27;da BVH hesabı ALU&#x27;ya biner. Ort
 RT Core ve Mesh Shader olmayan Pascal&#x27;da BVH hesabı ALU&#x27;ya biner. Ortalama 60 FPS çıksa bile %1 Low FPS 12&#x27;ye çakılır, 85 ms frametime spike kaçınılmazdır.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1798293067</guid>
       <pubDate>Sat, 26 Dec 2026 16:51:07 +0300</pubDate>
-    </item>
-    <item>
-      <title>Kutuda &#x27;HDMI 2.1&#x27; yazması 4K 120 Hz alacağınız anlamına gelmez.
-
-HDMI Forum kuralı gereği 18 Gbps TMDS eski HDMI 2.0 portları da &#x27;HDMI 2.1&#x27; adıyla satılabiliyor.
-
-Cihazda 48 Gbps FRL (Fixed Rate Link) desteği yoksa 4:2:0 renk sıkıştırmasına mahkumsunuz.</title>
-      <description>Kutuda &#x27;HDMI 2.1&#x27; yazması 4K 120 Hz alacağınız anlamına gelmez.
-
-HDMI Forum kuralı gereği 18 Gbps TMDS eski HDMI 2.0 portları da &#x27;HDMI 2.1&#x27; adıyla satılabiliyor.
-
-Cihazda 48 Gbps FRL (Fixed Rate Link) desteği yoksa 4:2:0 renk sıkıştırmasına mahkumsunuz.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1798285929</guid>
-      <pubDate>Sat, 26 Dec 2026 14:52:09 +0300</pubDate>
     </item>
   </channel>
 </rss>
