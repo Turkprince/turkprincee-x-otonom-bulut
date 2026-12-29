@@ -223,34 +223,6 @@
   ],
   "son_14_gun_konu_hafizasi": [
     {
-      "tarih_tsi": "2026-12-15T01:38:54+03:00",
-      "dilim": "01:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797287934"
-      ],
-      "ana_tweetler": [
-        "Gece sızan Lenovo Legion Go sürümünde sürpriz Intel Arc G3 (Xe3) ve TMR joystickler var.\n\nTMR sensörler, Hall Effect'e göre 10 kat az güç harcayıp 0.05 mm hassasiyet sunuyor. Asıl soru: 15-28W TDP bandında Arc G3, Z2 Extreme'in %1 Low FPS değerini yakalayabilecek mi?"
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Intel Arc G3 Xe3 APU ve TMR manyetik joystick donanımlı sızan yeni el konsolu; 15-28W TDP verimliliği ve %1 Low FPS potansiyeli analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-15T05:43:02+03:00",
-      "dilim": "08:15",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797302582"
-      ],
-      "ana_tweetler": [
-        "F/P NVMe SSD alırken kutudaki okuma hızına aldanmayın.\n\nDRAM barındırmayan QLC NAND disklerde SLC önbellek dolduğu an yazma hızı 5000 MB/s'den 85 MB/s seviyesine çakılır. HDD hızına düşer.\n\nİşletim sistemi ve oyun için minimum kural: TLC NAND ve yerleşik DRAM önbellek."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "F/P NVMe SSD'lerde DRAMless QLC NAND SLC önbellek tükenmesi ve yazma hızının 85 MB/s HDD seviyesine çökmesi teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
       "tarih_tsi": "2026-12-15T10:24:22+03:00",
       "dilim": "09:30",
       "aksiyon_tipi": "tek_tweet",
@@ -1446,6 +1418,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "AOC Q27G41SE6 710 Hz Fast IPS monitör analizi; 1.40 ms kare tarama penceresine karşın likit kristal piksel tepki süresinin (GtG) yetersizliği ve aşırı overdrive kaynaklı inverse ghosting sınırları.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-29T06:08:53+03:00",
+      "dilim": "08:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798513733"
+      ],
+      "ana_tweetler": [
+        "B450 veya A320 anakarta PCIe 4.0 x8 bir GPU taktığınızda PCIe 3.0 x8 hızına (8 GB/s) düşersiniz.\n\nVRAM 8 GB sınırını aştığı an sistem RAM'ine taşan dokular veri yolu bant genişliğini tıkar. Sonuç: Ortalama FPS değişmese bile %1 Low FPS %35 çakılır, frametime fırlar."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "PCIe 3.0 anakartlarda PCIe 4.0 x8 arabirimli ekran kartı kullanımında VRAM taşması sonucu 8 GB/s bant genişliği darboğazı, frametime fırlaması ve %1 Low FPS çöküşü F/P analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
