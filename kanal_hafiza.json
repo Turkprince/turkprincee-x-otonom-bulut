@@ -1389,6 +1389,24 @@
       "anket_secenekleri": [],
       "konu_ozeti": "RTX 20 ve GTX 16 serisi ekran kartlarında BIOS flash gerektirmeden USB bellek ile Resizable BAR aktif etme aracının %17 FPS artışı ve PCIe veri yolu verimliliği üzerindeki teknik analizi.",
       "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-29T19:51:54+03:00",
+      "dilim": "20:30",
+      "aksiyon_tipi": "flood",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798563114"
+      ],
+      "ana_tweetler": [
+        "1/ Intel, Nova Lake ile AMD'nin 3D V-Cache tahtına doğrudan saldırıyor. 144 MB L3 önbellekli Core Ultra 7 4850K sızdı.\n\nCrossMark 2 ve Geekbench sonuçları, 285K ve 9950X'i geride bırakırken asıl savaş %1 Low FPS ve frametime stabilitesinde yaşanacak.",
+        "2/ Yüksek ortalama FPS almak donanım başarısı değildir; asıl mesele frametime stabilitesidir.\n\nAMD'nin 3D V-Cache çözümü L3 gecikmesini 12 ns bandında tutup RAM erişimini kesiyordu. Intel ise BFC havuzuyla işlemci içi veri akışında RAM bağımlılığını kırıyor.",
+        "3/ 24 çekirdekli 4850K, 144 MB birleşik önbellekle draw call çağrılarının DDR5 veri yolunu tıkamasını engelliyor.\n\nSistem belleğine giden her gecikmeli çağrı 65 ns kayıp demektir. Devasa önbellek, bu gecikmeyi önleyerek ani mikrotakılmaları doğrudan yok eder.",
+        "4/ Kritik nokta termal yönetim.\n\nAMD, dikey istifleme (3D stacking) yüzünden ısı yoğunlaşmasıyla mücadele ediyordu. Intel Nova Lake mimarisinde Foveros paketleme kullanarak önbellek katmanını optimize ediyor ve termal kısma (throttling) riskini azaltıyor.",
+        "5/ Saf saat frekansı devri bitti; düşük gecikmeli devasa önbellek savaşı başladı.\n\n144 MB L3 havuzu, rekabetçi oyunlarda %1 Low FPS değerlerini sıçratacaktır. 2027 CPU tercihlerinde GHz değeri değil, önbellek hiyerarşisi belirleyici olacak."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Intel Core Ultra 7 4850K Nova Lake işlemcisinin 144 MB L3 BFC önbellek mimarisi, AMD 3D V-Cache rekabeti, L3 gecikmesi, DDR5 bellek darboğazının önlenmesi ve %1 Low FPS üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
     }
   ]
 }
