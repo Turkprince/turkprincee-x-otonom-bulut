@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Tue, 29 Dec 2026 16:36:16 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:34:26 +0300</lastBuildDate>
+    <item>
+      <title>Eski nesil RTX 20 ve GTX 16 ekran kartlarında BIOS flaşlamadan bellek adresleme sınırını kaldıran araç, %17 oranında ani kare hızı artışı sağlarken PCIe veri yolu verimliliğini %9 mertebesinde yukarı taşıyor.</title>
+      <description>Eski nesil RTX 20 ve GTX 16 ekran kartlarında BIOS flaşlamadan bellek adresleme sınırını kaldıran araç, %17 oranında ani kare hızı artışı sağlarken PCIe veri yolu verimliliğini %9 mertebesinde yukarı taşıyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798558466</guid>
+      <pubDate>Tue, 29 Dec 2026 18:34:26 +0300</pubDate>
+    </item>
     <item>
       <title>RTX 40 serisinde kilitli CUDA çekirdeklerinin VBIOS flahs gerekmeden açıldığı iddiaları tavan yaptı ama gerçeği atlıyorsunuz.</title>
       <description>RTX 40 serisinde kilitli CUDA çekirdeklerinin VBIOS flahs gerekmeden açıldığı iddiaları tavan yaptı ama gerçeği atlıyorsunuz.</description>
@@ -178,20 +184,6 @@ Cihazda 48 Gbps FRL (Fixed Rate Link) desteği yoksa 4:2:0 renk sıkıştırmas�
       <description>Samsung 980 PRO modelinde 129 TB yazma sonrasında sürücü sağlığının %0&#x27;a düşmesi NAND flash ömrü algısını yıkıyor. 1 TB kapasite için taahhüt edilen TBW sınırının çok gerisinde yaşanan bu ani veri kaybı, eski nesil kontrolcü bellenimi kaynaklı dramatik bir aşınma krizi.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1798236821</guid>
       <pubDate>Sat, 26 Dec 2026 01:13:41 +0300</pubDate>
-    </item>
-    <item>
-      <title>Ağ kartınızda &#x27;Large Send Offload&#x27; (LSO) ayarını kapatın.
-
-LSO, paketleri tamponlayarak rekabetçi oyunlarda 25 ms ping jitterı üretir. Kapatmak paket akışını anlık kılar.
-
-Yarın 09:30&#x27;da: Switch 2 ve sızan T239 silikonunun ham frekans sınırlarını inceliyoruz.</title>
-      <description>Ağ kartınızda &#x27;Large Send Offload&#x27; (LSO) ayarını kapatın.
-
-LSO, paketleri tamponlayarak rekabetçi oyunlarda 25 ms ping jitterı üretir. Kapatmak paket akışını anlık kılar.
-
-Yarın 09:30&#x27;da: Switch 2 ve sızan T239 silikonunun ham frekans sınırlarını inceliyoruz.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1798227601</guid>
-      <pubDate>Fri, 25 Dec 2026 22:40:01 +0300</pubDate>
     </item>
   </channel>
 </rss>
