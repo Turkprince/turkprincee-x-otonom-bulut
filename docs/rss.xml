@@ -4,7 +4,25 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 30 Dec 2026 20:47:20 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:37:10 +0300</lastBuildDate>
+    <item>
+      <title>Wi-Fi&#x27;da her 60 sn bir 150 ms ping sıçraması varsa CMD&#x27;ye şunu girin:
+
+netsh wlan set autoconfig enabled=no interface=&quot;Wi-Fi&quot;
+
+Arka plan ağ taramasını kesip jitterı sıfırlar.
+
+Yarın 09:30&#x27;da sızan PS6 RDNA 5 B0 silikonunun mimari telemetrisini masaya yatırıyoruz.</title>
+      <description>Wi-Fi&#x27;da her 60 sn bir 150 ms ping sıçraması varsa CMD&#x27;ye şunu girin:
+
+netsh wlan set autoconfig enabled=no interface=&quot;Wi-Fi&quot;
+
+Arka plan ağ taramasını kesip jitterı sıfırlar.
+
+Yarın 09:30&#x27;da sızan PS6 RDNA 5 B0 silikonunun mimari telemetrisini masaya yatırıyoruz.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798659430</guid>
+      <pubDate>Wed, 30 Dec 2026 22:37:10 +0300</pubDate>
+    </item>
     <item>
       <title>1/ Dual RTX 5090 ile çoklu GPU kurulumları gayriresmi döndü fakat eski NVLink köprüsü artık yok. 64 GB VRAM teoride etkileyici dursa da modern DX12 motorlarında ikinci bir GPU bağlamak saf FPS artışı yerine ağır bir frametime ve DPC gecikmesi felaketi yaratıyor.</title>
       <description>1/ Dual RTX 5090 ile çoklu GPU kurulumları gayriresmi döndü fakat eski NVLink köprüsü artık yok. 64 GB VRAM teoride etkileyici dursa da modern DX12 motorlarında ikinci bir GPU bağlamak saf FPS artışı yerine ağır bir frametime ve DPC gecikmesi felaketi yaratıyor.</description>
@@ -172,16 +190,6 @@ Saf stabilite ve gecikme için ideal tavan hâlâ 1.000 Hz.</description>
       <description>Gece yarısı sızıntılarında esen RTX 3090 rüzgârı: Altı yıllık kart, OS ve CUDA katmanını tamamen atlayan özel bir yazılımla Alibaba Qwen4 35B modelinde saniyede 300 token barajını aştı.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1798329609</guid>
       <pubDate>Sun, 27 Dec 2026 03:00:09 +0300</pubDate>
-    </item>
-    <item>
-      <title>Ağ kartınızda Akış Denetimi açıksa, paket tamponu dolduğunda iletilen duraklatma çerçeveleri 40 ms ping sıçraması yaratır. Aygıt Yöneticisi&#x27;nden kapatın.
-
-Yarın 09:30&#x27;da Moore Threads&#x27;in 64 GB VRAM&#x27;li yeni GPU mimarisini telemetriyle inceliyoruz.</title>
-      <description>Ağ kartınızda Akış Denetimi açıksa, paket tamponu dolduğunda iletilen duraklatma çerçeveleri 40 ms ping sıçraması yaratır. Aygıt Yöneticisi&#x27;nden kapatın.
-
-Yarın 09:30&#x27;da Moore Threads&#x27;in 64 GB VRAM&#x27;li yeni GPU mimarisini telemetriyle inceliyoruz.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1798314179</guid>
-      <pubDate>Sat, 26 Dec 2026 22:42:59 +0300</pubDate>
     </item>
   </channel>
 </rss>
