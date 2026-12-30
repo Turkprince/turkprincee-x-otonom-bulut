@@ -1,9 +1,9 @@
 {
-  "guncellenme_tsi": "2026-12-30T01:00:39+03:00",
-  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-30T19:33:45+03:00",
+  "durum": "Aktif — Son yayın: 18:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
-  "takipci": 22,
+  "takipci": 21,
   "aktif_faz": 1,
   "sabitlenmis_tweet_id": "2123930006766092611",
   "bekleyen_acik_donguler": [
@@ -100,6 +100,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-30T19:33:45+03:00",
+      "dilim": "18:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798648425"
+      ],
+      "ana_tweetler": [
+        "Kare üretimi (FrameGen) açıkken takılma hissetmenizin sebebi GPU yükü.\n\nGeleneksel algoritma hesaplama gücünün %18'ini tüketerek taban kare hızını boğar. Optik akışı NPU motoruna yüklemek, render hattını rahatlatıp frametime dalgalanmasını ve gecikmeyi sıfırlar."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Frame Generation hesaplama yükünün GPU shader çekirdekleri yerine NPU donanımına devredilmesiyle taban FPS kaybı ve frametime dalgalanmalarının önlenmesi telemetri analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-30T01:00:39+03:00",
       "dilim": "01:30",
@@ -235,20 +249,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "SK hynix sHBM dikey 3D DRAM istifleme teknolojisinin bant genişliği, gecikme ve termal eşik aşımı teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-28T17:18:32+03:00",
-      "dilim": "16:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1798467512"
-      ],
-      "ana_tweetler": [
-        "HBM4E bellek yığınlarında EUV litografi kapasitesinin %58'i GPU kalıplarından ziyade bellek katmanlarına akıyor.\n\nSK hynix'in 8 katmanlı 32GB yığınları silisyum maliyetini ve veri yolu bant genişliğini 3.2 TB/sn seviyesine taşıyor."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "SK hynix HBM4E 8-high 32GB bellek yığınlarının EUV litografi ve bant genişliği telemetri analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

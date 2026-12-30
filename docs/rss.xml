@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 30 Dec 2026 01:00:39 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:33:45 +0300</lastBuildDate>
+    <item>
+      <title>Kare üretimi (FrameGen) açıkken takılma hissetmenizin sebebi GPU yükü.
+
+Geleneksel algoritma hesaplama gücünün %18&#x27;ini tüketerek taban kare hızını boğar. Optik akışı NPU motoruna yüklemek, render hattını rahatlatıp frametime dalgalanmasını ve gecikmeyi sıfırlar.</title>
+      <description>Kare üretimi (FrameGen) açıkken takılma hissetmenizin sebebi GPU yükü.
+
+Geleneksel algoritma hesaplama gücünün %18&#x27;ini tüketerek taban kare hızını boğar. Optik akışı NPU motoruna yüklemek, render hattını rahatlatıp frametime dalgalanmasını ve gecikmeyi sıfırlar.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798648425</guid>
+      <pubDate>Wed, 30 Dec 2026 19:33:45 +0300</pubDate>
+    </item>
     <item>
       <title>Xbox 360 mimarisi nihayet emülatörsüz kırıldı: Gears of War: Judgment doğrudan yerel PC koduyla çalıştırıldı.
 
@@ -172,16 +182,6 @@ Yarın 09:30&#x27;da Moore Threads&#x27;in 64 GB VRAM&#x27;li yeni GPU mimarisin
       <description>1/ Ryzen 7 7800X3D, 32GB V-Color DDR5-6000 ve Asus X870E anakart üçlüsünün 1.004 dolara düşmesi cazip gelebilir. Ancak bu bileşenin gerçek performans potansiyelini anlamak için bellek latansı ve VRM faz yapısını incelemek şart.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1798307219</guid>
       <pubDate>Sat, 26 Dec 2026 20:46:59 +0300</pubDate>
-    </item>
-    <item>
-      <title>PS5&#x27;te VRR alt sınırı 48 Hz&#x27;dir. 60 Hz panel modunda oyun 47 FPS&#x27;e düştüğünde LFC çalışmaz; VRR devreden çıkar ve 33.3 ms frametime sıçramasıyla takılma yaşatır.
-
-Çözüm: TV çıkışını 120 Hz&#x27;e zorlamak. LFC aktifleşir, 40 FPS bile 80 Hz ile çift taranıp akıcı kalır.</title>
-      <description>PS5&#x27;te VRR alt sınırı 48 Hz&#x27;dir. 60 Hz panel modunda oyun 47 FPS&#x27;e düştüğünde LFC çalışmaz; VRR devreden çıkar ve 33.3 ms frametime sıçramasıyla takılma yaşatır.
-
-Çözüm: TV çıkışını 120 Hz&#x27;e zorlamak. LFC aktifleşir, 40 FPS bile 80 Hz ile çift taranıp akıcı kalır.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1798301758</guid>
-      <pubDate>Sat, 26 Dec 2026 19:15:58 +0300</pubDate>
     </item>
   </channel>
 </rss>
