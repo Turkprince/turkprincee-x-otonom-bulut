@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Wed, 30 Dec 2026 22:37:10 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:56:17 +0300</lastBuildDate>
+    <item>
+      <title>Sony PS6 APU silikonunun AMD RDNA 5 Alpha Trion sürücülerinde B0 revizyonuna ulaşması, donanım testlerinin beklenenden erken başladığını net biçimde kanıtlıyor.</title>
+      <description>Sony PS6 APU silikonunun AMD RDNA 5 Alpha Trion sürücülerinde B0 revizyonuna ulaşması, donanım testlerinin beklenenden erken başladığını net biçimde kanıtlıyor.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798671377</guid>
+      <pubDate>Thu, 31 Dec 2026 01:56:17 +0300</pubDate>
+    </item>
     <item>
       <title>Wi-Fi&#x27;da her 60 sn bir 150 ms ping sıçraması varsa CMD&#x27;ye şunu girin:
 
@@ -184,12 +190,6 @@ Saf stabilite ve gecikme için ideal tavan hâlâ 1.000 Hz.</description>
 80 Plus sadece enerji verimliliğini ölçer; voltaj kalitesini değil. Grup regülasyonlu ucuz bir Gold PSU, 12V kanalında 110 mV ripple üretip GPU VRM&#x27;lerini yıpratırken DC-DC mimarisi 25 mV tutar.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1798372441</guid>
       <pubDate>Sun, 27 Dec 2026 14:54:01 +0300</pubDate>
-    </item>
-    <item>
-      <title>Gece yarısı sızıntılarında esen RTX 3090 rüzgârı: Altı yıllık kart, OS ve CUDA katmanını tamamen atlayan özel bir yazılımla Alibaba Qwen4 35B modelinde saniyede 300 token barajını aştı.</title>
-      <description>Gece yarısı sızıntılarında esen RTX 3090 rüzgârı: Altı yıllık kart, OS ve CUDA katmanını tamamen atlayan özel bir yazılımla Alibaba Qwen4 35B modelinde saniyede 300 token barajını aştı.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1798329609</guid>
-      <pubDate>Sun, 27 Dec 2026 03:00:09 +0300</pubDate>
     </item>
   </channel>
 </rss>

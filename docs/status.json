@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-30T22:37:10+03:00",
-  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-31T01:56:17+03:00",
+  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -107,6 +107,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-31T01:56:17+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798671377"
+      ],
+      "ana_tweetler": [
+        "Sony PS6 APU silikonunun AMD RDNA 5 Alpha Trion sürücülerinde B0 revizyonuna ulaşması, donanım testlerinin beklenenden erken başladığını net biçimde kanıtlıyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "PS6 RDNA 5 B0 çip mimari telemetrisi ve erken donanım test aşaması analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-30T22:37:10+03:00",
       "dilim": "23:15",
@@ -242,20 +256,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "PCIe 3.0 anakartlarda PCIe 4.0 x8 arabirimli ekran kartı kullanımında VRAM taşması sonucu 8 GB/s bant genişliği darboğazı, frametime fırlaması ve %1 Low FPS çöküşü F/P analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-29T01:31:24+03:00",
-      "dilim": "01:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1798497084"
-      ],
-      "ana_tweetler": [
-        "710 Hz IPS paneller fizik kurallarını bükemez. AOC'un yeni monitöründe 710 Hz, her kare için yalnızca 1.40 ms süre tanır.\n\nMevcut Fast IPS likit kristaller 1 ms GtG altına inemediği için piksel geçişi yetişemez; aşırı overdrive kaynaklı inverse ghosting kaçınılmazdır."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "AOC Q27G41SE6 710 Hz Fast IPS monitör analizi; 1.40 ms kare tarama penceresine karşın likit kristal piksel tepki süresinin (GtG) yetersizliği ve aşırı overdrive kaynaklı inverse ghosting sınırları.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
