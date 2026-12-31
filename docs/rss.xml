@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Thu, 31 Dec 2026 18:01:44 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:46:10 +0300</lastBuildDate>
+    <item>
+      <title>1/ 75W bütçeli GTX 1650 kartını yazılımla RTX 2070 yapmak kağıt üstünde çekici görünse de silikon fiziğini değiştiremezsiniz.
+
+TU106 kırpması silikonlarda uyuyan 2.304 CUDA ve RT çekirdeğini açma iddialarının arkasındaki donanımsal felaket senaryosu:</title>
+      <description>1/ 75W bütçeli GTX 1650 kartını yazılımla RTX 2070 yapmak kağıt üstünde çekici görünse de silikon fiziğini değiştiremezsiniz.
+
+TU106 kırpması silikonlarda uyuyan 2.304 CUDA ve RT çekirdeğini açma iddialarının arkasındaki donanımsal felaket senaryosu:</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798739170</guid>
+      <pubDate>Thu, 31 Dec 2026 20:46:10 +0300</pubDate>
+    </item>
     <item>
       <title>Frame Gen ile 120 FPS görmek gerçek akıcılık değildir.
 
@@ -180,12 +190,6 @@ Regedit&#x27;te TcpAckFrequency ve TCPNoDelay değerini 1 yapmak ACK beklemesini
 Yarın 09:30&#x27;da Linux 7.5 ile AMD Strix Halo mimarisinin oyun testlerini inceliyoruz.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1798402704</guid>
       <pubDate>Sun, 27 Dec 2026 23:18:24 +0300</pubDate>
-    </item>
-    <item>
-      <title>1/ Samsung Display 1.100 Hz QD-OLED panelleri duyurdu. Asıl devrim çılgın tazeleme hızı değil; yıllardır metinleri bozan üçgen piksel diziliminin yerini V-Stripe standart RGB yapısına bırakması.</title>
-      <description>1/ Samsung Display 1.100 Hz QD-OLED panelleri duyurdu. Asıl devrim çılgın tazeleme hızı değil; yıllardır metinleri bozan üçgen piksel diziliminin yerini V-Stripe standart RGB yapısına bırakması.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1798390712</guid>
-      <pubDate>Sun, 27 Dec 2026 19:58:32 +0300</pubDate>
     </item>
   </channel>
 </rss>
