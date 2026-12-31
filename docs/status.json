@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-31T16:12:43+03:00",
-  "durum": "Aktif — Son yayın: 16:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-31T18:01:44+03:00",
+  "durum": "Aktif — Son yayın: 18:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -107,6 +107,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-31T18:01:44+03:00",
+      "dilim": "18:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798729304"
+      ],
+      "ana_tweetler": [
+        "Frame Gen ile 120 FPS görmek gerçek akıcılık değildir.\n\nTaban FPS 60'ın altındayken FG açmak, kare tamponu nedeniyle girdi gecikmesini 20 ms'den 48 ms'ye fırlatır. Görüntü pürüzsüzleşse de %1 Low ve fare tepkisi çöker.\n\nReflex yoksa FG sadece telemetri yanılsamasıdır."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Frame Generation teknolojisinde taban FPS 60 altına düştüğünde oluşan kare tamponlama, 20 ms'den 48 ms'ye fırlayan girdi gecikmesi ve %1 Low hissi telemetri analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-31T16:12:43+03:00",
       "dilim": "16:30",
@@ -241,20 +255,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Intel Core Ultra 7 4850K Nova Lake işlemcisinin 144 MB L3 BFC önbellek mimarisi, AMD 3D V-Cache rekabeti, L3 gecikmesi, DDR5 bellek darboğazının önlenmesi ve %1 Low FPS üzerindeki teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-29T18:34:26+03:00",
-      "dilim": "18:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1798558466"
-      ],
-      "ana_tweetler": [
-        "Eski nesil RTX 20 ve GTX 16 ekran kartlarında BIOS flaşlamadan bellek adresleme sınırını kaldıran araç, %17 oranında ani kare hızı artışı sağlarken PCIe veri yolu verimliliğini %9 mertebesinde yukarı taşıyor."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "RTX 20 ve GTX 16 serisi ekran kartlarında BIOS flash gerektirmeden USB bellek ile Resizable BAR aktif etme aracının %17 FPS artışı ve PCIe veri yolu verimliliği üzerindeki teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

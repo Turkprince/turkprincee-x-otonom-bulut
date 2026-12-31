@@ -237,20 +237,6 @@
   ],
   "son_14_gun_konu_hafizasi": [
     {
-      "tarih_tsi": "2026-12-17T16:47:41+03:00",
-      "dilim": "16:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797515261"
-      ],
-      "ana_tweetler": [
-        "Intel Nova Lake sızıntısındaki 144 MB BFC cache mimarisi AMD X3D üstünlüğünü kırmak için tasarlanıyor. Fakat ring bus gecikmesi düşmezse yüksek L3 boyutu %1 Low FPS değerlerinde beklenen sıçramayı yaratamayabilir."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Intel Nova Lake 144 MB BFC cache yapısı ve ring bus gecikmesinin %1 Low FPS üzerindeki teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
       "tarih_tsi": "2026-12-17T18:27:58+03:00",
       "dilim": "18:30",
       "aksiyon_tipi": "tek_tweet",
@@ -1373,6 +1359,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "DDR5 ve NAND flash sözleşme fiyatlarındaki düşüşün spot piyasa ve sistem toplama maliyetlerine gecikmeli yansıması teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2026-12-31T18:01:44+03:00",
+      "dilim": "18:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798729304"
+      ],
+      "ana_tweetler": [
+        "Frame Gen ile 120 FPS görmek gerçek akıcılık değildir.\n\nTaban FPS 60'ın altındayken FG açmak, kare tamponu nedeniyle girdi gecikmesini 20 ms'den 48 ms'ye fırlatır. Görüntü pürüzsüzleşse de %1 Low ve fare tepkisi çöker.\n\nReflex yoksa FG sadece telemetri yanılsamasıdır."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Frame Generation teknolojisinde taban FPS 60 altına düştüğünde oluşan kare tamponlama, 20 ms'den 48 ms'ye fırlayan girdi gecikmesi ve %1 Low hissi telemetri analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
