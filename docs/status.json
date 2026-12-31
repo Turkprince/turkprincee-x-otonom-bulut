@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-31T01:56:17+03:00",
-  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
+  "guncellenme_tsi": "2026-12-31T05:59:15+03:00",
+  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -107,6 +107,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2026-12-31T05:59:15+03:00",
+      "dilim": "08:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798685955"
+      ],
+      "ana_tweetler": [
+        "Bellek pazarındaki %30 fiyat artışları F/P sistem toplarken 32GB yerine 16GB kiti zorunlu kılıyor. 6000 MHz CL30 altı belleklerde %1 Low FPS çöküşleri kaçınılmaz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Mobil RAM ve bellek sözleşme zamlarının F/P sistem toplama maliyetine ve %1 Low FPS üzerindeki etkileri analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-31T01:56:17+03:00",
       "dilim": "01:30",
@@ -242,20 +256,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "RTX 40 serisi kilitli CUDA çekirdeklerinin VBIOS'suz açılması aracının TGP, VRM ve frametime üzerindeki teknik riskleri analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-29T06:08:53+03:00",
-      "dilim": "08:15",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1798513733"
-      ],
-      "ana_tweetler": [
-        "B450 veya A320 anakarta PCIe 4.0 x8 bir GPU taktığınızda PCIe 3.0 x8 hızına (8 GB/s) düşersiniz.\n\nVRAM 8 GB sınırını aştığı an sistem RAM'ine taşan dokular veri yolu bant genişliğini tıkar. Sonuç: Ortalama FPS değişmese bile %1 Low FPS %35 çakılır, frametime fırlar."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "PCIe 3.0 anakartlarda PCIe 4.0 x8 arabirimli ekran kartı kullanımında VRAM taşması sonucu 8 GB/s bant genişliği darboğazı, frametime fırlaması ve %1 Low FPS çöküşü F/P analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

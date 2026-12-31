@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Thu, 31 Dec 2026 01:56:17 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:59:15 +0300</lastBuildDate>
+    <item>
+      <title>Bellek pazarındaki %30 fiyat artışları F/P sistem toplarken 32GB yerine 16GB kiti zorunlu kılıyor. 6000 MHz CL30 altı belleklerde %1 Low FPS çöküşleri kaçınılmaz.</title>
+      <description>Bellek pazarındaki %30 fiyat artışları F/P sistem toplarken 32GB yerine 16GB kiti zorunlu kılıyor. 6000 MHz CL30 altı belleklerde %1 Low FPS çöküşleri kaçınılmaz.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798685955</guid>
+      <pubDate>Thu, 31 Dec 2026 05:59:15 +0300</pubDate>
+    </item>
     <item>
       <title>Sony PS6 APU silikonunun AMD RDNA 5 Alpha Trion sürücülerinde B0 revizyonuna ulaşması, donanım testlerinin beklenenden erken başladığını net biçimde kanıtlıyor.</title>
       <description>Sony PS6 APU silikonunun AMD RDNA 5 Alpha Trion sürücülerinde B0 revizyonuna ulaşması, donanım testlerinin beklenenden erken başladığını net biçimde kanıtlıyor.</description>
@@ -180,16 +186,6 @@ Saniyede 8.000 donanım kesmesi (DPC) CPU render iş parçacığını boğar. Or
 Saf stabilite ve gecikme için ideal tavan hâlâ 1.000 Hz.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1798380366</guid>
       <pubDate>Sun, 27 Dec 2026 17:06:06 +0300</pubDate>
-    </item>
-    <item>
-      <title>Mağazalarda &#x27;80+ Gold&#x27; etiketine kanıp kaliteli PSU aldığınızı sanmayın.
-
-80 Plus sadece enerji verimliliğini ölçer; voltaj kalitesini değil. Grup regülasyonlu ucuz bir Gold PSU, 12V kanalında 110 mV ripple üretip GPU VRM&#x27;lerini yıpratırken DC-DC mimarisi 25 mV tutar.</title>
-      <description>Mağazalarda &#x27;80+ Gold&#x27; etiketine kanıp kaliteli PSU aldığınızı sanmayın.
-
-80 Plus sadece enerji verimliliğini ölçer; voltaj kalitesini değil. Grup regülasyonlu ucuz bir Gold PSU, 12V kanalında 110 mV ripple üretip GPU VRM&#x27;lerini yıpratırken DC-DC mimarisi 25 mV tutar.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1798372441</guid>
-      <pubDate>Sun, 27 Dec 2026 14:54:01 +0300</pubDate>
     </item>
   </channel>
 </rss>
