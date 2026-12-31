@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2026-12-31T22:58:06+03:00",
-  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
+  "guncellenme_tsi": "2027-01-01T01:51:28+03:00",
+  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -114,6 +114,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2027-01-01T01:51:28+03:00",
+      "dilim": "01:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798757488"
+      ],
+      "ana_tweetler": [
+        "RDNA 4 skandalı: Sapphire, RX 9070 XT'de ATX 3.1 PSU'ların yerel 12V-2x6 kablosu kullanılırsa garantiyi iptal ediyor.\n\nYerel 16AWG kablonun 9.2A pin empedansını reddedip, kutu içi çoklu 8-pin crimp adaptör zorlamak voltaj düşümü ve geçici yük sıçramasında açık bir risk."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Sapphire RX 9070 XT modelinde yerel ATX 3.1 12V-2x6 kablo kullanımının garanti dışı sayılması, 16AWG pin empedansı ve 8-pin crimp adaptörün voltaj düşümü risk analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2026-12-31T22:58:06+03:00",
       "dilim": "23:15",
@@ -249,20 +263,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Frame Generation hesaplama yükünün GPU shader çekirdekleri yerine NPU donanımına devredilmesiyle taban FPS kaybı ve frametime dalgalanmalarının önlenmesi telemetri analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-30T01:00:39+03:00",
-      "dilim": "01:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1798581639"
-      ],
-      "ana_tweetler": [
-        "Xbox 360 mimarisi nihayet emülatörsüz kırıldı: Gears of War: Judgment doğrudan yerel PC koduyla çalıştırıldı.\n\nXenia derleme katmanı atlandığı için CPU gecikmesi 0'a indi; native motora Path Tracing BVH ve kare üretimi entegre edildi. Konsol portlarında yeni çağ."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Gears of War: Judgment Xbox 360 kodunun PC'ye statik yeniden derlenmesi, Xenia emülatör katmanının kaldırılması, Path Tracing BVH ve yerel kare üretimi entegrasyonu teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
