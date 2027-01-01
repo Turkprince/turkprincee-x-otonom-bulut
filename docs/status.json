@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2027-01-01T19:58:59+03:00",
-  "durum": "Aktif — Son yayın: 20:30 (flood)",
+  "guncellenme_tsi": "2027-01-01T22:49:45+03:00",
+  "durum": "Aktif — Son yayın: 23:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -111,9 +111,30 @@
       "soz_verilen_konu": "Ağ kartı EEE kapatılarak PHY uyku kaynaklı 12 ms ping jitter önleme mikro ipucu; yarın 09:30 680 Hz Tandem RGB QD-OLED analizi açık döngüsü.",
       "kaynak_tweet_id": "CLOUD_QUEUE_1798747086",
       "tamamlandi": false
+    },
+    {
+      "hedef_tarih": "2027-01-02",
+      "hedef_dilim": "09:30",
+      "soz_verilen_konu": "G-Sync ve VRR modunda V-Sync tavanına çarpmayı önlemek için FPS sınırının monitör Hz değerinin 3 FPS altına sabitlenmesi ve gecikmenin önlenmesi mikro ipucu; yarın 09:30 RDNA 5 192 CU sürücü sızıntısı açık döngüsü.",
+      "kaynak_tweet_id": "CLOUD_QUEUE_1798832985",
+      "tamamlandi": false
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2027-01-01T22:49:45+03:00",
+      "dilim": "23:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798832985"
+      ],
+      "ana_tweetler": [
+        "G-Sync açıkken V-Sync tavanına çarpıp 18 ms gecikme yaşamamak için FPS'i monitör Hz değerinin 3 FPS altına (örn. 165 yerine 162) sabitleyin; VRR devrede kalır.\n\nYarın 09:30'da Adrenalin kodlarında sızan 12 Shader Engine ve 192 CU RDNA 5 mimarisini inceliyoruz."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "G-Sync ve VRR modunda V-Sync tavanına çarpmayı önlemek için FPS sınırının monitör Hz değerinin 3 FPS altına sabitlenmesi ve gecikmenin önlenmesi mikro ipucu; yarın 09:30 RDNA 5 192 CU sürücü sızıntısı açık döngüsü.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2027-01-01T19:58:59+03:00",
       "dilim": "20:30",
@@ -250,20 +271,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "DDR5 ve NAND flash sözleşme fiyatlarındaki düşüşün spot piyasa ve sistem toplama maliyetlerine gecikmeli yansıması teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-31T05:59:15+03:00",
-      "dilim": "08:15",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1798685955"
-      ],
-      "ana_tweetler": [
-        "Bellek pazarındaki %30 fiyat artışları F/P sistem toplarken 32GB yerine 16GB kiti zorunlu kılıyor. 6000 MHz CL30 altı belleklerde %1 Low FPS çöküşleri kaçınılmaz."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Mobil RAM ve bellek sözleşme zamlarının F/P sistem toplama maliyetine ve %1 Low FPS üzerindeki etkileri analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

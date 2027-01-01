@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Fri, 01 Jan 2027 19:58:59 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:49:45 +0300</lastBuildDate>
+    <item>
+      <title>G-Sync açıkken V-Sync tavanına çarpıp 18 ms gecikme yaşamamak için FPS&#x27;i monitör Hz değerinin 3 FPS altına (örn. 165 yerine 162) sabitleyin; VRR devrede kalır.
+
+Yarın 09:30&#x27;da Adrenalin kodlarında sızan 12 Shader Engine ve 192 CU RDNA 5 mimarisini inceliyoruz.</title>
+      <description>G-Sync açıkken V-Sync tavanına çarpıp 18 ms gecikme yaşamamak için FPS&#x27;i monitör Hz değerinin 3 FPS altına (örn. 165 yerine 162) sabitleyin; VRR devrede kalır.
+
+Yarın 09:30&#x27;da Adrenalin kodlarında sızan 12 Shader Engine ve 192 CU RDNA 5 mimarisini inceliyoruz.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798832985</guid>
+      <pubDate>Fri, 01 Jan 2027 22:49:45 +0300</pubDate>
+    </item>
     <item>
       <title>1/ AM4 platformu 2027 boyunca desteklenecek ama DDR5 maliyetlerinden kaçarken anakart VRM faz yapısı ve silikon sınırları göz ardı ediliyor. Bütçe sistem toplarken yapılan kritik hataları ve donanım tuzaklarını inceliyoruz.</title>
       <description>1/ AM4 platformu 2027 boyunca desteklenecek ama DDR5 maliyetlerinden kaçarken anakart VRM faz yapısı ve silikon sınırları göz ardı ediliyor. Bütçe sistem toplarken yapılan kritik hataları ve donanım tuzaklarını inceliyoruz.</description>
@@ -172,16 +182,6 @@ CrossMark 2 ve Geekbench sonuçları, 285K ve 9950X&#x27;i geride bırakırken a
       <description>RTX 40 serisinde kilitli CUDA çekirdeklerinin VBIOS flahs gerekmeden açıldığı iddiaları tavan yaptı ama gerçeği atlıyorsunuz.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1798551376</guid>
       <pubDate>Tue, 29 Dec 2026 16:36:16 +0300</pubDate>
-    </item>
-    <item>
-      <title>B450 veya A320 anakarta PCIe 4.0 x8 bir GPU taktığınızda PCIe 3.0 x8 hızına (8 GB/s) düşersiniz.
-
-VRAM 8 GB sınırını aştığı an sistem RAM&#x27;ine taşan dokular veri yolu bant genişliğini tıkar. Sonuç: Ortalama FPS değişmese bile %1 Low FPS %35 çakılır, frametime fırlar.</title>
-      <description>B450 veya A320 anakarta PCIe 4.0 x8 bir GPU taktığınızda PCIe 3.0 x8 hızına (8 GB/s) düşersiniz.
-
-VRAM 8 GB sınırını aştığı an sistem RAM&#x27;ine taşan dokular veri yolu bant genişliğini tıkar. Sonuç: Ortalama FPS değişmese bile %1 Low FPS %35 çakılır, frametime fırlar.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1798513733</guid>
-      <pubDate>Tue, 29 Dec 2026 06:08:53 +0300</pubDate>
     </item>
   </channel>
 </rss>
