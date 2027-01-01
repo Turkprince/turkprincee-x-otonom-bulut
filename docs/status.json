@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2027-01-01T01:51:28+03:00",
-  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
+  "guncellenme_tsi": "2027-01-01T06:04:50+03:00",
+  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -114,6 +114,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2027-01-01T06:04:50+03:00",
+      "dilim": "08:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798772690"
+      ],
+      "ana_tweetler": [
+        "DDR5 ve NAND flash sözleşme fiyatlarındaki %400 artış dalgası, yeni sistem toplama bütçelerini doğrudan vurdu.\n\nGüncel F/P sistem kurarken 16GB yerine 8GB modüllere yönelmek, 4800 MT/s ve CL40 gecikme seviyelerinde %1 Low FPS değerini doğrudan %22 aşağı çekiyor."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "DDR5 ve NAND flash maliyet artışının F/P sistem toplama ve %1 Low FPS üzerindeki teknik etkisi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2027-01-01T01:51:28+03:00",
       "dilim": "01:30",
@@ -249,20 +263,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Dual RTX 5090 mGPU (gayriresmi SLI) kurulumunun NVLink eksikliği, PCIe 5.0 x8 P2P bellek aktarımı darboğazı, TAA/BVH bağımlı modern motorlarda AFR uyumsuzluğu, 2000W anlık güç sıçramaları ve %1 Low FPS çöküşü teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-30T19:33:45+03:00",
-      "dilim": "18:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1798648425"
-      ],
-      "ana_tweetler": [
-        "Kare üretimi (FrameGen) açıkken takılma hissetmenizin sebebi GPU yükü.\n\nGeleneksel algoritma hesaplama gücünün %18'ini tüketerek taban kare hızını boğar. Optik akışı NPU motoruna yüklemek, render hattını rahatlatıp frametime dalgalanmasını ve gecikmeyi sıfırlar."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Frame Generation hesaplama yükünün GPU shader çekirdekleri yerine NPU donanımına devredilmesiyle taban FPS kaybı ve frametime dalgalanmalarının önlenmesi telemetri analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
