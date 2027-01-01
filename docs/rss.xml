@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Fri, 01 Jan 2027 18:37:00 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:58:59 +0300</lastBuildDate>
+    <item>
+      <title>1/ AM4 platformu 2027 boyunca desteklenecek ama DDR5 maliyetlerinden kaçarken anakart VRM faz yapısı ve silikon sınırları göz ardı ediliyor. Bütçe sistem toplarken yapılan kritik hataları ve donanım tuzaklarını inceliyoruz.</title>
+      <description>1/ AM4 platformu 2027 boyunca desteklenecek ama DDR5 maliyetlerinden kaçarken anakart VRM faz yapısı ve silikon sınırları göz ardı ediliyor. Bütçe sistem toplarken yapılan kritik hataları ve donanım tuzaklarını inceliyoruz.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798822739</guid>
+      <pubDate>Fri, 01 Jan 2027 19:58:59 +0300</pubDate>
+    </item>
     <item>
       <title>Ray Reconstruction sadece görüntü netleştirmez; standart denoiser yükünü shader&#x27;lardan alıp Tensor çekirdeklerine devreder.
 
@@ -176,16 +182,6 @@ VRAM 8 GB sınırını aştığı an sistem RAM&#x27;ine taşan dokular veri yol
 VRAM 8 GB sınırını aştığı an sistem RAM&#x27;ine taşan dokular veri yolu bant genişliğini tıkar. Sonuç: Ortalama FPS değişmese bile %1 Low FPS %35 çakılır, frametime fırlar.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1798513733</guid>
       <pubDate>Tue, 29 Dec 2026 06:08:53 +0300</pubDate>
-    </item>
-    <item>
-      <title>710 Hz IPS paneller fizik kurallarını bükemez. AOC&#x27;un yeni monitöründe 710 Hz, her kare için yalnızca 1.40 ms süre tanır.
-
-Mevcut Fast IPS likit kristaller 1 ms GtG altına inemediği için piksel geçişi yetişemez; aşırı overdrive kaynaklı inverse ghosting kaçınılmazdır.</title>
-      <description>710 Hz IPS paneller fizik kurallarını bükemez. AOC&#x27;un yeni monitöründe 710 Hz, her kare için yalnızca 1.40 ms süre tanır.
-
-Mevcut Fast IPS likit kristaller 1 ms GtG altına inemediği için piksel geçişi yetişemez; aşırı overdrive kaynaklı inverse ghosting kaçınılmazdır.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1798497084</guid>
-      <pubDate>Tue, 29 Dec 2026 01:31:24 +0300</pubDate>
     </item>
   </channel>
 </rss>
