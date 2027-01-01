@@ -244,20 +244,6 @@
   ],
   "son_14_gun_konu_hafizasi": [
     {
-      "tarih_tsi": "2026-12-18T18:13:13+03:00",
-      "dilim": "18:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797606793"
-      ],
-      "ana_tweetler": [
-        "VRAM sınırına dayandığınız an oyun çökmez; GPU, dokuları PCIe üzerinden sistem RAM'ine taşır.\n\nSonuç: 14 GB/s veri yolu darboğazı, 14 ms olan frametime değerinin anlık 95 ms'ye fırlaması ve %1 Low FPS'in çöküşü.\n\nDoku kalitesini bir kademe kısmak akıcılığı kurtarır."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Oyunlarda VRAM aşımı durumunda PCIe üzerinden sistem belleğine doku taşması (paging), 95 ms frametime sıçraması ve %1 Low FPS çöküşünün teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
       "tarih_tsi": "2026-12-18T20:49:46+03:00",
       "dilim": "20:30",
       "aksiyon_tipi": "flood",
@@ -1368,6 +1354,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Modlanmış RTX 2080 Ti 22GB VRAM kartının 352-bit veri yolu sınırları, sinyal bütünlüğü ve frametime üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2027-01-01T18:37:00+03:00",
+      "dilim": "18:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798817820"
+      ],
+      "ana_tweetler": [
+        "Ray Reconstruction sadece görüntü netleştirmez; standart denoiser yükünü shader'lardan alıp Tensor çekirdeklerine devreder.\n\nBöylece yoğun RT sahnelerinde frametime 16 ms'den 9 ms'ye iner, %1 Low FPS %35 toparlar. Boşa çıkan ALU gücü doğrudan taban kareyi besler."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Ray Reconstruction teknolojisinin geleneksel denoiser yükünü shader ALU'larından Tensor çekirdeklerine aktarması, frametime'ı 16 ms'den 9 ms'ye düşürmesi ve %1 Low FPS'e teknik katkısı analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
