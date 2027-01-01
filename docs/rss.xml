@@ -4,7 +4,17 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Fri, 01 Jan 2027 22:49:45 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:51:09 +0300</lastBuildDate>
+    <item>
+      <title>Gece yarısı sızıntısı: Colorful çift fanlı RTX 5080 Mini hazırlıyor.
+
+350W+ TGP sınıfı bir çipi 2 slotluk kompakt blokta soğutmak, GDDR7 bellek ve VRM hotspot değerlerini 100°C sınırına iter. Bu form faktörde saat hızı dalgalanması ve %1 Low düşüşü kaçınılmaz.</title>
+      <description>Gece yarısı sızıntısı: Colorful çift fanlı RTX 5080 Mini hazırlıyor.
+
+350W+ TGP sınıfı bir çipi 2 slotluk kompakt blokta soğutmak, GDDR7 bellek ve VRM hotspot değerlerini 100°C sınırına iter. Bu form faktörde saat hızı dalgalanması ve %1 Low düşüşü kaçınılmaz.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798840269</guid>
+      <pubDate>Sat, 02 Jan 2027 00:51:09 +0300</pubDate>
+    </item>
     <item>
       <title>G-Sync açıkken V-Sync tavanına çarpıp 18 ms gecikme yaşamamak için FPS&#x27;i monitör Hz değerinin 3 FPS altına (örn. 165 yerine 162) sabitleyin; VRR devrede kalır.
 
@@ -176,12 +186,6 @@ CrossMark 2 ve Geekbench sonuçları, 285K ve 9950X&#x27;i geride bırakırken a
       <description>Eski nesil RTX 20 ve GTX 16 ekran kartlarında BIOS flaşlamadan bellek adresleme sınırını kaldıran araç, %17 oranında ani kare hızı artışı sağlarken PCIe veri yolu verimliliğini %9 mertebesinde yukarı taşıyor.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1798558466</guid>
       <pubDate>Tue, 29 Dec 2026 18:34:26 +0300</pubDate>
-    </item>
-    <item>
-      <title>RTX 40 serisinde kilitli CUDA çekirdeklerinin VBIOS flahs gerekmeden açıldığı iddiaları tavan yaptı ama gerçeği atlıyorsunuz.</title>
-      <description>RTX 40 serisinde kilitli CUDA çekirdeklerinin VBIOS flahs gerekmeden açıldığı iddiaları tavan yaptı ama gerçeği atlıyorsunuz.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1798551376</guid>
-      <pubDate>Tue, 29 Dec 2026 16:36:16 +0300</pubDate>
     </item>
   </channel>
 </rss>
