@@ -244,34 +244,6 @@
   ],
   "son_14_gun_konu_hafizasi": [
     {
-      "tarih_tsi": "2026-12-18T14:26:25+03:00",
-      "dilim": "15:00",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797593185"
-      ],
-      "ana_tweetler": [
-        "İndirimdeki TV'de '120 Motion Rate' yazması panelin 120Hz olduğu anlamına gelmez.\n\nPanel yerel 60Hz'dir; araya siyah kare (BFI) atar. VRR ve FRL olmadan 120 FPS alamazsınız; sisteme 16 ms giriş gecikmesi biner.\n\nYazılımsal hıza değil, yerel panel tazelemesine bakın."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "İndirimdeki TV modellerinde Motion Rate 120 etiketinin yerel 60Hz panel, BFI titremesi ve 16 ms ek giriş gecikmesi tuzağı teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-18T16:31:10+03:00",
-      "dilim": "16:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797600670"
-      ],
-      "ana_tweetler": [
-        "Piyasaya yeni sürülen Triple Mode QD-OLED monitörlerde çözünürlük düşürerek Hz artırma pazarlaması, piksel yoğunluğu ve ölçekleme kusurlarını beraberinde getiriyor."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "MSI tarafindan duyurulan Triple Mode QD-OLED monitorlerin cozunurluk degisimi ve piksel olcekleme kusurlarinin teknik analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
       "tarih_tsi": "2026-12-18T18:13:13+03:00",
       "dilim": "18:30",
       "aksiyon_tipi": "tek_tweet",
@@ -1381,6 +1353,21 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "DDR5 ve NAND flash maliyet artışının F/P sistem toplama ve %1 Low FPS üzerindeki teknik etkisi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2027-01-01T16:49:56+03:00",
+      "dilim": "16:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798811396"
+      ],
+      "ana_tweetler": [
+        "310 dolarlık çıkma RTX 2080 Ti kartına VRAM modlayıp 22 GB yapmak kulağa harika geliyor ancak 352-bit veri yolunun bus ring sınırları ve yığın lehimleme empedansı hesaba katıldığında %1 Low FPS çöküşleri kaçınılmazdır.",
+        "Saf CUDA çekirdeği sayısı eşleşse bile VRAM genişletme operasyonları sinyal bütünlüğünü bozarak frametime sürelerinde 45 ms sıçramalara yol açar."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Modlanmış RTX 2080 Ti 22GB VRAM kartının 352-bit veri yolu sınırları, sinyal bütünlüğü ve frametime üzerindeki teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

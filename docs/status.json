@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2027-01-01T06:04:50+03:00",
-  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
+  "guncellenme_tsi": "2027-01-01T16:49:56+03:00",
+  "durum": "Aktif — Son yayın: 16:30 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -114,6 +114,21 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2027-01-01T16:49:56+03:00",
+      "dilim": "16:30",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798811396"
+      ],
+      "ana_tweetler": [
+        "310 dolarlık çıkma RTX 2080 Ti kartına VRAM modlayıp 22 GB yapmak kulağa harika geliyor ancak 352-bit veri yolunun bus ring sınırları ve yığın lehimleme empedansı hesaba katıldığında %1 Low FPS çöküşleri kaçınılmazdır.",
+        "Saf CUDA çekirdeği sayısı eşleşse bile VRAM genişletme operasyonları sinyal bütünlüğünü bozarak frametime sürelerinde 45 ms sıçramalara yol açar."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Modlanmış RTX 2080 Ti 22GB VRAM kartının 352-bit veri yolu sınırları, sinyal bütünlüğü ve frametime üzerindeki teknik analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2027-01-01T06:04:50+03:00",
       "dilim": "08:15",
@@ -244,25 +259,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Windows WLAN AutoConfig servisinin kapatılmasıyla Wi-Fi periyodik arka plan ağ taraması kaynaklı 150 ms ping jitterının önlenmesi mikro ipucu; yarın 09:30 PS6 RDNA 5 B0 çip mimari telemetrisi açık döngüsü.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-30T20:47:20+03:00",
-      "dilim": "20:30",
-      "aksiyon_tipi": "flood",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1798652840"
-      ],
-      "ana_tweetler": [
-        "1/ Dual RTX 5090 ile çoklu GPU kurulumları gayriresmi döndü fakat eski NVLink köprüsü artık yok. 64 GB VRAM teoride etkileyici dursa da modern DX12 motorlarında ikinci bir GPU bağlamak saf FPS artışı yerine ağır bir frametime ve DPC gecikmesi felaketi yaratıyor.",
-        "2/ Eski SLI'daki AFR sistemi kareleri sırayla çizerdi. Modern motorlar ise TAA, BVH ışın izleme ve Frame Gen nedeniyle önceki kareye bağımlıdır. İki kart arasında bu verilerin aktarımı, PCIe 5.0 x16 veri yolunu dahi saniyede 64 GB/s ile boğarak darboğaza sokar.",
-        "3/ NVLink donanımsal köprüsü kaldırıldığı için kartlar anakartın PCIe anahtarlayıcısı üzerinden haberleşiyor. x8/x8 paylaşımlı veri yolunda peer-to-peer (P2P) bellek gecikmesi 4 katına çıkıyor. Sonuç: Ortalama FPS 180 olsa bile %1 Low FPS 35 seviyesine çakılıyor.",
-        "4/ Çift 600W TGP GPU, anlık güç sıçramalarında (transient spikes) tek başına 2.000W tepe yükü görebilir. ATX 3.1 standardında iki bağımsız 12V-2x6 kanalı bulunmayan güç kaynaklarında 12V ripple voltajı 120 mV eşiğini aşarak sistemin kapanmasına yol açar.",
-        "5/ Yazılım tarafında ise DX12 Explicit Multi-Adapter desteği neredeyse hiçbir yeni oyunda bulunmuyor. Geliştiricilerin motor seviyesinde optimize etmediği bir mGPU yapısı, GPU render iş parçacığını CPU tarafında kuyruğa sokup giriş gecikmesini 40 ms artırır.",
-        "6/ Özetle; iki amiral gemisi GPU birleştirmek oyun için tamamen ölü bir fantezi. Tek bir RTX 5090 kartından saf 16 ms altı frametime çizgisi almak, senkronizasyon yırtılmalarıyla boğuşan dengesiz bir SLI canavarından fersah fersah daha akıcı bir deneyim sunar."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Dual RTX 5090 mGPU (gayriresmi SLI) kurulumunun NVLink eksikliği, PCIe 5.0 x8 P2P bellek aktarımı darboğazı, TAA/BVH bağımlı modern motorlarda AFR uyumsuzluğu, 2000W anlık güç sıçramaları ve %1 Low FPS çöküşü teknik analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
