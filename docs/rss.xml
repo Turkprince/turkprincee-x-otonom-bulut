@@ -4,7 +4,21 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sat, 02 Jan 2027 06:00:19 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:25:44 +0300</lastBuildDate>
+    <item>
+      <title>Monitör indirimlerindeki HDR 400 etiketi teknik bir tuzaktır.
+
+Yerel karartmasız (FALD yok) 8-bit panellerde 400 nit tepe parlaklık siyahları griye boğar. Kontrast 1000:1 sınırını aşamaz.
+
+Gerçek HDR için FALD Mini-LED veya piksel bazlı OLED şart.</title>
+      <description>Monitör indirimlerindeki HDR 400 etiketi teknik bir tuzaktır.
+
+Yerel karartmasız (FALD yok) 8-bit panellerde 400 nit tepe parlaklık siyahları griye boğar. Kontrast 1000:1 sınırını aşamaz.
+
+Gerçek HDR için FALD Mini-LED veya piksel bazlı OLED şart.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798892744</guid>
+      <pubDate>Sat, 02 Jan 2027 15:25:44 +0300</pubDate>
+    </item>
     <item>
       <title>DDR5 P-Die belleklerin mart ayında üretimden kalkıp yerini Q-Die modüllere bırakması, spot piyasa maliyetlerini ve 6000 MHz CL30 profillerindeki %1 Low FPS kararlılığını doğrudan etkileyecek. Yeni sistem toplarken bellek partilerine dikkat edin.</title>
       <description>DDR5 P-Die belleklerin mart ayında üretimden kalkıp yerini Q-Die modüllere bırakması, spot piyasa maliyetlerini ve 6000 MHz CL30 profillerindeki %1 Low FPS kararlılığını doğrudan etkileyecek. Yeni sistem toplarken bellek partilerine dikkat edin.</description>
@@ -176,16 +190,6 @@ Yarın 09:30&#x27;da GIGABYTE yeni nesil OLED panellerin mhz ve tarama penceresi
 Yarın 09:30&#x27;da GIGABYTE yeni nesil OLED panellerin mhz ve tarama penceresi sınırlarını inceleyeceğiz.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1798574665</guid>
       <pubDate>Tue, 29 Dec 2026 23:04:25 +0300</pubDate>
-    </item>
-    <item>
-      <title>1/ Intel, Nova Lake ile AMD&#x27;nin 3D V-Cache tahtına doğrudan saldırıyor. 144 MB L3 önbellekli Core Ultra 7 4850K sızdı.
-
-CrossMark 2 ve Geekbench sonuçları, 285K ve 9950X&#x27;i geride bırakırken asıl savaş %1 Low FPS ve frametime stabilitesinde yaşanacak.</title>
-      <description>1/ Intel, Nova Lake ile AMD&#x27;nin 3D V-Cache tahtına doğrudan saldırıyor. 144 MB L3 önbellekli Core Ultra 7 4850K sızdı.
-
-CrossMark 2 ve Geekbench sonuçları, 285K ve 9950X&#x27;i geride bırakırken asıl savaş %1 Low FPS ve frametime stabilitesinde yaşanacak.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1798563114</guid>
-      <pubDate>Tue, 29 Dec 2026 19:51:54 +0300</pubDate>
     </item>
   </channel>
 </rss>

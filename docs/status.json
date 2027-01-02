@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2027-01-02T06:00:19+03:00",
-  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
+  "guncellenme_tsi": "2027-01-02T15:25:44+03:00",
+  "durum": "Aktif — Son yayın: 15:00 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -121,6 +121,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2027-01-02T15:25:44+03:00",
+      "dilim": "15:00",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798892744"
+      ],
+      "ana_tweetler": [
+        "Monitör indirimlerindeki HDR 400 etiketi teknik bir tuzaktır.\n\nYerel karartmasız (FALD yok) 8-bit panellerde 400 nit tepe parlaklık siyahları griye boğar. Kontrast 1000:1 sınırını aşamaz.\n\nGerçek HDR için FALD Mini-LED veya piksel bazlı OLED şart."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Monitörlerdeki HDR 400 sertifikasının FALD eksikliği, 8-bit edge-lit panel kısıtlaması, 1000:1 kontrast sınırı ve grileşen siyahlar mağaza tuzağı deşifresi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2027-01-02T06:00:19+03:00",
       "dilim": "08:15",
@@ -251,25 +265,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Ağ kartı EEE kapatılarak PHY uyku kaynaklı 12 ms ping jitter önleme mikro ipucu; yarın 09:30 680 Hz Tandem RGB QD-OLED analizi açık döngüsü.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-31T20:46:10+03:00",
-      "dilim": "20:30",
-      "aksiyon_tipi": "flood",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1798739170"
-      ],
-      "ana_tweetler": [
-        "1/ 75W bütçeli GTX 1650 kartını yazılımla RTX 2070 yapmak kağıt üstünde çekici görünse de silikon fiziğini değiştiremezsiniz.\n\nTU106 kırpması silikonlarda uyuyan 2.304 CUDA ve RT çekirdeğini açma iddialarının arkasındaki donanımsal felaket senaryosu:",
-        "2/ Bazı GTX 1650 revizyonlarında TU117 yerine TU106 silikonu kullanıldı.\n\nDöküm fazlası RT ve Tensor blokları lazerle kesilmediyse mikro kodla uyandırılabilir. Fakat kartın 128-bit GDDR6 veri yolu 192 GB/s bant genişliğinde kilitli kalır.",
-        "3/ RTX 2070, 256-bit veri yolunda 448 GB/s bellek bant genişliğiyle beslenir.\n\nAynı çekirdek kümesini 192 GB/s hatta 128 GB/s hatta bağlamak, mimariyi bellek kuyruğunda kilitler. Ortalama FPS artsa bile %1 Low FPS 18 seviyesine çakılır.",
-        "4/ Asıl patlama noktası PCB güç beslemesidir.\n\nGTX 1650 modelleri 75W TGP için 2+1 veya 3+1 faz VRM ile üretildi. 2.304 CUDA çekirdeği tam yükte 160W çeker. 75W tasarımlı MOSFET'ler dakikalar içinde 115°C üzerine fırlar ve kart kapanır.",
-        "5/ Işın izleme açıldığında hesaplanan BVH kesişimleri 4 GB VRAM sınırına çarpar.\n\nVRAM taştığı an PCIe 3.0 arabirimi üzerinden sistem RAM'ine geçilir. 85 ms frametime sıçramaları ve kontrol edilemeyen mikro takılmalar oyunu oynanamaz hale getirir.",
-        "6/ Özetle: VRM fazı, soğutma bloğu ve bellek veri yolu 75W sınırına göre üretilmiş karta RTX 2070 yükü bindirmek kalıcı silikon degradasyonu yaratır.\n\nBant genişliği ve güç altyapısı olmadan çekirdek kilidi açmak kazanç değil, donanım intiharıdır."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "GTX 1650 TU106 silikonunda gizli 2304 CUDA ve RT çekirdeği açma modunun 128-bit bant genişliği darboğazı, 75W 2+1 VRM aşırı ısınması ve 4GB VRAM frametime çöküşü analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]

@@ -251,25 +251,6 @@
   ],
   "son_14_gun_konu_hafizasi": [
     {
-      "tarih_tsi": "2026-12-19T13:59:41+03:00",
-      "dilim": "13:00",
-      "aksiyon_tipi": "anket",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1797677981"
-      ],
-      "ana_tweetler": [
-        "İkinci el ekran kartı pazarında madencilikte yıpratılmış ve BIOS modlanarak FurMark testini geçen kartlar risk olmaya devam ediyor. 24 GB VRAM kapasiteli amiral gemisi alırken termal pad aşınması ve VRAM junction sıcaklığı nasıl test edilmeli?"
-      ],
-      "anket_secenekleri": [
-        "Termal kamera kontrolü",
-        "Özel stres testleri",
-        "Sadece sıfır alırım",
-        "Risk almam"
-      ],
-      "konu_ozeti": "İkinci el amiral gemisi ekran kartlarında madencilik yıpranması, FurMark test manipülasyonu ve VRAM sıcaklık testleri odaklı anket çalışması.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
       "tarih_tsi": "2026-12-19T15:57:08+03:00",
       "dilim": "15:00",
       "aksiyon_tipi": "tek_tweet",
@@ -1389,6 +1370,20 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "Samsung P-Die DDR5 belleklerin Q-Die modüllere geçişi, üretim sonu takvimi ve %1 Low FPS kararlılığına etkileri F/P analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
+    {
+      "tarih_tsi": "2027-01-02T15:25:44+03:00",
+      "dilim": "15:00",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798892744"
+      ],
+      "ana_tweetler": [
+        "Monitör indirimlerindeki HDR 400 etiketi teknik bir tuzaktır.\n\nYerel karartmasız (FALD yok) 8-bit panellerde 400 nit tepe parlaklık siyahları griye boğar. Kontrast 1000:1 sınırını aşamaz.\n\nGerçek HDR için FALD Mini-LED veya piksel bazlı OLED şart."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Monitörlerdeki HDR 400 sertifikasının FALD eksikliği, 8-bit edge-lit panel kısıtlaması, 1000:1 kontrast sınırı ve grileşen siyahlar mağaza tuzağı deşifresi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
