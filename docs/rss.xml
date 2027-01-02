@@ -4,7 +4,13 @@
     <title>Donanım &amp; Oyun Lab (@turkprincee) Otonom Yayın Akışı</title>
     <link>https://turkprince.github.io/turkprincee-x-otonom-bulut/</link>
     <description>7/24 Ücretsiz Bulut Otonom Teknoloji, Donanım ve Oyun Analizleri</description>
-    <lastBuildDate>Sat, 02 Jan 2027 00:51:09 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:00:19 +0300</lastBuildDate>
+    <item>
+      <title>DDR5 P-Die belleklerin mart ayında üretimden kalkıp yerini Q-Die modüllere bırakması, spot piyasa maliyetlerini ve 6000 MHz CL30 profillerindeki %1 Low FPS kararlılığını doğrudan etkileyecek. Yeni sistem toplarken bellek partilerine dikkat edin.</title>
+      <description>DDR5 P-Die belleklerin mart ayında üretimden kalkıp yerini Q-Die modüllere bırakması, spot piyasa maliyetlerini ve 6000 MHz CL30 profillerindeki %1 Low FPS kararlılığını doğrudan etkileyecek. Yeni sistem toplarken bellek partilerine dikkat edin.</description>
+      <guid isPermaLink="false">CLOUD_QUEUE_1798858819</guid>
+      <pubDate>Sat, 02 Jan 2027 06:00:19 +0300</pubDate>
+    </item>
     <item>
       <title>Gece yarısı sızıntısı: Colorful çift fanlı RTX 5080 Mini hazırlıyor.
 
@@ -180,12 +186,6 @@ CrossMark 2 ve Geekbench sonuçları, 285K ve 9950X&#x27;i geride bırakırken a
 CrossMark 2 ve Geekbench sonuçları, 285K ve 9950X&#x27;i geride bırakırken asıl savaş %1 Low FPS ve frametime stabilitesinde yaşanacak.</description>
       <guid isPermaLink="false">CLOUD_QUEUE_1798563114</guid>
       <pubDate>Tue, 29 Dec 2026 19:51:54 +0300</pubDate>
-    </item>
-    <item>
-      <title>Eski nesil RTX 20 ve GTX 16 ekran kartlarında BIOS flaşlamadan bellek adresleme sınırını kaldıran araç, %17 oranında ani kare hızı artışı sağlarken PCIe veri yolu verimliliğini %9 mertebesinde yukarı taşıyor.</title>
-      <description>Eski nesil RTX 20 ve GTX 16 ekran kartlarında BIOS flaşlamadan bellek adresleme sınırını kaldıran araç, %17 oranında ani kare hızı artışı sağlarken PCIe veri yolu verimliliğini %9 mertebesinde yukarı taşıyor.</description>
-      <guid isPermaLink="false">CLOUD_QUEUE_1798558466</guid>
-      <pubDate>Tue, 29 Dec 2026 18:34:26 +0300</pubDate>
     </item>
   </channel>
 </rss>

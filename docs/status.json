@@ -1,6 +1,6 @@
 {
-  "guncellenme_tsi": "2027-01-02T00:51:09+03:00",
-  "durum": "Aktif — Son yayın: 01:30 (tek_tweet)",
+  "guncellenme_tsi": "2027-01-02T06:00:19+03:00",
+  "durum": "Aktif — Son yayın: 08:15 (tek_tweet)",
   "handle": "@turkprincee",
   "gorunen_ad": "Donanım & Oyun Lab",
   "takipci": 21,
@@ -121,6 +121,20 @@
     }
   ],
   "son_yayinlar": [
+    {
+      "tarih_tsi": "2027-01-02T06:00:19+03:00",
+      "dilim": "08:15",
+      "aksiyon_tipi": "tek_tweet",
+      "tweet_idleri": [
+        "CLOUD_QUEUE_1798858819"
+      ],
+      "ana_tweetler": [
+        "DDR5 P-Die belleklerin mart ayında üretimden kalkıp yerini Q-Die modüllere bırakması, spot piyasa maliyetlerini ve 6000 MHz CL30 profillerindeki %1 Low FPS kararlılığını doğrudan etkileyecek. Yeni sistem toplarken bellek partilerine dikkat edin."
+      ],
+      "anket_secenekleri": [],
+      "konu_ozeti": "Samsung P-Die DDR5 belleklerin Q-Die modüllere geçişi, üretim sonu takvimi ve %1 Low FPS kararlılığına etkileri F/P analizi.",
+      "gelir_aksiyonu_var_mi": false
+    },
     {
       "tarih_tsi": "2027-01-02T00:51:09+03:00",
       "dilim": "01:30",
@@ -256,20 +270,6 @@
       ],
       "anket_secenekleri": [],
       "konu_ozeti": "GTX 1650 TU106 silikonunda gizli 2304 CUDA ve RT çekirdeği açma modunun 128-bit bant genişliği darboğazı, 75W 2+1 VRM aşırı ısınması ve 4GB VRAM frametime çöküşü analizi.",
-      "gelir_aksiyonu_var_mi": false
-    },
-    {
-      "tarih_tsi": "2026-12-31T18:01:44+03:00",
-      "dilim": "18:30",
-      "aksiyon_tipi": "tek_tweet",
-      "tweet_idleri": [
-        "CLOUD_QUEUE_1798729304"
-      ],
-      "ana_tweetler": [
-        "Frame Gen ile 120 FPS görmek gerçek akıcılık değildir.\n\nTaban FPS 60'ın altındayken FG açmak, kare tamponu nedeniyle girdi gecikmesini 20 ms'den 48 ms'ye fırlatır. Görüntü pürüzsüzleşse de %1 Low ve fare tepkisi çöker.\n\nReflex yoksa FG sadece telemetri yanılsamasıdır."
-      ],
-      "anket_secenekleri": [],
-      "konu_ozeti": "Frame Generation teknolojisinde taban FPS 60 altına düştüğünde oluşan kare tamponlama, 20 ms'den 48 ms'ye fırlayan girdi gecikmesi ve %1 Low hissi telemetri analizi.",
       "gelir_aksiyonu_var_mi": false
     }
   ]
